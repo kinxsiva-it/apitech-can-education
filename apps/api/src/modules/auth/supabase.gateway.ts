@@ -1,12 +1,25 @@
-import { ConflictException, BadRequestException, ForbiddenException, Injectable, ServiceUnavailableException, UnauthorizedException } from '@nestjs/common'
+import { ConflictException, BadRequestException, ForbiddenException, Injectable, Logger, ServiceUnavailableException, UnauthorizedException } from '@nestjs/common'
+import type { OnModuleInit } from '@nestjs/common'
 import { ConfigService } from '@nestjs/config'
-import { createClient } from '@supabase/supabase-js'
+import { createClient, isAuthSessionMissingError } from '@supabase/supabase-js'
 import type { SupabaseClient, PostgrestError } from '@supabase/supabase-js'
 import type { ZodType } from 'zod'
 
 @Injectable()
-export class SupabaseGateway {
+export class SupabaseGateway implements OnModuleInit {
+  private readonly logger = new Logger(SupabaseGateway.name)
   constructor(private readonly config: ConfigService) {}
+
+  private projectHost(): string {
+    try { return new URL(this.config.get<string>('SUPABASE_URL') ?? '').hostname }
+    catch { return 'not-configured' }
+  }
+
+  onModuleInit() {
+    // Display the effective server target, including environment overrides.
+    // Never log keys, user identifiers, credentials or tokens.
+    this.logger.log(`Supabase Auth target: ${this.projectHost()}`)
+  }
 
   createClient(token?: string): SupabaseClient {
     const url = this.config.get<string>('SUPABASE_URL')
@@ -29,6 +42,12 @@ export class SupabaseGateway {
     // getUser contacts Auth to validate the token. Never trust getSession or decoded user_metadata here.
     const { data, error } = await client.auth.getUser(token)
     if (error) {
+      // Upstream messages can contain private data. Only bounded machine codes
+      // are useful here; keep the public response generic and permissions intact.
+      const code = isAuthSessionMissingError(error) ? 'session_not_found'
+        : typeof error.code === 'string' && /^[a-z0-9_]{1,64}$/.test(error.code) ? error.code : 'unspecified'
+      const status = typeof error.status === 'number' && Number.isInteger(error.status) && error.status >= 100 && error.status <= 599 ? error.status : 'unknown'
+      this.logger.warn(`Supabase Auth rejected: host=${this.projectHost()} status=${status} code=${code}`)
       if (error.status === 401 || error.status === 403 || error.status === 400) throw new UnauthorizedException('Invalid or expired access token')
       throw new ServiceUnavailableException('Authentication service unavailable')
     }

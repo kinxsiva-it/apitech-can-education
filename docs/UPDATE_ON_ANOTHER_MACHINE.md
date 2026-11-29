@@ -43,6 +43,8 @@ Migration กู้คืนรูปที่อยู่ใน commit นี�
 
 ## ตรวจหลังเปิด
 
+หาก CMS แสดง 401 `Invalid or expired access token` หลังตรวจ env/restart/Login ใหม่แล้ว ให้ดู Terminal ฝั่ง API: ตอนเริ่มมี `Supabase Auth target: <host>` แสดงค่า server ที่ใช้จริง และเมื่อ Auth ปฏิเสธมี `Supabase Auth rejected: host=... status=... code=...` ส่งเฉพาะสองบรรทัดนี้ให้ Dev ได้ ไม่มี token/key/password หรือข้อความ upstream ดิบอยู่ใน log นี้ ค่า status เป็นค่าที่ SDK ส่งกลับ (เช่น session_not_found ถูก SDK แปลงเป็น 400) ไม่ใช่การยืนยันว่า token หมดอายุเสมอ รหัส unspecified ยังต้องตรวจ gateway/provider เพิ่ม ไม่เปลี่ยนสิทธิ์ Admin หรือข้ามการตรวจ token เพื่อแก้ 401
+
 เปิดหน้าเว็บใหม่ ตรวจสมัครด้วยอีเมลทดสอบที่ยังไม่มีบัญชี เห็นคำขอใน CMS และให้ Admin อนุมัติ บัญชี pending ต้องเปิด `/learn` ไม่ได้ ทดสอบนี้ยังต้องใช้บัญชีจริง ไม่ถือว่า automated tests ยืนยันการส่งมอบครบแล้ว
 
 ชุดตรวจอัตโนมัติที่รันล่าสุด: Auth 74, Admin 29, DB 14, API 25 รวม 142 ผ่าน; build ผ่าน; lint ไม่มี error มี warnings เดิม 4 รายการ การตรวจเหล่านี้ไม่ส่งเมลและไม่สร้างบัญชี hosted เพิ่ม
