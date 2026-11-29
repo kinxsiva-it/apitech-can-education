@@ -4,6 +4,7 @@ import {
   Controller,
   Get,
   Module,
+  Logger,
   Param,
   Post,
   Query,
@@ -146,6 +147,7 @@ export class PublishedContentController {
 @Controller('admin/media')
 @RequireAdmin()
 export class MediaAdminController {
+  private readonly logger = new Logger(MediaAdminController.name)
   constructor(private readonly gateway: SupabaseGateway) {}
   @Post()
   @UseInterceptors(
@@ -194,22 +196,40 @@ export class MediaAdminController {
       throw new BadRequestException('Image too large')
     const id = randomUUID(),
       path = `${m.userId}/${id}.webp`
-    const { error } = await m.client.storage
-      .from('cms-images')
-      .upload(path, buffer, {
-        contentType: 'image/webp',
-        upsert: false,
-        cacheControl: '0',
-      })
-    if (error)
-      throw new ServiceUnavailableException('Image storage unavailable')
-    await this.gateway.rpc(
-      m.client,
-      'register_cms_asset',
-      { p_id: id, p_path: path, p_bytes: buffer.length },
-      z.uuid(),
-    )
-    return { id }
+    await this.gateway.rpc(m.client, 'begin_cms_upload', { p_id: id }, z.uuid())
+    try {
+      const { error } = await m.client.storage
+        .from('cms-images')
+        .upload(path, buffer, {
+          contentType: 'image/webp',
+          upsert: false,
+          cacheControl: '0',
+        })
+      if (error)
+        throw new ServiceUnavailableException('Image storage unavailable')
+      await this.gateway.rpc(
+        m.client,
+        'register_cms_asset',
+        { p_id: id, p_path: path, p_bytes: buffer.length },
+        z.uuid(),
+      )
+      return { id }
+    } catch (error) {
+      try {
+        const cleanupPath = await this.gateway.rpc(m.client, 'claim_cms_upload_cleanup', { p_id: id }, z.string().nullable())
+        // Null includes a committed registration whose response was lost: keep it.
+        if (cleanupPath) {
+          if (cleanupPath !== path) throw new Error('Unexpected cleanup path')
+          const removed = await m.client.storage.from('cms-images').remove([path])
+          if (removed.error) throw new Error('Storage cleanup failed')
+        }
+      } catch {
+        // The durable intent is retried by the recovery command, even after crashes.
+        // No raw database errors, JWTs, image bytes or personal data are logged.
+        this.logger.warn(`CMS upload recovery required: ${id}`)
+      }
+      throw error
+    }
   }
 }
 

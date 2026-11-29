@@ -15,6 +15,7 @@
     "dev:education": "npm run dev --workspace=@apitech/education-web",
     "dev:admin": "npm run dev --workspace=@apitech/admin-web",
     "worker:email": "npm run worker:email --workspace=@apitech/api --",
+    "recover:media": "npm run recover:media --workspace=@apitech/api --",
     "dev:api": "npm run dev --workspace=@apitech/api",
     "dev:all": "concurrently --kill-others-on-fail --names education,admin,api \"npm:dev:education\" \"npm:dev:admin\" \"npm:dev:api\"",
     "build": "npm run build --workspace=@apitech/contracts && npm run build:api && npm run build:education && npm run build:admin",

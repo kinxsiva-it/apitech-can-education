@@ -2,6 +2,7 @@ import { test, before, after, beforeEach } from 'node:test'
 import assert from 'node:assert/strict'
 import { createServer } from 'node:http'
 import { once } from 'node:events'
+import sharp from 'sharp'
 
 // Real HTTP through NestJS and supabase-js, with a controlled Auth/PostgREST boundary.
 // SQL/RLS run separately in test:db; this fixture is not Supabase signature verification.
@@ -42,7 +43,7 @@ before(async () => {
       const identity = state.access[token]
       let body = ''
       for await (const chunk of req) body += chunk
-      const args = body ? JSON.parse(body) : {}
+      const args = body && req.headers['content-type']?.includes('application/json') ? JSON.parse(body) : {}
       state.calls.push({ path: url.pathname, query: url.searchParams, token, args, accept: req.headers.accept, apiKey: req.headers.apikey })
       if (url.pathname === '/auth/v1/user') {
         if (!identity) return send(res, 401, { msg: 'Invalid JWT', code: 'bad_jwt' })
@@ -53,6 +54,12 @@ before(async () => {
       if (!identity) return send(res, 401, { code: 'PGRST301', message: 'Not authenticated' })
       if (state.failure?.path === url.pathname) return send(res, state.failure.status ?? 400, { code: state.failure.code, message: 'Sensitive SQL details must not be returned' })
       if (url.pathname === '/rest/v1/rpc/get_my_access') return send(res, 200, state.accessOverride === undefined ? identity : state.accessOverride)
+      if (url.pathname === '/rest/v1/rpc/begin_cms_upload') { state.uploadId = args.p_id; return send(res,200,args.p_id) }
+      if (url.pathname.startsWith('/storage/v1/object/cms-images/')) return state.storageFailure
+        ? send(res,503,{message:'Storage unavailable'}) : send(res,200,{Key:'cms-images/test.webp'})
+      if (url.pathname === '/rest/v1/rpc/register_cms_asset') return send(res,200,args.p_id)
+      if (url.pathname === '/rest/v1/rpc/claim_cms_upload_cleanup') return send(res,200,state.registrationCommitted ? null : `${adminId}/${args.p_id}.webp`)
+      if (url.pathname === '/storage/v1/object/cms-images') return send(res,200,[])
       if (url.pathname === '/rest/v1/rpc/get_cms_content' || url.pathname === '/rest/v1/rpc/save_cms_content' || url.pathname === '/rest/v1/rpc/publish_cms_content') return send(res,200,{key:'education',version:1,draft:null,published:null})
       if (url.pathname === '/rest/v1/profiles') return send(res, 200, state.profile)
       if (url.pathname === '/rest/v1/membership_requests') return send(res, 200, [state.request], { 'Content-Range': '0-0/1' })
@@ -188,6 +195,53 @@ test('image upload rejects disguised executable content before reaching Storage'
   const response=await fetch(`${apiUrl}/api/admin/media`,{method:'POST',headers:{Authorization:'Bearer admin-token'},body:form})
   assert.equal(response.status,400)
   assert.ok(!state.calls.some(c=>c.path.startsWith('/storage/')))
+})
+
+async function uploadImage() {
+  const bytes = await sharp({create:{width:2,height:2,channels:3,background:'#ffffff'}}).png().toBuffer()
+  const form = new FormData()
+  form.append('file',new Blob([bytes],{type:'image/png'}),'motor.png')
+  return fetch(`${apiUrl}/api/admin/media`,{method:'POST',headers:{Authorization:'Bearer admin-token'},body:form})
+}
+
+test('image upload records a durable intent before Storage and registers without deletion',async()=>{
+  const response = await uploadImage()
+  assert.equal(response.status,201)
+  assert.equal((await response.json()).id,state.uploadId)
+  const writes = state.calls.filter(c=>c.path.includes('cms_upload') || c.path.includes('cms_asset') || c.path.startsWith('/storage/'))
+  assert.ok(writes[0].path.endsWith('begin_cms_upload'))
+  assert.ok(writes[1].path.startsWith('/storage/v1/object/cms-images/'))
+  assert.ok(writes[2].path.endsWith('register_cms_asset'))
+  assert.equal(writes.length,3)
+})
+
+test('registration failure claims the exact new upload before deleting only its object',async()=>{
+  state.failure = {path:'/rest/v1/rpc/register_cms_asset',status:503,code:'unavailable'}
+  const response = await uploadImage()
+  assert.equal(response.status,503)
+  const claim = state.calls.findIndex(c=>c.path.endsWith('claim_cms_upload_cleanup'))
+  const deletion = state.calls.findIndex(c=>c.path === '/storage/v1/object/cms-images')
+  assert.ok(claim > 0 && deletion > claim)
+  assert.deepEqual(state.calls[deletion].args,{prefixes:[`${adminId}/${state.uploadId}.webp`]})
+  assert.ok(!(await response.text()).includes('Sensitive SQL'))
+})
+
+test('a lost registration response never deletes an asset that the database already committed',async()=>{
+  state.failure = {path:'/rest/v1/rpc/register_cms_asset',status:503,code:'unavailable'}
+  state.registrationCommitted = true
+  assert.equal((await uploadImage()).status,503)
+  assert.ok(state.calls.some(c=>c.path.endsWith('claim_cms_upload_cleanup')))
+  assert.ok(!state.calls.some(c=>c.path === '/storage/v1/object/cms-images'))
+})
+
+test('failed cleanup leaves an intent for recovery and preserves the original upload error',async()=>{
+  state.failure = {path:'/rest/v1/rpc/claim_cms_upload_cleanup',status:503,code:'unavailable'}
+  // The intent succeeds; then the Storage call fails, and cleanup itself is unavailable.
+  state.storageFailure = true
+  const response = await uploadImage()
+  assert.equal(response.status,503)
+  assert.ok(state.uploadId)
+  assert.ok(!state.calls.some(c=>c.path === '/storage/v1/object/cms-images'))
 })
 
 test('valid profile/submit/admin review/status use named RPCs and single-row composite responses', async () => {

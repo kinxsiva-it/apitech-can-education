@@ -16,7 +16,7 @@ async function fixture() {
     create table storage.objects(id uuid default gen_random_uuid(),bucket_id text,name text);
     alter table storage.objects enable row level security;
     grant usage on schema storage to authenticated;
-    grant select,insert on storage.objects to authenticated;
+    grant select,insert,delete on storage.objects to authenticated;
     create function storage.foldername(text) returns text[] language sql as $$ select string_to_array($1,'/'); $$;
     grant usage on schema public, auth to anon, authenticated;
     create table auth.users(id uuid primary key, email text, email_confirmed_at timestamptz, raw_user_meta_data jsonb default '{}');
@@ -114,6 +114,7 @@ test('CMS validates direct RPC documents and private image visibility follows pu
     const duplicate=contentDoc();duplicate.lessons[0].topics[0].id=duplicate.lessons[0].id
     await denied(cms(db,"select public.save_cms_content('education',$1,1) as value",[duplicate]),'22023')
     const imageId='10000000-0000-4000-8000-000000000020',path=`${ids.admin}/${imageId}.webp`
+    await cms(db,'select public.begin_cms_upload($1) as value',[imageId])
     await as(db,ids.admin,()=>db.query("insert into storage.objects(bucket_id,name) values('cms-images',$1)",[path]))
     await cms(db,'select public.register_cms_asset($1,$2,100) as value',[imageId,path])
     await denied(as(db,ids.a,()=>db.query('select public.get_cms_asset_path($1)',[imageId])))
@@ -127,6 +128,59 @@ test('CMS validates direct RPC documents and private image visibility follows pu
     await denied(as(db,ids.a,()=>db.query('select public.get_cms_asset_path($1)',[imageId])))
     assert.equal((await as(db,ids.a,()=>db.query('select count(*)::int as n from storage.objects'))).rows[0].n,0)
   }finally{await db.close()}
+})
+
+test('upload recovery requires ownership, permanently prevents late registration and protects registered assets', async () => {
+  const db = await fixture()
+  const id = '10000000-0000-4000-8000-000000000030', path = `${ids.admin}/${id}.webp`
+  try {
+    await admin(db,ids.admin); await admin(db,ids.admin2); await user(db,ids.a)
+    await denied(as(db,ids.a,()=>db.query('select public.begin_cms_upload($1)',[id])))
+    await denied(as(db,null,()=>db.query('select public.begin_cms_upload($1)',[id])))
+    await cms(db,'select public.begin_cms_upload($1) as value',[id])
+    await as(db,ids.admin,()=>db.query("insert into storage.objects(bucket_id,name) values('cms-images',$1)",[path]))
+    await denied(as(db,ids.admin2,()=>db.query('select public.claim_cms_upload_cleanup($1)',[id])))
+    // Even its owner cannot remove the object until the cleanup tombstone exists.
+    assert.equal((await as(db,ids.admin,()=>db.query('delete from storage.objects where name=$1 returning name',[path]))).rows.length,0)
+    assert.equal(await cms(db,'select public.claim_cms_upload_cleanup($1) as value',[id]),path)
+    await denied(cms(db,'select public.register_cms_asset($1,$2,100) as value',[id,path]),'55000')
+    assert.equal((await as(db,ids.admin2,()=>db.query('delete from storage.objects where name=$1 returning name',[path]))).rows.length,0)
+    assert.equal((await as(db,ids.admin,()=>db.query('delete from storage.objects where name=$1 returning name',[path]))).rows.length,1)
+    await denied(as(db,ids.admin,()=>db.query("insert into storage.objects(bucket_id,name) values('cms-images',$1)",[path])))
+    const registered = '10000000-0000-4000-8000-000000000031', registeredPath = `${ids.admin}/${registered}.webp`
+    await cms(db,'select public.begin_cms_upload($1) as value',[registered])
+    await as(db,ids.admin,()=>db.query("insert into storage.objects(bucket_id,name) values('cms-images',$1)",[registeredPath]))
+    await cms(db,'select public.register_cms_asset($1,$2,100) as value',[registered,registeredPath])
+    assert.equal(await cms(db,'select public.register_cms_asset($1,$2,100) as value',[registered,registeredPath]),registered)
+    assert.equal(await cms(db,'select public.claim_cms_upload_cleanup($1) as value',[registered]),null)
+    assert.equal((await as(db,ids.admin,()=>db.query('delete from storage.objects where name=$1 returning name',[registeredPath]))).rows.length,0)
+    assert.ok((await db.query("select 1 from public.audit_logs where entity_type='cms_uploads'")).rows.length > 0)
+  } finally { await db.close() }
+})
+
+test('recovery candidates are service-only and fresh uploads cannot be claimed by a worker', async () => {
+  const db = await fixture()
+  const id = '10000000-0000-4000-8000-000000000032'
+  try {
+    await admin(db,ids.admin)
+    await cms(db,'select public.begin_cms_upload($1) as value',[id])
+    await denied(as(db,ids.admin,()=>db.query('select public.list_cms_upload_cleanup()')))
+    await denied(as(db,ids.admin,()=>db.query('select * from private.cms_uploads')))
+    await db.exec('set role service_role')
+    assert.equal((await db.query('select public.claim_cms_upload_cleanup($1) as path',[id])).rows[0].path,null)
+    assert.deepEqual((await db.query('select public.list_cms_upload_cleanup() as jobs')).rows[0].jobs,[])
+    await db.exec('reset role')
+    await db.query("update private.cms_uploads set created_at=now()-interval '16 minutes' where id=$1",[id])
+    await db.exec('set role service_role')
+    assert.deepEqual((await db.query('select public.list_cms_upload_cleanup() as jobs')).rows[0].jobs,[{id}])
+    assert.equal((await db.query('select public.claim_cms_upload_cleanup($1) as path',[id])).rows[0].path,`${ids.admin}/${id}.webp`)
+    assert.deepEqual((await db.query('select public.list_cms_upload_cleanup() as jobs')).rows[0].jobs,[])
+    await db.exec('reset role')
+    // A very late Storage write after a prior empty cleanup remains recoverable.
+    await db.query("insert into storage.objects(bucket_id,name) values('cms-images',$1)",[`${ids.admin}/${id}.webp`])
+    await db.exec('set role service_role')
+    assert.deepEqual((await db.query('select public.list_cms_upload_cleanup() as jobs')).rows[0].jobs,[{id}])
+  } finally { await db.close() }
 })
 
 test('email worker RPC is service-only, leased and rejects stale acknowledgements', async () => {
@@ -187,7 +241,7 @@ test('RLS isolates members; direct writes/log tampering remain denied to Admin',
       await denied(db.query('select public.change_member_status($1,$2,$3,1)',[ids.admin,'suspend','No']))
     })
     const rls = await db.query("select count(*)::int as n from pg_class c join pg_namespace n on c.relnamespace=n.oid where n.nspname in ('public','private') and c.relkind='r' and c.relrowsecurity")
-    assert.equal(rls.rows[0].n,11)
+    assert.equal(rls.rows[0].n,12)
   } finally { await db.close() }
 })
 
