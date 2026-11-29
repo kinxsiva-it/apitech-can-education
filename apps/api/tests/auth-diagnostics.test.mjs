@@ -40,3 +40,17 @@ test('Auth diagnostics never log arbitrary upstream codes or messages', async (t
   await assert.rejects(gateway.verifyToken('private-access-token'))
   assert.deepEqual(logs, ['Supabase Auth rejected: host=fixture.supabase.co status=403 code=unspecified'])
 })
+
+test('gateway errors without an Auth code identify an invalid API key without leaking the message', async (t) => {
+  const gateway = new SupabaseGateway(new ConfigService({
+    SUPABASE_URL: 'https://fixture.supabase.co',
+    SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_test_fixture',
+  }))
+  const logs = []
+  t.mock.method(gateway.logger, 'warn', message => logs.push(message))
+  t.mock.method(globalThis, 'fetch', async () => Response.json({
+    message: 'Invalid API key: private-upstream-detail',
+  }, { status: 401 }))
+  await assert.rejects(gateway.verifyToken('private-access-token'), error => error.getStatus() === 401)
+  assert.deepEqual(logs, ['Supabase Auth rejected: host=fixture.supabase.co status=401 code=invalid_api_key'])
+})

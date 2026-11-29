@@ -11,6 +11,7 @@
     "packages/*"
   ],
   "scripts": {
+    "diagnose:auth": "node tools/diagnose-auth.mjs",
     "dev": "npm run dev:education",
     "dev:education": "npm run dev --workspace=@apitech/education-web",
     "dev:admin": "npm run dev --workspace=@apitech/admin-web",

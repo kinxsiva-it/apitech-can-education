@@ -45,7 +45,12 @@ export class SupabaseGateway implements OnModuleInit {
       // Upstream messages can contain private data. Only bounded machine codes
       // are useful here; keep the public response generic and permissions intact.
       const code = isAuthSessionMissingError(error) ? 'session_not_found'
-        : typeof error.code === 'string' && /^[a-z0-9_]{1,64}$/.test(error.code) ? error.code : 'unspecified'
+        : typeof error.code === 'string' && /^[a-z0-9_]{1,64}$/.test(error.code) ? error.code
+        : /invalid api key/i.test(error.message) ? 'invalid_api_key'
+        : /no api key found/i.test(error.message) ? 'missing_api_key'
+        : /jwt expired/i.test(error.message) ? 'jwt_expired'
+        : /invalid jwt/i.test(error.message) ? 'invalid_jwt'
+        : 'unspecified'
       const status = typeof error.status === 'number' && Number.isInteger(error.status) && error.status >= 100 && error.status <= 599 ? error.status : 'unknown'
       this.logger.warn(`Supabase Auth rejected: host=${this.projectHost()} status=${status} code=${code}`)
       if (error.status === 401 || error.status === 403 || error.status === 400) throw new UnauthorizedException('Invalid or expired access token')

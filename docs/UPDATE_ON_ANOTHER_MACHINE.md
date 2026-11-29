@@ -43,6 +43,8 @@ Migration กู้คืนรูปที่อยู่ใน commit นี�
 
 ## ตรวจหลังเปิด
 
+กรณี 401 ที่ยังไม่รู้สาเหตุ ให้รัน `npm run diagnose:auth` จาก root ของ repo แล้วส่งผลได้ คำสั่งอ่านค่า development env ของ Admin ตามลำดับ Vite และ API ตามลำดับไฟล์/ตัวแปร shell ตรวจ URL/Key ว่าตรงกันและเรียก Auth settings แบบอ่านอย่างเดียว ไม่แสดง Key ไม่รับรหัสผ่าน ไม่สมัครหรือส่งเมล และไม่ตรวจ session ผู้ใช้ ค่า `key_accepted` แปลเพียงว่า settings endpoint รับ key ไม่ได้ยืนยันว่า Login/session ใช้ได้ หากแก้ environment ต้อง restart โปรแกรมที่รันอยู่ก่อน
+
 หาก CMS แสดง 401 `Invalid or expired access token` หลังตรวจ env/restart/Login ใหม่แล้ว ให้ดู Terminal ฝั่ง API: ตอนเริ่มมี `Supabase Auth target: <host>` แสดงค่า server ที่ใช้จริง และเมื่อ Auth ปฏิเสธมี `Supabase Auth rejected: host=... status=... code=...` ส่งเฉพาะสองบรรทัดนี้ให้ Dev ได้ ไม่มี token/key/password หรือข้อความ upstream ดิบอยู่ใน log นี้ ค่า status เป็นค่าที่ SDK ส่งกลับ (เช่น session_not_found ถูก SDK แปลงเป็น 400) ไม่ใช่การยืนยันว่า token หมดอายุเสมอ รหัส unspecified ยังต้องตรวจ gateway/provider เพิ่ม ไม่เปลี่ยนสิทธิ์ Admin หรือข้ามการตรวจ token เพื่อแก้ 401
 
 เปิดหน้าเว็บใหม่ ตรวจสมัครด้วยอีเมลทดสอบที่ยังไม่มีบัญชี เห็นคำขอใน CMS และให้ Admin อนุมัติ บัญชี pending ต้องเปิด `/learn` ไม่ได้ ทดสอบนี้ยังต้องใช้บัญชีจริง ไม่ถือว่า automated tests ยืนยันการส่งมอบครบแล้ว
