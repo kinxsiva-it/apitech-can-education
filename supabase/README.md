@@ -1,5 +1,7 @@
 # ฐานข้อมูล Supabase
 
+> นโยบาย Auth ล่าสุด 30 พฤศจิกายน 2026: ปิด Confirm Email บน hosted project ตามเจ้าของอนุญาต สมัครใหม่ใช้ auto-confirm + Admin approval ดู [AUTH_ADMIN_APPROVAL_ONLY.md](../docs/AUTH_ADMIN_APPROVAL_ONLY.md) ข้อความเดิมด้านล่างที่ให้เปิด confirmation เป็นประวัติก่อนเปลี่ยนนโยบาย
+
 โฟลเดอร์นี้เป็นเจ้าของ schema, grants, RLS และ RPC ผ่าน migrations
 Apply migrations ทั้ง 3 ไฟล์บน Project จริงแล้วเมื่อ 13 พฤศจิกายน 2026
 ผลตรวจ RLS/grants/Auth triggers และข้อจำกัดอยู่ใน [บันทึก deployment](../docs/SUPABASE_DEPLOYMENT_2026-11-13.md)

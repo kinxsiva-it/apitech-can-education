@@ -103,8 +103,8 @@ function MemberDialog({
           <dd>{member.institution_name || 'ไม่ระบุ'}</dd>
         </div>
         <div>
-          <dt>ยืนยันอีเมล</dt>
-          <dd>{member.email_confirmed ? 'ยืนยันแล้ว' : 'ยังไม่ยืนยัน'}</dd>
+          <dt>สถานะบัญชี Auth</dt>
+          <dd>{member.email_confirmed ? 'พร้อมเข้าสู่ระบบ (ไม่ได้ยืนยันเจ้าของอีเมล)' : 'ยังไม่พร้อม / บัญชีเดิมที่รอยืนยัน'}</dd>
         </div>
         <div>
           <dt>คำขอล่าสุด</dt>

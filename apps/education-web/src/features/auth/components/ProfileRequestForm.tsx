@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import type { MemberProfile } from '@apitech/contracts'
 import { useAuth } from '../auth-context'
@@ -16,19 +16,24 @@ export function ProfileRequestForm() {
   const [error, setError] = useState<string | null>(null)
   const [retry, setRetry] = useState(0)
   const token = session?.access_token
+  const tokenRef = useRef(token)
+  useEffect(() => { tokenRef.current = token }, [token])
+  const userId = session?.user.id
   useEffect(() => {
-    if (!token) return
+    const loadToken = tokenRef.current
+    if (!loadToken || !userId) return
     const controller = new AbortController()
     let active = true
-    // Clear the previous external profile while loading a new session or explicit retry.
+    // Fetch on owner change or explicit reload, never overwrite edits on JWT rotation.
     // oxlint-disable-next-line react/set-state-in-effect
     setProfile(null); setError(null)
-    getMyProfile(token, controller.signal).then((row) => {
+    getMyProfile(loadToken, controller.signal).then((row) => {
       if (!active) return
+      if (row.user_id !== userId) throw new Error('Profile identity mismatch')
       setProfile(row); setName(row.full_name); setInstitution(row.institution_id ?? (row.institution_other ? 'other' : '')); setOther(row.institution_other ?? '')
     }).catch((cause: unknown) => { if (active) setError(apiErrorMessage(cause)) })
     return () => { active = false; controller.abort() }
-  }, [token, retry])
+  }, [userId, retry])
 
   async function submit(event: FormEvent) {
     event.preventDefault()

@@ -380,6 +380,28 @@
   font-size: 9px;
   color: #7289a7;
 }
+.auth-institution-picker { position: relative; }
+.auth-institution-control { position: relative; }
+.auth-institution-control input { padding-right: 44px; }
+.auth-institution-control > button { position: absolute; inset: 4px 4px 4px auto; display: grid; place-items: center; width: 36px; padding: 0; border: 0; border-radius: 4px; color: #a4bad5; background: transparent; }
+.auth-institution-popup { position: absolute; z-index: 20; top: calc(100% + 6px); width: 100%; border: 1px solid #789bc650; border-radius: 8px; background: #111c2c; box-shadow: 0 18px 38px #0007; overflow: hidden; }
+.auth-institution-popup ul { list-style: none; margin: 0; padding: 5px; max-height: 220px; overflow-y: auto; overscroll-behavior: contain; }
+.auth-institution-popup [role="option"] { display: flex; justify-content: space-between; gap: 12px; padding: 11px 12px; border-radius: 5px; color: #c7d5e7; font-size: 12px; cursor: pointer; overflow-wrap: anywhere; }
+.auth-institution-popup [role="option"].is-highlighted { background: #254064; color: #fff; }
+.auth-institution-popup [aria-selected="true"] { color: #ffb58b; }
+.auth-institution-status { padding: 10px 14px; color: #97aecb; font-size: 11px; }
+.auth-institution-status button { display: block; margin-top: 6px; padding: 6px 10px; border: 1px solid #789bc640; background: #1b2d44; border-radius: 4px; color: #d1def0; }
+.auth-input-error { display: block; color: #f5aa9d; font-size: 11px; line-height: 1.8; }
+.auth-shell input[aria-invalid="true"] { border-color: #dc8075; }
+.auth-email-review { display: grid; gap: 6px; padding: 15px; border: 1px solid #789bc634; border-radius: 7px; background: #152134; font-size: 11px; color: #9eb4d0; }
+.auth-email-review strong { font-size: 14px; font-weight: 500; color: #edf3fc; overflow-wrap: anywhere; }
+.auth-email-review small { font-size: 10px; }
+.auth-signup-steps { display: flex; gap: 10px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0 0 22px; color: #849ab6; font-size: 10px; }
+.auth-signup-steps li { padding: 8px 10px; border: 1px solid #789bc630; border-radius: 5px; }
+.auth-signup-steps [aria-current="step"] { color: #ffb58b; border-color: #ff824b66; background: #ff824b0c; }
+.auth-email-correction { margin-top: 18px; font-size: 11px; line-height: 1.8; }
+.auth-email-correction a { color: #ffb58b; text-decoration: underline; text-underline-offset: 3px; }
+.auth-email-correction p { margin-top: 5px; color: #849ab6; font-size: 10px; }
 .auth-institution .auth-field-hint button {
   background: transparent;
   color: #f5b38c;
