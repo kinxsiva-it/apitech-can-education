@@ -85,7 +85,22 @@ GLB/HTML/SVG/PDF/วิดีโอไม่รับผ่าน upload นี�
 อาจารย์อ่านได้เฉพาะรูปที่อ้างอิงในฉบับเผยแพร่ปัจจุบัน Admin อ่านร่างได้
 เบราว์เซอร์ที่ได้รับข้อมูลไปแล้วอาจเก็บในหน่วยความจำจน reload; การถอนสิทธิ์ห้ามการอ่านครั้งถัดไป ไม่สามารถถอนข้อมูลที่ดาวน์โหลดไปแล้วได้
 รูปที่เคยอัปโหลดถูกเก็บไว้สำหรับประวัติ จึงไม่ลบ Storage object เมื่อเอาบล็อกรูปออก; Dev ต้องออกแบบ retention/orphan cleanup ก่อนปริมาณไฟล์มาก
-หาก upload สำเร็จแต่ลงทะเบียน metadata ไม่สำเร็จ อาจมี orphan file ให้ Dev ตรวจ ไม่เปิดให้ Admin ลบ object ที่อาจอยู่ในเวอร์ชันเก่า
+ตั้งแต่ migration `20261114000100` ระบบสร้าง upload intent ก่อนส่งไฟล์ แล้วลงทะเบียน asset และสถานะ `registered` ใน transaction เดียว หากขั้นตอนอัปโหลด/ลงทะเบียนไม่สำเร็จ API จะขอสิทธิ์ cleanup จาก RPC ก่อนลบผ่าน Storage API หาก metadata commit แล้วแต่ response สูญหาย จะเก็บรูปนั้นไว้ การลงทะเบียนและ cleanup ใช้ row lock เดียวกัน และสถานะ `cleanup` ป้องกันการลงทะเบียนกลับมาช้า
+
+หาก cleanup ล้มเหลวหรือ API process หยุดกลางทาง Dev กู้คืนได้ด้วยคำสั่งต่อไปนี้ (ใช้ `SUPABASE_URL` และ `SUPABASE_SECRET_KEY` ฝั่ง server เท่านั้น):
+
+```powershell
+# ตรวจจำนวนงานก่อน: read-only ไม่มีการ claim หรือลบ
+npm run recover:media
+# ประมวลผลสูงสุด 50 intent ต่อรอบ หลังตรวจ dry run
+npm run recover:media -- --apply
+```
+
+งานที่ยัง uploading ต้องเก่าอย่างน้อย 15 นาทีจึงกู้คืนด้วย worker ได้ คำสั่ง claim ตรวจ asset ซ้ำก่อนลบและรับเฉพาะ path ที่ฐานข้อมูลสร้างสำหรับ intent นั้น ไม่เปิดให้ CMS ลบรูปที่ลงทะเบียนแล้ว งานล้มเหลวคงอยู่สำหรับ Retry; หากต้องการทำอัตโนมัติ Dev ตั้ง scheduler ให้เรียกคำสั่ง apply โดยใช้ server secret ระบบยังไม่ได้ตั้ง scheduler หรือสั่งลบไฟล์บน hosted Storage ในการแก้รอบนี้
+
+ไฟล์ที่เคยลงทะเบียนแต่ไม่ได้เพิ่มลงบทเรียนยังเก็บไว้ตามนโยบายประวัติ รูปค้างก่อน migration ซึ่งไม่มี intent ไม่ถูกกวาดลบอัตโนมัติ ต้องตรวจอ้างอิงทุกเวอร์ชันก่อนวางแผน retention แยกต่างหาก ตาราง intent และการเปลี่ยนสถานะมี audit log; สถานะ cleanup คงไว้เพื่อรองรับ late Storage write ที่กลับมาภายหลัง
+
+การลบใช้ Storage API ตาม [Supabase Delete Objects](https://supabase.com/docs/guides/storage/management/delete-objects) ไม่ลบแถว `storage.objects` ด้วย SQL เพราะไม่ลบไฟล์จริง
 
 ## อีเมลผลพิจารณา
 
@@ -168,7 +183,15 @@ Worker ใช้ privileged key แยกใน process ฝั่ง server เ�
 - กำหนด retention/backup/monitoring และดูแลสิทธิ์บัญชี Admin โดย Dev
 - Automated tests ใช้ mocked Auth/HTTP และ isolated PostgreSQL ไม่ใช่ผลทดสอบ browser/SMTP/Storage ของ hosted project
 
-## ผลตรวจในเครื่องรอบนี้
+## ผลตรวจล่าสุด 14 พฤศจิกายน 2026
+
+หลังแก้รายการ F01–F04: Build ครบทุก workspace ผ่าน, Admin 29, API/worker/recovery 25, isolated DB 14, Education Auth 25, Motor 6 และ Postman 5 รวม 104 tests ผ่าน Lint ไม่มี error มีคำเตือนเดิม 4 รายการ
+
+Migration `20261114000100_cms_upload_recovery.sql` apply บน hosted project แล้ว ตรวจ catalog/permissions สมาชิก/CMS/recovery รวม 26/26 ผ่าน ปรับ allowlist ของ read-only check ให้รองรับ boolean predicates สองตัวที่ Storage RLS ต้องเรียก ไม่เพิ่มสิทธิ์เขียนตารางโดยตรง
+
+ยังต้องทดสอบ hosted upload/download ผ่าน browser จริงก่อน deploy ตั้ง `SUPABASE_SECRET_KEY` ฝั่ง server ก่อนใช้ recovery command (เครื่องนี้ยังไม่มี) และตั้ง scheduler ภายหลัง ไม่ได้รัน hosted cleanup --apply, ส่งอีเมล หรือ deploy แอปในรอบนี้ รายละเอียดใน [PROJECT_REVIEW_2026-11-14.md](PROJECT_REVIEW_2026-11-14.md)
+
+## ผลตรวจฐานเดิมก่อนแก้ F01–F04
 
 ตัวเลข automated checks ด้านล่างเป็นผลก่อนรอบปรับธีมและแยกหน้าสมาชิก/คำขอล่าสุด ไม่ได้รันซ้ำหลังการปรับรอบนั้นตามคำขอ
 เจ้าของรายงานว่าทดสอบ flow สมาชิก, UI และ Draft/Preview/Publish/Restore ด้วยเนื้อหาตัวอย่างผ่านแล้ว

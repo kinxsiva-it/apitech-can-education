@@ -1,5 +1,9 @@
 # แผนพัฒนาร่วมกัน — APITech CAN Education
 
+แผนภาพรวมล่าสุดแบบ 4 เฟส (16 พฤศจิกายน 2026): [PROJECT_PHASES.md](PROJECT_PHASES.md) แยกขอบเขต สิ่งส่งมอบ เกณฑ์ตรวจรับ และสถานะปัจจุบัน ส่วนแผนเก่าด้านล่างเก็บไว้เป็นบริบทของการพัฒนา
+
+อัปเดต 26 พฤศจิกายน 2026: แก้ Auth ก่อนส่งมอบ P1 ครบ R01–R03 และทดสอบจาก Source ZIP ใหม่ suites หลัก 111 กรณีผ่าน ดู [ผลแก้ไข P1 Auth](P1_AUTH_FIXES_2026-11-26.md) ยังรอการสาธิตผ่านบัญชีจริงและการตรวจรับ 6 หน้าจากผู้ว่าจ้าง
+
 สถานะโครงสร้างล่าสุด: ใช้ monorepo แยก `apps/education-web`, `apps/admin-web` และ NestJS ที่ `apps/api`
 ดู [Architecture](ARCHITECTURE.md) และ [ข้อตกลงสมาชิก/CMS](MEMBERSHIP_CMS_AGREEMENTS.md) สำหรับขอบเขตออนไลน์และระบบสมาชิกที่ตกลงภายหลัง
 path `src/`, `public/`, `tests/` ของเว็บเดิมในแผนส่วนเก่าให้อ่านภายใต้ `apps/education-web/`
