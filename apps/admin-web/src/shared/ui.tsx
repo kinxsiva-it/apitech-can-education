@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useId, useRef } from 'react'
 import type { ReactNode } from 'react'
 import { AdminIcon } from './AdminIcon'
 export function Notice({
@@ -60,29 +60,42 @@ export function Modal({
   title,
   children,
   onClose,
+  className = '',
+  descriptionId,
+  role = 'dialog',
 }: {
   title: string
   children: ReactNode
   onClose(): void
+  className?: string
+  descriptionId?: string
+  role?: 'dialog' | 'alertdialog'
 }) {
   const ref = useRef<HTMLDialogElement>(null)
+  const titleId = useId()
   useEffect(() => {
     const dialog = ref.current
+    const previousFocus = document.activeElement
     dialog?.showModal()
-    return () => dialog?.close()
+    return () => {
+      dialog?.close()
+      if (previousFocus instanceof HTMLElement && previousFocus.isConnected) previousFocus.focus()
+    }
   }, [])
   return (
     <dialog
-      className="cms-modal"
+      className={`cms-modal ${className}`}
       ref={ref}
-      aria-labelledby="cms-dialog-title"
+      role={role}
+      aria-labelledby={titleId}
+      aria-describedby={descriptionId}
       onCancel={(event) => {
         event.preventDefault()
         onClose()
       }}
     >
       <header>
-        <h2 id="cms-dialog-title">{title}</h2>
+        <h2 id={titleId}>{title}</h2>
         <button onClick={onClose} aria-label="ปิดหน้าต่าง">
           <AdminIcon name="close" />
         </button>

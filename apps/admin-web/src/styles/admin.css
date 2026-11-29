@@ -276,6 +276,23 @@ td button { min-height: 32px; padding: 6px 11px; font-size: 11px; background: rg
 .cms-modal > header button svg { width: 16px; height: 16px; }
 .cms-modal > p { color: #a1acc0; font-size: 12px; line-height: 2; }
 .cms-modal > .cms-inline { margin-top: 26px; }
+
+/* A compact warning in the same smoky glass system as the workspace. */
+.cms-unsaved-dialog { width: min(480px, calc(100% - 32px)); background: radial-gradient(ellipse at 0 0, rgba(233, 197, 129, .08), transparent 65%), rgba(27, 30, 39, .97); }
+.cms-unsaved-dialog > header { margin-bottom: 22px; }
+.cms-unsaved-dialog h2 { font-size: 19px; }
+.cms-unsaved-symbol { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 18px; border: 1px solid rgba(233, 197, 129, .22); border-radius: 16px; color: var(--cms-warning); background: rgba(233, 197, 129, .08); }
+.cms-unsaved-dialog > p { font-size: 13px; line-height: 1.9; }
+.cms-unsaved-note { margin-top: 16px; padding: 12px 14px; border: 1px solid var(--cms-border-soft); border-radius: 12px; color: var(--cms-text-muted); font-size: 11px; background: rgba(255, 255, 255, .025); }
+.cms-unsaved-actions { justify-content: flex-end; gap: 10px; }
+.cms-unsaved-actions .cms-discard-button { color: var(--cms-warning); border-color: rgba(233, 197, 129, .20); }
+.cms-count-warning { margin: 10px 12px; padding: 12px; border: 1px solid rgba(233, 197, 129, .18); border-radius: 12px; color: var(--cms-warning); background: rgba(233, 197, 129, .05); font-size: 11px; }
+.cms-count-warning button { margin-top: 8px; width: 100%; font-size: 10px; }
+.cms-shell.is-collapsed .cms-count-warning { margin: 8px 4px; padding: 6px; }
+.cms-shell.is-collapsed .cms-count-warning span { display: none; }
+.cms-shell.is-collapsed .cms-count-warning button { font-size: 0; margin: 0; }
+.cms-shell.is-collapsed .cms-count-warning button::before { content: '↻'; font-size: 16px; }
+@media (max-width: 480px) { .cms-unsaved-actions { flex-direction: column-reverse; align-items: stretch; } }
 .cms-form { display: flex; flex-direction: column; gap: 21px; margin-top: 25px; }
 .cms-form .cms-hint { margin: 0; }
 .cms-checkbox { flex-direction: row; align-items: center; gap: 11px; }

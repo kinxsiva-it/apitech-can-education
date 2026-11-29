@@ -1,32 +1,31 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { BrandLogo } from '@apitech/brand'
 import {
-  BrowserRouter,
   Link,
+  RouterProvider,
   Navigate,
   NavLink,
   Outlet,
-  Route,
-  Routes,
   useLocation,
+  useNavigate,
 } from 'react-router-dom'
 import type { AdminNotification, Page } from '@apitech/contracts'
-import { AdminProvider } from '../auth/AdminProvider'
 import { useAdmin } from '../auth/context'
 import { supabase } from '../lib/supabase'
 import { useResource } from '../shared/useResource'
 import { Busy, Notice } from '../shared/ui'
 import { AdminIcon } from '../shared/AdminIcon'
-const Members = lazy(() => import('../features/members/MembersPage'))
-const Institutions = lazy(
+
+export const Members = lazy(() => import('../features/members/MembersPage'))
+export const Institutions = lazy(
   () => import('../features/management/InstitutionsPage'),
 )
-const Notifications = lazy(
+export const Notifications = lazy(
   () => import('../features/management/NotificationsPage'),
 )
-const Audit = lazy(() => import('../features/management/AuditPage'))
-const Emails = lazy(() => import('../features/management/EmailPage'))
-const Content = lazy(() => import('../features/content/ContentPage'))
+export const Audit = lazy(() => import('../features/management/AuditPage'))
+export const Emails = lazy(() => import('../features/management/EmailPage'))
+export const Content = lazy(() => import('../features/content/ContentPage'))
 
 function Brand() {
   return (
@@ -36,7 +35,7 @@ function Brand() {
     </span>
   )
 }
-function Login() {
+export function Login() {
   const [email, setEmail] = useState(''),
     [password, setPassword] = useState(''),
     [busy, setBusy] = useState(false),
@@ -141,10 +140,10 @@ function Login() {
     </main>
   )
 }
-function Protected() {
+export function Protected() {
   const { initialized, session, access, checking, error, refresh, logout } =
     useAdmin()
-  if (!initialized || checking) return <Busy />
+  if (!initialized || (checking && !access)) return <Busy />
   if (!session) return <Navigate to="/login" replace />
   if (error || access?.role !== 'admin' || !access.can_access_education)
     return (
@@ -174,13 +173,14 @@ const navigation = [
   ['/emails', 'สถานะอีเมล', 'mail'],
   ['/audit', 'ประวัติการทำรายการ', 'history'],
 ] as const
-function Shell() {
+export function Shell() {
+  const navigate = useNavigate()
   const { pathname } = useLocation()
   const currentPage =
     navigation.find(([path]) => path === pathname)?.[1] ?? 'Admin Workspace'
   const sidebarRef = useRef<HTMLElement>(null)
   const mobileToggleRef = useRef<HTMLButtonElement>(null)
-  const { session, logout } = useAdmin(),
+  const { session } = useAdmin(),
     [menu, setMenu] = useState(false)
   const [collapsed, setCollapsed] = useState(() => {
     try {
@@ -200,9 +200,10 @@ function Shell() {
   }
   const notifications = useResource<
     Page<AdminNotification> & { unread: number }
-  >('/admin/notifications?limit=20&offset=0')
+  >('/admin/notifications?limit=20&offset=0', { keepDataWhileRefreshing: true })
   const pendingRequests = useResource<Page<unknown>>(
     '/admin/members?status=pending&limit=1&offset=0',
+    { keepDataWhileRefreshing: true },
   )
   const unreadCount =
     notifications.data?.unread ?? notifications.previousData?.unread
@@ -338,6 +339,12 @@ function Shell() {
             </NavLink>
           ))}
         </nav>
+        {(pendingRequests.error || notifications.error) && (
+          <div className="cms-count-warning" role="status">
+            <span>อัปเดตจำนวนไม่สำเร็จ — {pendingCount === undefined ? 'ยังไม่ทราบจำนวนคำขอ' : 'แสดงจำนวนล่าสุดที่โหลดได้'}</span>
+            <button onClick={() => { reload(); reloadPending() }}>ลองอัปเดตจำนวนอีกครั้ง</button>
+          </div>
+        )}
         <div className="cms-sidebar-note">
           <span>
             <AdminIcon name="layers" />
@@ -370,7 +377,7 @@ function Shell() {
             <Link
               className="cms-notification-link"
               to="/notifications"
-              aria-label={`การแจ้งเตือน ${unreadCount ?? 0} รายการที่ยังไม่อ่าน`}
+              aria-label={unreadCount === undefined ? 'การแจ้งเตือน ยังไม่ทราบจำนวนที่ยังไม่อ่าน' : `การแจ้งเตือน ${unreadCount} รายการที่ยังไม่อ่าน`}
             >
               <AdminIcon name="bell" />
               {Boolean(unreadCount) && <span>{unreadCount}</span>}
@@ -390,7 +397,7 @@ function Shell() {
               className="cms-logout"
               aria-label="ออกจากระบบ"
               title="ออกจากระบบ"
-              onClick={() => void logout()}
+              onClick={() => void navigate('/logout')}
             >
               <AdminIcon name="logout" />
               <span>ออกจากระบบ</span>
@@ -412,7 +419,7 @@ function Shell() {
     </div>
   )
 }
-function Dashboard() {
+export function Dashboard() {
   const all = useResource<Page<unknown>>('/admin/members?limit=1&offset=0')
   const pending = useResource<Page<unknown>>(
     '/admin/members?status=pending&limit=1&offset=0',
@@ -540,48 +547,13 @@ function Dashboard() {
     </>
   )
 }
-export default function App() {
-  return (
-    <BrowserRouter>
-      <AdminProvider>
-        <Routes>
-          <Route path="/login" element={<Login />} />
-          <Route element={<Protected />}>
-            <Route element={<Shell />}>
-              <Route index element={<Dashboard />} />
-              <Route
-                path="members"
-                element={<Members key="members" mode="members" />}
-              />
-              <Route
-                path="requests"
-                element={<Members key="requests" mode="requests" />}
-              />
-              <Route path="institutions" element={<Institutions />} />
-              <Route path="notifications" element={<Notifications />} />
-              <Route path="audit" element={<Audit />} />
-              <Route path="emails" element={<Emails />} />
-              <Route
-                path="content/education"
-                element={<Content collection="education" />}
-              />
-              <Route
-                path="content/components"
-                element={<Content collection="components" />}
-              />
-              <Route
-                path="*"
-                element={
-                  <>
-                    <h1>ไม่พบหน้าที่ต้องการ</h1>
-                    <Link to="/">กลับหน้าภาพรวม</Link>
-                  </>
-                }
-              />
-            </Route>
-          </Route>
-        </Routes>
-      </AdminProvider>
-    </BrowserRouter>
-  )
+export function Logout() {
+  const { logout } = useAdmin()
+  useEffect(() => { void logout() }, [logout])
+  return <Busy />
+}
+
+
+export default function App({ router }: { router: ReturnType<typeof import('./router').createAdminRouter> }) {
+  return <RouterProvider router={router} />
 }

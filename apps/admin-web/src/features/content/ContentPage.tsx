@@ -1,5 +1,5 @@
 import { date } from '../../shared/date'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import type {
   ContentBlock,
   ContentCollection,
@@ -14,6 +14,7 @@ import { useResource } from '../../shared/useResource'
 import { Busy, Modal, Notice, Pagination } from '../../shared/ui'
 import { ContentPreview } from './ContentPreview'
 import { TextEditor } from './TextEditor'
+import { UnsavedChangesGuard } from '../../shared/UnsavedChangesGuard'
 
 function moved<T>(items: T[], index: number, delta: number): T[] {
   const result = [...items]
@@ -81,29 +82,6 @@ function Editor({ initial, token }: { initial: ContentState; token: string }) {
   )
   const lesson = document.lessons.find((l) => l.id === selected),
     topic = lesson?.topics.find((t) => t.id === topicId)
-  useEffect(() => {
-    if (!dirty) return
-    const warn = (e: BeforeUnloadEvent) => {
-      e.preventDefault()
-      e.returnValue = ''
-    }
-    window.addEventListener('beforeunload', warn)
-    return () => window.removeEventListener('beforeunload', warn)
-  }, [dirty])
-  useEffect(() => {
-    const guard = (event: MouseEvent) => {
-      if (
-        dirty &&
-        (event.target as Element).closest('a[href]') &&
-        !window.confirm('มีร่างที่ยังไม่บันทึก ต้องการออกจากหน้านี้หรือไม่?')
-      ) {
-        event.preventDefault()
-        event.stopPropagation()
-      }
-    }
-    window.document.addEventListener('click', guard, true)
-    return () => window.document.removeEventListener('click', guard, true)
-  }, [dirty])
   function change(next: ContentDocument) {
     setDocument(next)
     setDirty(true)
@@ -287,6 +265,7 @@ function Editor({ initial, token }: { initial: ContentState; token: string }) {
         </Notice>
       )}
       {message && <Notice success>{message}</Notice>}
+      <UnsavedChangesGuard dirty={dirty} busy={busy} />
       <fieldset className="cms-editor" disabled={busy}>
         <aside className="cms-outline">
           <h2>{initial.key === 'education' ? 'บทเรียน' : 'รายการชิ้นส่วน'}</h2>
@@ -651,8 +630,9 @@ export default function ContentPage({
 }: {
   collection: ContentCollection
 }) {
-  const { data, error, reload, token } = useResource<ContentState>(
+  const { data, error, reload, token, userId } = useResource<ContentState>(
     `/admin/content/${collection}`,
+    { keepDataWhileRefreshing: true },
   )
   return (
     <>
@@ -667,16 +647,17 @@ export default function ContentPage({
           <p>จัดการข้อความและรูปภาพ ลำดับในรายการคือการจัดแสดงหลังเผยแพร่</p>
         </div>
       </div>
-      {error ? (
+      {error && (
         <>
           <Notice>{error}</Notice>
           <button onClick={reload}>ลองโหลดอีกครั้ง</button>
         </>
-      ) : !data ? (
-        <Busy />
-      ) : (
-        <Editor key={collection} initial={data} token={token} />
       )}
+      {data ? (
+        <Editor key={`${userId}:${collection}`} initial={data} token={token} />
+      ) : !error ? (
+        <Busy />
+      ) : null}
     </>
   )
 }
