@@ -24,10 +24,29 @@ const result = await build({
   define: { 'process.env.NODE_ENV': JSON.stringify('production') },
   plugins: [
     {
-      name: 'standalone-motor-asset',
+      name: 'standalone-assets-and-overlays',
       enforce: 'pre',
       transform(code, id) {
         const file = id.replaceAll('\\', '/').split('?')[0]
+        if (file.endsWith('/@react-three/drei/web/Html.js')) {
+          // A label can remount before React has finished tearing down its previous root.
+          // Give each root its own host while Drei reuses the outer positioning element.
+          const create = 'const currentRoot = root.current = ReactDOM.createRoot(el);'
+          const release = 'currentRoot.unmount();'
+          const measure = 'const ele = el.children[0];'
+          if (![create, release, measure].every((snippet) => code.includes(snippet))) {
+            throw new Error('Drei HTML overlay lifecycle changed; verify standalone navigation.')
+          }
+          return code
+            .replace(create, [
+              "const host = document.createElement('div');",
+              "host.style.display = 'contents';",
+              'el.appendChild(host);',
+              'const currentRoot = root.current = ReactDOM.createRoot(host);',
+            ].join('\n'))
+            .replace(release, `host.remove();\n        ${release}`)
+            .replace(measure, 'const ele = el.firstElementChild?.firstElementChild;')
+        }
         if (file.endsWith('/motor-glb/motor-view-config.ts')) {
           if (!code.includes(`'${modelPath}'`)) throw new Error('Motor asset path changed; update the HTML exporter.')
           embeddedModel = true
