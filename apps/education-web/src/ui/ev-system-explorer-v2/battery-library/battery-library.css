@@ -1,0 +1,610 @@
+.batteries {
+  --bat-accent: #7ed6ba;
+  color: #d8e5eb;
+  font-size: 13px;
+}
+.batteries *,
+.batteries *::before,
+.batteries *::after {
+  box-sizing: border-box;
+}
+.batteries button,
+.batteries select {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #344b58;
+  background: #182a34;
+  border-radius: 7px;
+  padding: 10px 13px;
+  cursor: pointer;
+}
+.batteries button {
+  transition:
+    background 0.16s,
+    border-color 0.16s;
+}
+.batteries button:hover {
+  background: #243c47;
+  border-color: #79b7b1;
+}
+.batteries button:focus-visible,
+.batteries select:focus-visible,
+.batteries summary:focus-visible {
+  outline: 2px solid #9cecd6;
+  outline-offset: 3px;
+}
+.batteries button[aria-pressed='true'] {
+  background: #22483f;
+  border-color: #7ed6ba;
+  color: #bff4e5;
+}
+.batteries button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.batteries p {
+  color: #a9bec9;
+  line-height: 1.85;
+  margin: 10px 0;
+}
+.batteries h3 {
+  margin: 8px 0 14px;
+  font-size: 19px;
+  color: #edf6f7;
+}
+.batteries h4 {
+  margin: 16px 0 0;
+  font-size: 13px;
+  color: #8edbc5;
+}
+.batteries-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 26px 0 22px;
+}
+.batteries-heading h2 {
+  font-size: clamp(25px, 3vw, 37px);
+  margin: 8px 0;
+  letter-spacing: -0.8px;
+}
+.batteries-heading h2 em {
+  color: var(--bat-accent);
+  font-style: normal;
+}
+.batteries-kicker {
+  display: block;
+  font:
+    10px ui-monospace,
+    monospace;
+  letter-spacing: 1.4px;
+  color: #82baad;
+  line-height: 1.8;
+}
+.batteries-heading > button {
+  flex-shrink: 0;
+}
+.batteries-tabs {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 17px;
+}
+.batteries-tabs button {
+  flex: 1;
+  text-align: left;
+  min-width: 0;
+}
+.batteries-tabs small {
+  margin-right: 12px;
+  opacity: 0.6;
+}
+.batteries-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 18px;
+}
+.batteries-layout main,
+.batteries-sidebar {
+  min-width: 0;
+}
+.batteries-stage {
+  position: relative;
+  height: clamp(440px, 48vw, 640px);
+  overflow: hidden;
+  border: 1px solid #344953;
+  border-radius: 13px;
+  background: #101c24;
+}
+.batteries-stage-heading {
+  position: absolute;
+  z-index: 2;
+  left: 22px;
+  right: 22px;
+  top: 22px;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  gap: 12px;
+  font:
+    11px ui-monospace,
+    monospace;
+  letter-spacing: 1px;
+}
+.batteries-stage-heading small {
+  display: block;
+  color: #6d8b98;
+  font-size: 8px;
+  margin-top: 8px;
+}
+.batteries-stage-heading > span {
+  font-size: 9px;
+  border: 1px solid #35524e;
+  border-radius: 4px;
+  padding: 8px;
+  height: fit-content;
+  color: #9cc2b7;
+}
+.batteries .batteries-back {
+  position: absolute;
+  top: 78px;
+  left: 20px;
+  z-index: 3;
+  background: #172a34e8;
+  font-size: 11px;
+}
+.batteries-viewport {
+  position: absolute;
+  inset: 0;
+}
+.batteries-canvas {
+  position: absolute;
+  inset: 0;
+}
+.batteries-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.batteries .batteries-labels button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: auto;
+  padding: 5px 8px;
+  background: #13252de6;
+  font:
+    9px ui-monospace,
+    monospace;
+  color: #b8dfd4;
+}
+.batteries-stage-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+  gap: 10px;
+  font-size: 10px;
+  color: #86a0ad;
+}
+.batteries-stage-footer button {
+  pointer-events: auto;
+  font-size: 11px;
+}
+.batteries-fallback {
+  padding: 160px 30px 20px;
+}
+.batteries-panel {
+  border: 1px solid #2c424e;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #172730, #121f27);
+  padding: 20px;
+  margin-top: 15px;
+}
+.batteries-sidebar .batteries-panel:first-child {
+  margin-top: 0;
+}
+.batteries-panel ol,
+.batteries-panel ul {
+  padding-left: 20px;
+  color: #a9bec9;
+  line-height: 1.9;
+}
+.batteries-panel li + li {
+  margin-top: 10px;
+}
+.batteries-panel dl {
+  margin: 0;
+}
+.batteries-panel dt {
+  color: #7695a4;
+  font-size: 11px;
+  margin-top: 17px;
+}
+.batteries-panel dd {
+  margin: 5px 0;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.batteries-panel a {
+  display: block;
+  color: #a0d9cc;
+  line-height: 1.6;
+  padding-top: 12px;
+}
+.batteries-catalog {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+  margin-top: 15px;
+}
+.batteries .batteries-card {
+  text-align: left;
+  border-top: 2px solid var(--battery-color);
+  padding: 18px;
+  background: #14242d;
+}
+.batteries-card > span {
+  font:
+    9px ui-monospace,
+    monospace;
+  color: #8ca6b4;
+  display: block;
+  min-height: 24px;
+}
+.batteries-card > strong {
+  display: flex;
+  justify-content: space-between;
+  color: var(--battery-color);
+  font-size: 24px;
+  padding: 9px 0;
+}
+.batteries-card i {
+  font-style: normal;
+  font-size: 17px;
+}
+.batteries-card small {
+  font-size: 10px;
+  color: #a4bcc9;
+}
+.batteries-card p {
+  font-size: 11px;
+}
+.batteries-card em {
+  font-style: normal;
+  color: #77a297;
+  font-size: 10px;
+}
+.batteries-model-controls label,
+.batteries-control-row label {
+  display: grid;
+  gap: 7px;
+  color: #91adb9;
+  font-size: 11px;
+  min-width: 0;
+  flex: 1;
+}
+.batteries select {
+  width: 100%;
+  min-width: 0;
+}
+.batteries-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+.batteries-part-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.batteries-part-list button {
+  font-size: 11px;
+  padding: 7px;
+}
+.batteries summary {
+  cursor: pointer;
+  color: #b9ded4;
+  font-size: 13px;
+}
+.batteries-table-scroll {
+  overflow-x: auto;
+  margin-top: 14px;
+}
+.batteries table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 750px;
+  font-size: 11px;
+  text-align: left;
+}
+.batteries th,
+.batteries td {
+  padding: 13px;
+  border-bottom: 1px solid #304550;
+  vertical-align: top;
+  line-height: 1.8;
+}
+.batteries th {
+  color: #91d9c3;
+}
+.batteries caption {
+  text-align: left;
+  margin-bottom: 10px;
+  color: #7896a4;
+}
+.batteries-stack {
+  display: flex;
+  align-items: stretch;
+  margin-top: 17px;
+  gap: 6px;
+  text-align: center;
+}
+.batteries-stack > * {
+  flex: 1;
+  padding: 18px 10px;
+  background: #314754;
+  border-radius: 6px;
+}
+.batteries-stack b {
+  background: #34574f;
+  color: #c6f3e4;
+}
+.batteries-stack small {
+  font-size: 10px;
+  font-weight: 400;
+}
+.batteries-section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font:
+    10px ui-monospace,
+    monospace;
+  color: #86adad;
+}
+.batteries-section-title strong {
+  color: #b1e9d5;
+}
+.batteries-control-row {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.batteries .batteries-primary {
+  background: #2d6858;
+  border-color: #81d6bb;
+}
+.batteries-cell-bars {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 27px;
+}
+.batteries-cell-bars > div {
+  min-width: 0;
+  text-align: center;
+  font:
+    11px ui-monospace,
+    monospace;
+  color: #93b4c0;
+}
+.batteries-cell-track {
+  height: 105px;
+  margin: 10px auto;
+  max-width: 48px;
+  border: 1px solid #4b6973;
+  background: #0f1b24;
+  border-radius: 5px;
+  padding: 4px;
+  display: flex;
+  align-items: end;
+}
+.batteries-cell-track i {
+  width: 100%;
+  background: linear-gradient(#8fdfbf, #397c6c);
+  border-radius: 2px;
+  transition: height 0.2s;
+}
+.batteries-cell-bars strong,
+.batteries-cell-bars small,
+.batteries-cell-bars em {
+  display: block;
+  margin-top: 7px;
+  white-space: nowrap;
+}
+.batteries-cell-bars strong {
+  color: #c7f1e2;
+  font-size: 12px;
+}
+.batteries-cell-bars small,
+.batteries-cell-bars em {
+  font-size: 9px;
+  font-style: normal;
+}
+.batteries-cell-bars .is-bleeding em,
+.batteries-cell-bars .is-donor em {
+  color: #f2b176;
+}
+.batteries-cell-bars .is-bleeding i,
+.batteries-cell-bars .is-donor i {
+  background: linear-gradient(#efbd78, #b46c42);
+}
+.batteries-cell-bars .is-receiver .batteries-cell-track {
+  border-color: #a4f7d5;
+  box-shadow: 0 0 14px #4dcc9d38;
+}
+.batteries .batteries-transfer {
+  padding: 14px;
+  border-left: 2px solid #82d6b8;
+  background: #1c342f;
+  margin-top: 22px;
+  font-size: 12px;
+}
+.batteries-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+.batteries-metrics > div {
+  padding: 14px;
+  background: #10212a;
+  border: 1px solid #2a414a;
+  border-radius: 6px;
+}
+.batteries-metrics span {
+  display: block;
+  font-size: 10px;
+  color: #84a5b2;
+  line-height: 1.6;
+}
+.batteries-metrics strong {
+  display: block;
+  color: #c6efdf;
+  font:
+    22px ui-monospace,
+    monospace;
+  margin-top: 10px;
+}
+.batteries-metrics small {
+  font-size: 10px;
+  color: #7ea89b;
+}
+.batteries .batteries-accounting {
+  color: #7eaa9f;
+  font-size: 10px;
+  margin-top: 17px;
+}
+.batteries-balance-lessons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.batteries-balance-lessons article > span {
+  color: #81b9aa;
+  font:
+    10px ui-monospace,
+    monospace;
+}
+@media (max-width: 1100px) {
+  .batteries-layout {
+    grid-template-columns: minmax(0, 1fr) 260px;
+  }
+  .batteries-catalog {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 850px) {
+  .batteries-layout {
+    grid-template-columns: 1fr;
+  }
+  .batteries-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .batteries-sidebar .batteries-panel {
+    margin-top: 0;
+  }
+  .batteries-heading {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+@media (max-width: 520px) {
+  .batteries-tabs {
+    gap: 5px;
+  }
+  .batteries-tabs button {
+    padding: 10px 6px;
+    font-size: 10px;
+    text-align: center;
+  }
+  .batteries-tabs small {
+    display: block;
+    margin: 0 0 7px;
+  }
+  .batteries-stage {
+    height: 450px;
+  }
+  .batteries-stage-heading {
+    left: 14px;
+    right: 14px;
+    font-size: 10px;
+  }
+  .batteries-stage-heading small {
+    max-width: 175px;
+    line-height: 1.7;
+  }
+  .batteries .batteries-back {
+    left: 13px;
+    top: 83px;
+  }
+  .batteries-stage-footer span {
+    max-width: 160px;
+    line-height: 1.8;
+  }
+  .batteries-catalog {
+    gap: 8px;
+  }
+  .batteries .batteries-card {
+    padding: 13px;
+  }
+  .batteries-sidebar,
+  .batteries-balance-lessons {
+    grid-template-columns: 1fr;
+  }
+  .batteries-panel {
+    padding: 15px;
+  }
+  .batteries-cell-bars {
+    gap: 3px;
+  }
+  .batteries-cell-bars strong {
+    font-size: 9px;
+  }
+  .batteries-cell-bars small {
+    font-size: 8px;
+  }
+  .batteries-cell-bars em {
+    font-size: 8px;
+  }
+  .batteries-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .batteries-control-row > label {
+    flex-basis: 100%;
+  }
+  .batteries-control-row button {
+    flex: 1;
+    font-size: 11px;
+  }
+  .batteries-stack {
+    font-size: 10px;
+  }
+}
+
+.ev2 .batteries-tabs { display:grid; grid-template-columns: .7fr repeat(6,minmax(0,1fr)); gap:7px }
+.ev2 .batteries-tabs button { padding:11px; font-size:12px; line-height:1.55 }
+.ev2 .batteries-tabs small { display:block; margin-bottom:3px; font:10px monospace; letter-spacing:1px }
+.battery-overlay { position:absolute; inset:0; z-index:2; pointer-events:none }
+.battery-overlay button { pointer-events:auto }
+.ev2 .battery-overlay .batteries-stage-footer { z-index:2 }
+.ev2 .battery-content { min-width:0 }
+.ev2 .battery-content > * + * { margin-top:14px }
+.ev2 .batteries-sidebar { display:grid; gap:12px; grid-template-columns:minmax(0,1fr) }
+@media(max-width:1040px){.ev2 .batteries-tabs {grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:650px){.ev2 .batteries-tabs {grid-template-columns:repeat(2,minmax(0,1fr))}.ev2 .batteries-tabs button{font-size:11px;padding:8px}.ev2 .batteries-tabs small{display:inline;margin-right:6px}.ev2 .batteries-tabs button:first-child{grid-column:1/-1}}
+.battery-fullscreen{position:absolute;right:16px;top:72px;z-index:4;color:#c8dedf;background:#13252d;border:1px solid #38515b;border-radius:5px;padding:8px 12px;cursor:pointer}
+
+@media(max-width:650px){
+  .battery-overlay .batteries-labels button span{display:none}
+  .battery-overlay .batteries-labels button{font-size:9px;padding:3px 5px}
+}
