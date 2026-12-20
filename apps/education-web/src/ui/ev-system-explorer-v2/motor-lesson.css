@@ -1,0 +1,260 @@
+.motor-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 10px;
+}
+.motor-inputs label {
+  min-width: 0;
+  font-size: 10px;
+  color: #a9bec7;
+}
+.motor-inputs label > span {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  min-height: 30px;
+  line-height: 1.5;
+}
+.motor-inputs small {
+  color: #79aaad;
+  font-size: 9px;
+  white-space: nowrap;
+}
+.motor-inputs input,
+.motor-waveform select {
+  width: 100%;
+  min-width: 0;
+  background: #101e27;
+  color: #d7e8ea;
+  border: 1px solid #3b535d;
+  border-radius: 5px;
+  padding: 10px;
+}
+.motor-inputs input[aria-invalid='true'] {
+  border-color: #ecb07c;
+}
+.motor-inputs .motor-input-range,
+.motor-inputs .motor-input-error {
+  display: block;
+  margin-top: 5px;
+  font-size: 10px;
+  line-height: 1.5;
+  white-space: normal;
+}
+.motor-inputs .motor-input-range {
+  color: #9eb8c6;
+}
+.motor-inputs .motor-input-error {
+  color: #f0b787;
+}
+.motor-waveform {
+  display: grid;
+  gap: 9px;
+  margin: 16px 0;
+  color: #93b0bf;
+  font-size: 11px;
+}
+.motor-reset {
+  border: 1px solid #53645a;
+  color: #dfc49c;
+  border-radius: 5px;
+  background: #2a342f;
+  padding: 9px 13px;
+  font-size: 11px !important;
+}
+.motor-phase-panel h3 {
+  margin-bottom: 17px;
+}
+.motor-pair-description {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.motor-pair-description article {
+  border: 1px solid #31474e;
+  border-radius: 6px;
+  padding: 14px;
+  background: #10212a;
+}
+.motor-pair-description span {
+  color: #bcb390;
+  font:
+    9px ui-monospace,
+    monospace;
+}
+.motor-pair-description h4 {
+  margin: 9px 0;
+  color: #d1e7e3;
+  font-weight: 500;
+  font-size: 16px;
+}
+.motor-pair-description p {
+  color: #8faab4;
+  font-size: 11px;
+  line-height: 1.8;
+  margin: 0;
+}
+.motor-current-graph {
+  width: 100%;
+  display: block;
+  background: #101f27;
+  border: 1px solid #2b414b;
+  border-radius: 8px;
+  margin: 18px 0 13px;
+  padding: 10px;
+}
+.motor-current-graph text {
+  fill: #839ca9;
+  font:
+    10px ui-monospace,
+    monospace;
+}
+.motor-current-values {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.motor-current-values > div {
+  border-left: 2px solid;
+  background: #10222b;
+  padding: 12px;
+}
+.motor-current-values span {
+  color: #97abb5;
+  font:
+    10px ui-monospace,
+    monospace;
+}
+.motor-current-values strong {
+  display: block;
+  color: #d7e9e5;
+  font:
+    24px ui-monospace,
+    monospace;
+  margin: 7px 0;
+}
+.motor-current-values small {
+  font-size: 10px;
+}
+.motor-current-values em {
+  color: #88a9b2;
+  font-size: 9px;
+  font-style: normal;
+}
+.motor-energy-path {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  padding: 15px;
+  margin: 18px 0;
+  background: #20382f;
+  border-radius: 5px;
+  gap: 10px;
+  color: #addec6;
+  font-size: 11px;
+}
+.motor-energy-path b {
+  margin-left: 10px;
+  color: #d6b27c;
+}
+.motor-kinematics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.motor-kinematics > div {
+  border-bottom: 1px solid #ffffff12;
+  padding: 10px 0;
+}
+.motor-kinematics span {
+  display: block;
+  color: #769aa9;
+  font-size: 10px;
+}
+.motor-kinematics strong {
+  display: block;
+  color: #cee6e4;
+  font:
+    17px ui-monospace,
+    monospace;
+  margin-top: 10px;
+}
+.motor-formula {
+  color: #d1b791;
+  font:
+    11px/1.8 ui-monospace,
+    monospace;
+}
+.motor-assumptions,
+.motor-phase-panel details {
+  color: #91a5ad;
+  font-size: 11px;
+  line-height: 1.9;
+}
+.motor-assumptions {
+  padding: 13px;
+  border-left: 2px solid #796b55;
+  background: #262b29;
+}
+.motor-phase-panel summary {
+  cursor: pointer;
+  color: #baded0;
+}
+.motor-phase-panel a {
+  color: #a8d8c9;
+}
+.motor-selection button {
+  margin-top: 15px;
+  padding: 10px 13px;
+  background: #23473e;
+  border: 1px solid #719d8d;
+  border-radius: 5px;
+  color: #c2ebdc;
+}
+.ev2-motor-pair-back {
+  position: absolute;
+  top: 126px;
+  left: 23px;
+  z-index: 3;
+  padding: 9px 12px;
+  background: #17312de8;
+  border: 1px solid #688c80;
+  border-radius: 5px;
+  color: #c2e3d8;
+  font-size: 11px !important;
+}
+.motor-phase-panel .motor-pair-description {
+  grid-template-columns: 1fr;
+}
+@media (max-width: 600px) {
+  .motor-current-values {
+    gap: 5px;
+  }
+  .motor-current-values > div {
+    padding: 9px;
+  }
+  .motor-current-values strong {
+    font-size: 16px;
+  }
+  .motor-current-values em {
+    font-size: 8px;
+  }
+  .motor-pair-description {
+    grid-template-columns: 1fr;
+  }
+  .motor-kinematics strong {
+    font-size: 13px;
+  }
+  .ev2 .ev2-motor-library {
+    top: 126px;
+    right: 12px;
+    max-width: 46%;
+    font-size: 9px !important;
+  }
+  .ev2-motor-pair-back {
+    left: 12px;
+    max-width: 46%;
+    font-size: 9px !important;
+  }
+}
