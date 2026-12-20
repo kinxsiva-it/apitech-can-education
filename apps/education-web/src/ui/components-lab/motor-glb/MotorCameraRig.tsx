@@ -30,8 +30,6 @@ export function MotorCameraRig({ bounds, resetKey }: { bounds: Box3; resetKey: n
     controls.target.copy(frame.center)
     controls.minDistance = frame.radius * 1.3
     controls.maxDistance = distance * 3
-    controls.minPolarAngle = .12
-    controls.maxPolarAngle = Math.PI - .12
     controls.update()
     controls.saveState()
     invalidate()
