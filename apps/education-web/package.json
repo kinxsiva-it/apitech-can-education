@@ -9,7 +9,9 @@
     "export:html": "node scripts/export-html.mjs",
     "preview": "vite preview",
     "test:motor": "node --experimental-strip-types --test tests/motor-model.test.ts",
-    "test:auth:ui": "vitest run"
+    "test:mechanic": "node --experimental-strip-types --test tests/four-stroke-engine.test.ts && vitest run --config vitest.mechanic.config.ts",
+    "test:auth:ui": "vitest run",
+    "test:explorer": "node --experimental-strip-types --test tests/ev-explorer-v2-motion.test.ts tests/motor-library.test.ts tests/battery-balancing.test.ts tests/motor-lesson.test.ts tests/battery-study.test.ts tests/battery-lab.test.ts tests/bms-lesson.test.ts tests/controller-lesson.test.ts && vitest run --config vitest.explorer.config.ts"
   },
   "dependencies": {
     "@apitech/brand": "^0.0.0",
