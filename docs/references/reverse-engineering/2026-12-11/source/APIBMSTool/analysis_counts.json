@@ -1,0 +1,12 @@
+{
+  "APIBMSTool": {
+    "functions": 13751,
+    "c_output": 13688,
+    "unresolved": 2
+  },
+  "XDNProtocolDll": {
+    "functions": 3852,
+    "c_output": 3810,
+    "unresolved": 2
+  }
+}

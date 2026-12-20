@@ -1,0 +1,135 @@
+﻿address,name,category,description,signature_decompiled,used_by_EXE_static_import
+0x10001110,??0Helper@Logger@QsLogging@@QAE@ABV012@@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10001150,??0Helper@Logger@QsLogging@@QAE@W4Level@2@ABVQString@@@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100039f0,??0Logger@QsLogging@@AAE@XZ,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10003b80,??1Helper@Logger@QsLogging@@QAE@XZ,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10003c00,??1Logger@QsLogging@@QAE@XZ,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100011d0,??4Helper@Logger@QsLogging@@QAEAAV012@ABV012@@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10003ea0,?addDestination@Logger@QsLogging@@QAEXV?$QSharedPointer@VDestination@QsLogging@@@@ABVQString@@@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10003f40,?addKeyIfNotExist@Logger@QsLogging@@QAEXABVQString@@@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10004130,?destroyInstance@Logger@QsLogging@@SAXXZ,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10004290,?enqueueWrite@Logger@QsLogging@@AAEXABVQString@@W4Level@2@0@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10004370,?instance@Logger@QsLogging@@SAAAV12@XZ,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100043d0,?levelFromLogMessage@Logger@QsLogging@@SA?AW4Level@2@ABVQString@@PA_N@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100044a0,?loggingLevel@Logger@QsLogging@@QBE?AW4Level@2@XZ,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10004580,?setBasePath@Logger@QsLogging@@QAEXABVQString@@@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100046b0,?setLoggingLevel@Logger@QsLogging@@QAEXW4Level@2@@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10003050,?stream@Helper@Logger@QsLogging@@QAEAAVQDebug@@XZ,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100046c0,?write@Logger@QsLogging@@AAEXABVQString@@W4Level@2@0@Z,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10004750,?writeToLog@Helper@Logger@QsLogging@@AAEXXZ,เสริม: logging,constructor/destructor หรือ utility ของ QsLogging logger,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004b5d0,AnswerReceiveOperateBMSCommand,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตอบรับคำสั่ง BMS ที่ DLL ส่งต่อให้โปรแกรมผู้เรียก,int __cdecl AnswerReceiveOperateBMSCommand(int param_1),False
+0x1004b800,AnswerStartGetBMSProtocolCommand,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตอบรับการเริ่มขอโปรโตคอล BMS,"int __cdecl AnswerStartGetBMSProtocolCommand(int param_1,undefined4 param_2)",False
+0x1004a660,CalibrationSubDeviceRequest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ร้องขอสอบเทียบอุปกรณ์ย่อย,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004a690,ChargeCurrent,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบกระแสชาร์จ,"undefined4 __cdecl ChargeCurrent(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a6b0,ChargeCurrentPWM,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบ PWM ของกระแสชาร์จ,"undefined4 __cdecl ChargeCurrentPWM(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a6d0,ChargeSmallCurrent,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบกระแสชาร์จต่ำ,"undefined4 __cdecl ChargeSmallCurrent(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a6f0,ChargeSmallCurrentPWM,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบ PWM กระแสชาร์จต่ำ,"undefined4 __cdecl ChargeSmallCurrentPWM(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a710,ClearCalibrationY,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ล้างจุดข้อมูล Y สำหรับสอบเทียบ,"ClearCalibrationY(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3,",False
+0x1004ba30,CloseCommunicationHandle,สำคัญต่อ EXE: มี static import,ปิด handle การสื่อสาร,"int __cdecl CloseCommunicationHandle(int param_1,undefined4 param_2)",True
+0x1004a780,DefaultParameter,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,คำสั่งพารามิเตอร์เริ่มต้น,"undefined4 __cdecl DefaultParameter(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a7a0,DischargeCurrent,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบกระแสคายประจุ,"undefined4 __cdecl DischargeCurrent(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a7c0,DischargeCurrentPWM,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบ PWM กระแสคายประจุ,"undefined4 __cdecl DischargeCurrentPWM(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a7e0,DischargeSmallCurrent,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบกระแสคายประจุต่ำ,"undefined4 __cdecl DischargeSmallCurrent(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a800,DischargeSmallCurrentPWM,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบ PWM กระแสคายประจุต่ำ,"undefined4 __cdecl DischargeSmallCurrentPWM(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004bc60,DisconnectDevice,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตัดการเชื่อมต่ออุปกรณ์,"int __cdecl DisconnectDevice(int param_1,undefined4 param_2)",False
+0x1004c310,DownCommunicationConfigData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ส่งค่าตั้งการสื่อสารลงอุปกรณ์,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004c580,DownloadLabModeSettingData,สำคัญต่อ EXE: มี static import,ส่งชุดค่าตั้ง Lab Mode ลงอุปกรณ์,ดู pseudocode (signature อาจคลาดเคลื่อน),True
+0x1004a820,EnterEquipmentCalibration,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เข้าโหมดสอบเทียบเครื่องมือ,"undefined4 __cdecl EnterEquipmentCalibration(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004c7f0,EnterLabMode,สำคัญต่อ EXE: มี static import,เข้า Lab Mode,int __cdecl EnterLabMode(int param_1),True
+0x1004ca20,EnterProgramControlTestMode,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เข้าโหมดทดสอบตามโปรแกรม,int __cdecl EnterProgramControlTestMode(int param_1),False
+0x1004a840,EnterSystemParameter,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เข้าขั้นตั้งพารามิเตอร์ระบบ,"undefined4 __cdecl EnterSystemParameter(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004a860,ExitEquipmentCalibration,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ออกจากโหมดสอบเทียบเครื่องมือ,"undefined4 __cdecl ExitEquipmentCalibration(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004cc50,ExitLabMode,สำคัญต่อ EXE: มี static import,ออกจาก Lab Mode,"void __cdecl ExitLabMode(int param_1,undefined4 param_2)",True
+0x1004cd70,ExitLabModeByVoltage,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ออกจาก Lab Mode พร้อมกำหนดค่าแรงดัน,"ExitLabModeByVoltage(int param_1,QTypedArrayData<unsigned_short> *param_2,undefined4 param_3)",False
+0x1004a880,ExitNoSave,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ออกโดยไม่บันทึก,"undefined4 __cdecl ExitNoSave(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004ceb0,ExitProgramControlTestMode,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ออกจากโหมดทดสอบตามโปรแกรม,"void __cdecl ExitProgramControlTestMode(int param_1,undefined4 param_2)",False
+0x1004cfd0,ExitProgramControlTestModeByVoltage,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ออกจากโหมดทดสอบตามโปรแกรมพร้อมแรงดัน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004a8a0,ExitSave,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ออกพร้อมบันทึก,"undefined4 __cdecl ExitSave(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004d110,GetAvailableDeviceData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านรายการ/ข้อมูลอุปกรณ์ที่ใช้งานได้,int * __cdecl GetAvailableDeviceData(QTypedArrayData<unsigned_short> *param_1),False
+0x1004d310,GetBMSCommunicationData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านข้อมูลการสื่อสาร BMS,"GetBMSCommunicationData(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3)",False
+0x1004a8c0,GetCalibrationAdTestData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านข้อมูล ADC สำหรับการสอบเทียบ,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004a920,GetCalibrationParameter,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านพารามิเตอร์สอบเทียบ,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004d530,GetDeviceAddress,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านที่อยู่อุปกรณ์,"int __cdecl GetDeviceAddress(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x1004d760,GetDeviceInfo,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านข้อมูลอุปกรณ์,"int * __cdecl GetDeviceInfo(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3)",False
+0x1004d990,GetDeviceModeState,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านสถานะโหมดอุปกรณ์,undefined4 __cdecl GetDeviceModeState(int param_1),False
+0x1004dbb0,GetDeviceVersionData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านข้อมูลรุ่น firmware/hardware,"GetDeviceVersionData(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3)",False
+0x1004ddd0,GetReceiveCommandType,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านชนิดคำสั่งที่รับ,undefined4 __cdecl GetReceiveCommandType(undefined4 param_1),False
+0x1004ddf0,InitCommunication,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เริ่มระบบสื่อสาร,"int __cdecl InitCommunication(int param_1,char *param_2,int *param_3,undefined4 param_4)",False
+0x1004a980,InternalResistance,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ขั้นสอบเทียบความต้านทานภายใน,"undefined4 __cdecl InternalResistance(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004e050,LabModeClearOneCellSelfConSumptionCurrentData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ล้างข้อมูลกระแสกินเองของเซลล์หนึ่งช่อง,"LabModeClearOneCellSelfConSumptionCurrentData(int param_1,int param_2,undefined4 param_3)",False
+0x1004e2e0,LabModeGetLoopCurrent,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านกระแสวงรอบใน Lab Mode,"LabModeGetLoopCurrent(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3)",False
+0x1004e540,LabModeGetOneBatteryAllData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านทุกข้อมูลของช่องแบตเตอรี่หนึ่งช่อง,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004e7c0,LabModeGetOneBatteryCurrent,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านกระแสช่องหนึ่ง,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004ea40,LabModeGetOneBatteryVoltage,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านแรงดันช่องหนึ่ง,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004ecc0,LabModeGetProtectionState,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านสถานะการป้องกัน,"LabModeGetProtectionState(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3)",False
+0x1004ef50,LabModeGetRangeBatteryCurrent,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านกระแสหลายช่องในช่วงที่กำหนด,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x1004f1e0,LabModeSetBaseVoltage,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตั้งแรงดันฐาน,"void __cdecl LabModeSetBaseVoltage(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x1004f450,LabModeSetChargeAndDischargeMode,สำคัญต่อ EXE: มี static import,ตั้งโหมดชาร์จ/คายประจุ,"void __cdecl LabModeSetChargeAndDischargeMode(int param_1,undefined4 param_2,undefined4 param_3)",True
+0x1004f6c0,LabModeSetCompensateInternalResistance,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตั้งค่าชดเชยความต้านทานภายใน,"LabModeSetCompensateInternalResistance(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x1004f940,LabModeSetCurrent,สำคัญต่อ EXE: มี static import,ตั้งค่ากระแสใน Lab Mode; wrapper รับ float แล้วส่ง parameter type 3,"void __cdecl LabModeSetCurrent(int param_1,float param_2,undefined4 param_3)",True
+0x1004fbe0,LabModeSetOneBatteryVoltage,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตั้งแรงดันช่องหนึ่ง,"void __cdecl LabModeSetOneBatteryVoltage(int param_1,int param_2,float param_3,undefined4 param_4)",False
+0x1004fea0,LabModeSetParameterData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตั้งพารามิเตอร์ Lab Mode ทั่วไป,"int __cdecl LabModeSetParameterData(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x100500d0,LabModeSetProtectionBoardBatteryNumber,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตั้งจำนวนเซลล์ของบอร์ดป้องกัน,"LabModeSetProtectionBoardBatteryNumber(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x10050340,LabModeSetSignBit,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตั้งกลุ่มบิตสถานะ/ตัวเลือก,"void __cdecl LabModeSetSignBit(int param_1,int param_2,int param_3,undefined4 param_4)",False
+0x100505e0,OnOffWriteLog,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เปิด/ปิดการเขียน log ของ DLL,void __cdecl OnOffWriteLog(char param_1),False
+0x10050600,OnlineDevice,สำคัญต่อ EXE: มี static import,ค้นหา/เชื่อมอุปกรณ์ออนไลน์และรับ handle,"OnlineDevice(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3,",True
+0x10050840,OperatingTemperatureChannel,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,สั่งงานช่องอุณหภูมิ,"int __cdecl OperatingTemperatureChannel(int param_1,int param_2,float param_3)",False
+0x1004a9a0,OtherCalibration,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกขั้นสอบเทียบอื่น,"undefined4 __cdecl OtherCalibration(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x10050aa0,ProgramControlActivateTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบ activation,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10050df0,ProgramControlBMSCellVoltageTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบแรงดันแต่ละเซลล์ของ BMS,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100511f0,ProgramControlBMSChargeOrDischargeCurrentTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบกระแสชาร์จ/คายประจุของ BMS,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10051630,ProgramControlBMSDataMatchingTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบความตรงกันของข้อมูล BMS,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100519e0,ProgramControlBMSNTCTemperatureSimulationTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบจำลองอุณหภูมิ NTC,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10051de0,ProgramControlBMSNTCTemperatureTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบอุณหภูมิ NTC ที่ BMS อ่าน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100521f0,ProgramControlBMSTotalVoltageTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบแรงดันรวม BMS,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100525f0,ProgramControlDischargeOrChargeTemperatureTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบอุณหภูมิป้องกันชาร์จ/คายประจุ,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10052be0,ProgramControlDownPublicParameterData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ส่งพารามิเตอร์ร่วมของชุดทดสอบ,"int __cdecl ProgramControlDownPublicParameterData(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x10052e10,ProgramControlEqualizationTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบ balancing,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100532a0,ProgramControlInternalResistanceTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบความต้านทานภายใน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10053640,ProgramControlOpenCircuitVoltageTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบแรงดันวงจรเปิด,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100539e0,ProgramControlOutputSignalStep,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดขั้นส่งสัญญาณเอาต์พุต,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10053c90,ProgramControlOverChargeCurrentTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบป้องกันกระแสชาร์จเกิน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10054230,ProgramControlOverChargeRecoveryVoltageTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบแรงดันคืนสภาพหลังชาร์จเกิน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100546c0,ProgramControlOverChargeVoltageTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบป้องกันแรงดันชาร์จเกิน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10054c60,ProgramControlOverDischargeCurrentTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบป้องกันกระแสคายประจุเกิน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100551d0,ProgramControlOverDischargeRecoveryVoltageTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบแรงดันคืนสภาพหลังคายประจุเกิน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10055690,ProgramControlOverDischargeVoltageTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบป้องกันแรงดันคายประจุต่ำ,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10055c20,ProgramControlResistanceTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบความต้านทาน,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10055fc0,ProgramControlSHBurn,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดงาน SHBurn; ความหมายของ SH ต้องอาศัยสเปกผู้ผลิต,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100563f0,ProgramControlShortCircuitProtectionTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบป้องกันลัดวงจร,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10056770,ProgramControlSingleCellSelfConsumptionTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบกระแสกินเองของแต่ละเซลล์,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10056b00,ProgramControlStartCombinationTestProject,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เริ่มชุดโครงการทดสอบรวม,"ProgramControlStartCombinationTestProject(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x10056d30,ProgramControlStartTestProject,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เริ่มโครงการทดสอบ,"int __cdecl ProgramControlStartTestProject(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x10056f60,ProgramControlTestGetProjectResult,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,รับผลรวมของโครงการทดสอบ,"ProgramControlTestGetProjectResult(QTypedArrayData<unsigned_short> *param_1,int param_2,int param_3)",False
+0x100571c0,ProgramControlTestGetTestResult,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,รับผลการทดสอบ,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10057350,ProgramControlTestSetParameterData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตั้งพารามิเตอร์การทดสอบทั่วไป,"int __cdecl ProgramControlTestSetParameterData(int param_1,undefined4 param_2,undefined4 param_3)",False
+0x10057580,ProgramControlTotalOvervoltageProtectionTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบป้องกันแรงดันรวมสูง,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10057a80,ProgramControlTotalUndervoltageProtectionTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบป้องกันแรงดันรวมต่ำ,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10057f80,ProgramControlWeakCurrentTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,กำหนดการทดสอบกระแสต่ำ,"void __cdecl ProgramControlWeakCurrentTest(int param_1,undefined4 *param_2)",False
+0x10058240,ReadCommunicationConfigData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านค่าตั้งการสื่อสาร,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10058480,ReadDownloadTemperatureTable,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านตารางอุณหภูมิที่ดาวน์โหลด,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x100586c0,ReadLabModeSettingData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านค่าตั้ง Lab Mode,"ReadLabModeSettingData(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3)",False
+0x100588f0,ReadStatisticsCommand,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านคำสั่ง/ข้อมูลสถิติ,"ReadStatisticsCommand(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3)",False
+0x1004a9c0,RegisterDevice,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ลงทะเบียนอุปกรณ์,"RegisterDevice(int param_1,QTypedArrayData<unsigned_short> *param_2,",False
+0x1004aa00,SaveCalibrationData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,บันทึกค่าการสอบเทียบ,"SaveCalibrationData(int param_1,QTypedArrayData<unsigned_short> *param_2,undefined4 param_3,",False
+0x1004aa30,SaveCalibrationY,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,บันทึกจุด Y ของการสอบเทียบ,"SaveCalibrationY(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3,",False
+0x1004aab0,SaveOtherCalibrationData,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,บันทึกค่าการสอบเทียบชนิดอื่น,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10058b20,SendFinalTestResult,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ส่งผลทดสอบสุดท้าย,"void __cdecl SendFinalTestResult(int param_1,undefined4 param_2,int param_3,int param_4)",False
+0x10058d70,SendGetBMSProtocolCommand,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ส่งคำสั่งขอโปรโตคอล BMS,ดู pseudocode (signature อาจคลาดเคลื่อน),False
+0x10059000,StartLabMode,สำคัญต่อ EXE: มี static import,เริ่มทำงาน Lab Mode หลังเข้าหรือกำหนดค่า,int __cdecl StartLabMode(int param_1),True
+0x10059230,StopCommunication,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,หยุดการสื่อสาร,void StopCommunication(void),False
+0x10059240,StopLabMode,สำคัญต่อ EXE: มี static import,หยุดทำงาน Lab Mode,int __cdecl StopLabMode(int param_1),True
+0x10059470,StopProgramControlTest,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,หยุดการทดสอบตามโปรแกรม,int __cdecl StopProgramControlTest(int param_1),False
+0x1004ab20,SubDevice,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เลือกอุปกรณ์ย่อย,"undefined4 __cdecl SubDevice(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1004ab40,SubDeviceCalibrationExit,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ออกจากการสอบเทียบอุปกรณ์ย่อย,"undefined4 __cdecl SubDeviceCalibrationExit(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x100596a0,SubmitPopupRecoveryResult,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ส่งผลคืนสภาพตามที่ popup ร้องขอ,"undefined4 __cdecl SubmitPopupRecoveryResult(int param_1,undefined1 param_2)",False
+0x1004ab60,TotalSelfConsumption,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ขั้นวัด/สอบเทียบกระแสกินเองรวม,"undefined4 __cdecl TotalSelfConsumption(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x100598d0,UpdateDeviceAddress,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เปลี่ยนที่อยู่อุปกรณ์,"void __cdecl UpdateDeviceAddress(int param_1,int param_2)",False
+0x10059b00,UpgradeJumpIAP,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,สั่งไปโหมด IAP เพื่ออัปเดต firmware,"UpgradeJumpIAP(QTypedArrayData<unsigned_short> *param_1,int param_2,undefined4 param_3)",False
+0x10059d30,UpgradeSetCommand,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,ตั้งคำสั่งอัปเกรด,int __cdecl UpgradeSetCommand(int param_1),False
+0x10059f50,UpgradeUpdateAPPCodeAndJumpAPP,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อัปเดตโค้ด application แล้วกลับเข้า application,"int __cdecl UpgradeUpdateAPPCodeAndJumpAPP(int param_1,undefined4 param_2)",False
+0x1005a170,UpgradeWriteCommand,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เขียนข้อมูลคำสั่งอัปเกรด,"undefined4 __cdecl UpgradeWriteCommand(undefined4 param_1,size_t param_2,void *param_3)",False
+0x1004ab80,ViewSubDeviceVersion,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,อ่านรุ่นของอุปกรณ์ย่อย,"undefined4 __cdecl ViewSubDeviceVersion(int param_1,QTypedArrayData<unsigned_short> *param_2)",False
+0x1005a1e0,WriteDownloadTemperatureTable,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เขียนตารางอุณหภูมิ,int __cdecl WriteDownloadTemperatureTable(int param_1),False
+0x1005a420,WriteStatisticsCommand,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,เขียนคำสั่ง/ข้อมูลสถิติ,"undefined4 __cdecl WriteStatisticsCommand(int param_1,int param_2,int param_3)",False
+0x1004aba0,saveCalibrationSystemParameter,API เพิ่มเติมของ DLL: ไม่พบ static import ใน EXE,บันทึกพารามิเตอร์ระบบสำหรับสอบเทียบ,"saveCalibrationSystemParameter(QTypedArrayData<unsigned_short> *param_1,undefined4 param_2)",False

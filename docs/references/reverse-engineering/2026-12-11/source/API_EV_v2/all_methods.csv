@@ -1,0 +1,511 @@
+﻿token,type,method,rva,category
+0x6000001,API_EVt.My.MyApplication,.cctor,0x469bc,เสริม: .NET/VB generated
+0x6000002,API_EVt.My.MyApplication,__ENCAddToList,0x469cc,เสริม: .NET/VB generated
+0x6000003,API_EVt.My.MyApplication,Main,0x46adc,เสริม: .NET/VB generated
+0x6000004,API_EVt.My.MyApplication,.ctor,0x46b18,เสริม: .NET/VB generated
+0x6000005,API_EVt.My.MyApplication,OnCreateMainForm,0x46b4c,เสริม: .NET/VB generated
+0x6000006,API_EVt.My.MyComputer,.ctor,0x46b64,เสริม: .NET/VB generated
+0x6000007,API_EVt.My.MyProject,.cctor,0x46b70,เสริม: .NET/VB generated
+0x6000008,API_EVt.My.MyProject,get_Computer,0x46ba8,เสริม: .NET/VB generated
+0x6000009,API_EVt.My.MyProject,get_Application,0x46bc4,เสริม: .NET/VB generated
+0x600000a,API_EVt.My.MyProject,get_User,0x46be0,เสริม: .NET/VB generated
+0x600000b,API_EVt.My.MyProject,get_Forms,0x46bfc,เสริม: .NET/VB generated
+0x600000c,API_EVt.My.MyProject,get_WebServices,0x46c18,เสริม: .NET/VB generated
+0x600000d,.MyForms,get_API_EVt,0x46c34,เสริม: .NET/VB generated
+0x600000e,.MyForms,set_API_EVt,0x46c5c,เสริม: .NET/VB generated
+0x600000f,.MyForms,Create__Instance__,0x46ca0,เสริม: .NET/VB generated
+0x6000010,.MyForms,Dispose__Instance__,0x46ddc,เสริม: .NET/VB generated
+0x6000011,.MyForms,.ctor,0x46e08,เสริม: .NET/VB generated
+0x6000012,.MyForms,Equals,0x46e14,เสริม: .NET/VB generated
+0x6000013,.MyForms,GetHashCode,0x46e34,เสริม: .NET/VB generated
+0x6000014,.MyForms,GetType,0x46e4c,เสริม: .NET/VB generated
+0x6000015,.MyForms,ToString,0x46e68,เสริม: .NET/VB generated
+0x6000016,.MyWebServices,Equals,0x46e80,เสริม: .NET/VB generated
+0x6000017,.MyWebServices,GetHashCode,0x46ea0,เสริม: .NET/VB generated
+0x6000018,.MyWebServices,GetType,0x46eb8,เสริม: .NET/VB generated
+0x6000019,.MyWebServices,ToString,0x46ed4,เสริม: .NET/VB generated
+0x600001a,.MyWebServices,Create__Instance__,0x46eec,เสริม: .NET/VB generated
+0x600001b,.MyWebServices,Dispose__Instance__,0x46f18,เสริม: .NET/VB generated
+0x600001c,.MyWebServices,.ctor,0x46f38,เสริม: .NET/VB generated
+0x600001d,.ThreadSafeObjectProvider`1,get_GetInstance,0x46f44,เสริม: .NET/VB generated
+0x600001e,.ThreadSafeObjectProvider`1,.ctor,0x46f78,เสริม: .NET/VB generated
+0x600001f,API_EVt.My.InternalXmlHelper,.ctor,0x462f4,เสริม: .NET/VB generated
+0x6000020,API_EVt.My.InternalXmlHelper,get_Value,0x46300,เสริม: .NET/VB generated
+0x6000021,API_EVt.My.InternalXmlHelper,set_Value,0x46360,เสริม: .NET/VB generated
+0x6000022,API_EVt.My.InternalXmlHelper,get_AttributeValue,0x463c0,เสริม: .NET/VB generated
+0x6000023,API_EVt.My.InternalXmlHelper,set_AttributeValue,0x46428,เสริม: .NET/VB generated
+0x6000024,API_EVt.My.InternalXmlHelper,get_AttributeValue,0x46488,เสริม: .NET/VB generated
+0x6000025,API_EVt.My.InternalXmlHelper,set_AttributeValue,0x464a8,เสริม: .NET/VB generated
+0x6000026,API_EVt.My.InternalXmlHelper,CreateAttribute,0x464b8,เสริม: .NET/VB generated
+0x6000027,API_EVt.My.InternalXmlHelper,CreateNamespaceAttribute,0x464e4,เสริม: .NET/VB generated
+0x6000028,API_EVt.My.InternalXmlHelper,RemoveNamespaceAttributes,0x4650c,เสริม: .NET/VB generated
+0x6000029,API_EVt.My.InternalXmlHelper,RemoveNamespaceAttributes,0x4656c,เสริม: .NET/VB generated
+0x600002a,API_EVt.My.InternalXmlHelper,RemoveNamespaceAttributes,0x465e0,เสริม: .NET/VB generated
+0x600002b,.RemoveNamespaceAttributesClosure,.ctor,0x46784,เสริม: .NET/VB generated
+0x600002c,.RemoveNamespaceAttributesClosure,ProcessXElement,0x467a4,เสริม: .NET/VB generated
+0x600002d,.RemoveNamespaceAttributesClosure,ProcessObject,0x467d0,เสริม: .NET/VB generated
+0x600002e,API_EVt.API_EVt,.cctor,0x46f84,เสริม: สร้าง/ดูแลหน้าจอ
+0x600002f,API_EVt.API_EVt,.ctor,0x46f94,เสริม: สร้าง/ดูแลหน้าจอ
+0x6000030,API_EVt.API_EVt,__ENCAddToList,0x46ff0,เสริม: สร้าง/ดูแลหน้าจอ
+0x6000031,API_EVt.API_EVt,Dispose,0x47100,เสริม: สร้าง/ดูแลหน้าจอ
+0x6000032,API_EVt.API_EVt,InitializeComponent,0x47150,เสริม: สร้าง/ดูแลหน้าจอ
+0x6000033,API_EVt.API_EVt,get_ComboBox3,0x51c88,เสริม: property accessor ของหน้าจอ
+0x6000034,API_EVt.API_EVt,set_ComboBox3,0x51ca0,เสริม: property accessor ของหน้าจอ
+0x6000035,API_EVt.API_EVt,get_Label5,0x51cac,เสริม: property accessor ของหน้าจอ
+0x6000036,API_EVt.API_EVt,set_Label5,0x51cc4,เสริม: property accessor ของหน้าจอ
+0x6000037,API_EVt.API_EVt,get_GroupBox2,0x51cd0,เสริม: property accessor ของหน้าจอ
+0x6000038,API_EVt.API_EVt,set_GroupBox2,0x51ce8,เสริม: property accessor ของหน้าจอ
+0x6000039,API_EVt.API_EVt,get_CheckBox1,0x51cf4,เสริม: property accessor ของหน้าจอ
+0x600003a,API_EVt.API_EVt,set_CheckBox1,0x51d0c,เสริม: property accessor ของหน้าจอ
+0x600003b,API_EVt.API_EVt,get_NumericUpDown1,0x51d18,เสริม: property accessor ของหน้าจอ
+0x600003c,API_EVt.API_EVt,set_NumericUpDown1,0x51d30,เสริม: property accessor ของหน้าจอ
+0x600003d,API_EVt.API_EVt,get_Label8,0x51d3c,เสริม: property accessor ของหน้าจอ
+0x600003e,API_EVt.API_EVt,set_Label8,0x51d54,เสริม: property accessor ของหน้าจอ
+0x600003f,API_EVt.API_EVt,get_CB_SerialPort,0x51d60,เสริม: property accessor ของหน้าจอ
+0x6000040,API_EVt.API_EVt,set_CB_SerialPort,0x51d78,เสริม: property accessor ของหน้าจอ
+0x6000041,API_EVt.API_EVt,get_Connect,0x51d84,เสริม: property accessor ของหน้าจอ
+0x6000042,API_EVt.API_EVt,set_Connect,0x51d9c,เสริม: property accessor ของหน้าจอ
+0x6000043,API_EVt.API_EVt,get_ComboBox5,0x51dfc,เสริม: property accessor ของหน้าจอ
+0x6000044,API_EVt.API_EVt,set_ComboBox5,0x51e14,เสริม: property accessor ของหน้าจอ
+0x6000045,API_EVt.API_EVt,get_Label9,0x51e20,เสริม: property accessor ของหน้าจอ
+0x6000046,API_EVt.API_EVt,set_Label9,0x51e38,เสริม: property accessor ของหน้าจอ
+0x6000047,API_EVt.API_EVt,get_MotorParameter,0x51e44,เสริม: property accessor ของหน้าจอ
+0x6000048,API_EVt.API_EVt,set_MotorParameter,0x51e5c,เสริม: property accessor ของหน้าจอ
+0x6000049,API_EVt.API_EVt,get_OperateStatus,0x51e68,เสริม: property accessor ของหน้าจอ
+0x600004a,API_EVt.API_EVt,set_OperateStatus,0x51e80,เสริม: property accessor ของหน้าจอ
+0x600004b,API_EVt.API_EVt,get_ErrorStatus,0x51e8c,เสริม: property accessor ของหน้าจอ
+0x600004c,API_EVt.API_EVt,set_ErrorStatus,0x51ea4,เสริม: property accessor ของหน้าจอ
+0x600004d,API_EVt.API_EVt,get_PowerSupply,0x51eb0,เสริม: property accessor ของหน้าจอ
+0x600004e,API_EVt.API_EVt,set_PowerSupply,0x51ec8,เสริม: property accessor ของหน้าจอ
+0x600004f,API_EVt.API_EVt,get_TabControl2,0x51ed4,เสริม: property accessor ของหน้าจอ
+0x6000050,API_EVt.API_EVt,set_TabControl2,0x51eec,เสริม: property accessor ของหน้าจอ
+0x6000051,API_EVt.API_EVt,get_Label10,0x51ef8,เสริม: property accessor ของหน้าจอ
+0x6000052,API_EVt.API_EVt,set_Label10,0x51f10,เสริม: property accessor ของหน้าจอ
+0x6000053,API_EVt.API_EVt,get_Panel1,0x51f1c,เสริม: property accessor ของหน้าจอ
+0x6000054,API_EVt.API_EVt,set_Panel1,0x51f34,เสริม: property accessor ของหน้าจอ
+0x6000055,API_EVt.API_EVt,get_Label4,0x51f40,เสริม: property accessor ของหน้าจอ
+0x6000056,API_EVt.API_EVt,set_Label4,0x51f58,เสริม: property accessor ของหน้าจอ
+0x6000057,API_EVt.API_EVt,get_TextBox5,0x51f64,เสริม: property accessor ของหน้าจอ
+0x6000058,API_EVt.API_EVt,set_TextBox5,0x51f7c,เสริม: property accessor ของหน้าจอ
+0x6000059,API_EVt.API_EVt,get_TB_DCBusCurrentMax,0x51f88,เสริม: property accessor ของหน้าจอ
+0x600005a,API_EVt.API_EVt,set_TB_DCBusCurrentMax,0x51fa0,เสริม: property accessor ของหน้าจอ
+0x600005b,API_EVt.API_EVt,get_Label3,0x51fac,เสริม: property accessor ของหน้าจอ
+0x600005c,API_EVt.API_EVt,set_Label3,0x51fc4,เสริม: property accessor ของหน้าจอ
+0x600005d,API_EVt.API_EVt,get_Label2,0x51fd0,เสริม: property accessor ของหน้าจอ
+0x600005e,API_EVt.API_EVt,set_Label2,0x51fe8,เสริม: property accessor ของหน้าจอ
+0x600005f,API_EVt.API_EVt,get_Label1,0x51ff4,เสริม: property accessor ของหน้าจอ
+0x6000060,API_EVt.API_EVt,set_Label1,0x5200c,เสริม: property accessor ของหน้าจอ
+0x6000061,API_EVt.API_EVt,get_TextBox3,0x52018,เสริม: property accessor ของหน้าจอ
+0x6000062,API_EVt.API_EVt,set_TextBox3,0x52030,เสริม: property accessor ของหน้าจอ
+0x6000063,API_EVt.API_EVt,get_TextBox2,0x5203c,เสริม: property accessor ของหน้าจอ
+0x6000064,API_EVt.API_EVt,set_TextBox2,0x52054,เสริม: property accessor ของหน้าจอ
+0x6000065,API_EVt.API_EVt,get_TextBox1,0x52060,เสริม: property accessor ของหน้าจอ
+0x6000066,API_EVt.API_EVt,set_TextBox1,0x52078,เสริม: property accessor ของหน้าจอ
+0x6000067,API_EVt.API_EVt,get_Label6,0x52084,เสริม: property accessor ของหน้าจอ
+0x6000068,API_EVt.API_EVt,set_Label6,0x5209c,เสริม: property accessor ของหน้าจอ
+0x6000069,API_EVt.API_EVt,get_TextBox6,0x520a8,เสริม: property accessor ของหน้าจอ
+0x600006a,API_EVt.API_EVt,set_TextBox6,0x520c0,เสริม: property accessor ของหน้าจอ
+0x600006b,API_EVt.API_EVt,get_TextBox7,0x520cc,เสริม: property accessor ของหน้าจอ
+0x600006c,API_EVt.API_EVt,set_TextBox7,0x520e4,เสริม: property accessor ของหน้าจอ
+0x600006d,API_EVt.API_EVt,get_Label7,0x520f0,เสริม: property accessor ของหน้าจอ
+0x600006e,API_EVt.API_EVt,set_Label7,0x52108,เสริม: property accessor ของหน้าจอ
+0x600006f,API_EVt.API_EVt,get_Label11,0x52114,เสริม: property accessor ของหน้าจอ
+0x6000070,API_EVt.API_EVt,set_Label11,0x5212c,เสริม: property accessor ของหน้าจอ
+0x6000071,API_EVt.API_EVt,get_Label12,0x52138,เสริม: property accessor ของหน้าจอ
+0x6000072,API_EVt.API_EVt,set_Label12,0x52150,เสริม: property accessor ของหน้าจอ
+0x6000073,API_EVt.API_EVt,get_TextBox8,0x5215c,เสริม: property accessor ของหน้าจอ
+0x6000074,API_EVt.API_EVt,set_TextBox8,0x52174,เสริม: property accessor ของหน้าจอ
+0x6000075,API_EVt.API_EVt,get_TextBox9,0x52180,เสริม: property accessor ของหน้าจอ
+0x6000076,API_EVt.API_EVt,set_TextBox9,0x52198,เสริม: property accessor ของหน้าจอ
+0x6000077,API_EVt.API_EVt,get_TextBox10,0x521a4,เสริม: property accessor ของหน้าจอ
+0x6000078,API_EVt.API_EVt,set_TextBox10,0x521bc,เสริม: property accessor ของหน้าจอ
+0x6000079,API_EVt.API_EVt,get_Label13,0x521c8,เสริม: property accessor ของหน้าจอ
+0x600007a,API_EVt.API_EVt,set_Label13,0x521e0,เสริม: property accessor ของหน้าจอ
+0x600007b,API_EVt.API_EVt,get_ComboBox1,0x521ec,เสริม: property accessor ของหน้าจอ
+0x600007c,API_EVt.API_EVt,set_ComboBox1,0x52204,เสริม: property accessor ของหน้าจอ
+0x600007d,API_EVt.API_EVt,get_Label14,0x52210,เสริม: property accessor ของหน้าจอ
+0x600007e,API_EVt.API_EVt,set_Label14,0x52228,เสริม: property accessor ของหน้าจอ
+0x600007f,API_EVt.API_EVt,get_TextBox13,0x52234,เสริม: property accessor ของหน้าจอ
+0x6000080,API_EVt.API_EVt,set_TextBox13,0x5224c,เสริม: property accessor ของหน้าจอ
+0x6000081,API_EVt.API_EVt,get_Label17,0x52258,เสริม: property accessor ของหน้าจอ
+0x6000082,API_EVt.API_EVt,set_Label17,0x52270,เสริม: property accessor ของหน้าจอ
+0x6000083,API_EVt.API_EVt,get_Label16,0x5227c,เสริม: property accessor ของหน้าจอ
+0x6000084,API_EVt.API_EVt,set_Label16,0x52294,เสริม: property accessor ของหน้าจอ
+0x6000085,API_EVt.API_EVt,get_TextBox12,0x522a0,เสริม: property accessor ของหน้าจอ
+0x6000086,API_EVt.API_EVt,set_TextBox12,0x522b8,เสริม: property accessor ของหน้าจอ
+0x6000087,API_EVt.API_EVt,get_Label15,0x522c4,เสริม: property accessor ของหน้าจอ
+0x6000088,API_EVt.API_EVt,set_Label15,0x522dc,เสริม: property accessor ของหน้าจอ
+0x6000089,API_EVt.API_EVt,get_TextBox11,0x522e8,เสริม: property accessor ของหน้าจอ
+0x600008a,API_EVt.API_EVt,set_TextBox11,0x52300,เสริม: property accessor ของหน้าจอ
+0x600008b,API_EVt.API_EVt,get_TB_MotorSpeed,0x5230c,เสริม: property accessor ของหน้าจอ
+0x600008c,API_EVt.API_EVt,set_TB_MotorSpeed,0x52324,เสริม: property accessor ของหน้าจอ
+0x600008d,API_EVt.API_EVt,get_Label18,0x52330,เสริม: property accessor ของหน้าจอ
+0x600008e,API_EVt.API_EVt,set_Label18,0x52348,เสริม: property accessor ของหน้าจอ
+0x600008f,API_EVt.API_EVt,get_TextBox21,0x52354,เสริม: property accessor ของหน้าจอ
+0x6000090,API_EVt.API_EVt,set_TextBox21,0x5236c,เสริม: property accessor ของหน้าจอ
+0x6000091,API_EVt.API_EVt,get_TB_MosfetTemp,0x52378,เสริม: property accessor ของหน้าจอ
+0x6000092,API_EVt.API_EVt,set_TB_MosfetTemp,0x52390,เสริม: property accessor ของหน้าจอ
+0x6000093,API_EVt.API_EVt,get_TB_MCUTemp,0x5239c,เสริม: property accessor ของหน้าจอ
+0x6000094,API_EVt.API_EVt,set_TB_MCUTemp,0x523b4,เสริม: property accessor ของหน้าจอ
+0x6000095,API_EVt.API_EVt,get_TextBox18,0x523c0,เสริม: property accessor ของหน้าจอ
+0x6000096,API_EVt.API_EVt,set_TextBox18,0x523d8,เสริม: property accessor ของหน้าจอ
+0x6000097,API_EVt.API_EVt,get_TB_PhaseCurrent,0x523e4,เสริม: property accessor ของหน้าจอ
+0x6000098,API_EVt.API_EVt,set_TB_PhaseCurrent,0x523fc,เสริม: property accessor ของหน้าจอ
+0x6000099,API_EVt.API_EVt,get_TB_DCBusCurrent,0x52408,เสริม: property accessor ของหน้าจอ
+0x600009a,API_EVt.API_EVt,set_TB_DCBusCurrent,0x52420,เสริม: property accessor ของหน้าจอ
+0x600009b,API_EVt.API_EVt,get_TB_DCBusVoltage,0x5242c,เสริม: property accessor ของหน้าจอ
+0x600009c,API_EVt.API_EVt,set_TB_DCBusVoltage,0x52444,เสริม: property accessor ของหน้าจอ
+0x600009d,API_EVt.API_EVt,get_Label25,0x52450,เสริม: property accessor ของหน้าจอ
+0x600009e,API_EVt.API_EVt,set_Label25,0x52468,เสริม: property accessor ของหน้าจอ
+0x600009f,API_EVt.API_EVt,get_Label24,0x52474,เสริม: property accessor ของหน้าจอ
+0x60000a0,API_EVt.API_EVt,set_Label24,0x5248c,เสริม: property accessor ของหน้าจอ
+0x60000a1,API_EVt.API_EVt,get_Label23,0x52498,เสริม: property accessor ของหน้าจอ
+0x60000a2,API_EVt.API_EVt,set_Label23,0x524b0,เสริม: property accessor ของหน้าจอ
+0x60000a3,API_EVt.API_EVt,get_Label22,0x524bc,เสริม: property accessor ของหน้าจอ
+0x60000a4,API_EVt.API_EVt,set_Label22,0x524d4,เสริม: property accessor ของหน้าจอ
+0x60000a5,API_EVt.API_EVt,get_Label21,0x524e0,เสริม: property accessor ของหน้าจอ
+0x60000a6,API_EVt.API_EVt,set_Label21,0x524f8,เสริม: property accessor ของหน้าจอ
+0x60000a7,API_EVt.API_EVt,get_Label20,0x52504,เสริม: property accessor ของหน้าจอ
+0x60000a8,API_EVt.API_EVt,set_Label20,0x5251c,เสริม: property accessor ของหน้าจอ
+0x60000a9,API_EVt.API_EVt,get_Label19,0x52528,เสริม: property accessor ของหน้าจอ
+0x60000aa,API_EVt.API_EVt,set_Label19,0x52540,เสริม: property accessor ของหน้าจอ
+0x60000ab,API_EVt.API_EVt,get_Label30,0x5254c,เสริม: property accessor ของหน้าจอ
+0x60000ac,API_EVt.API_EVt,set_Label30,0x52564,เสริม: property accessor ของหน้าจอ
+0x60000ad,API_EVt.API_EVt,get_Label29,0x52570,เสริม: property accessor ของหน้าจอ
+0x60000ae,API_EVt.API_EVt,set_Label29,0x52588,เสริม: property accessor ของหน้าจอ
+0x60000af,API_EVt.API_EVt,get_Label28,0x52594,เสริม: property accessor ของหน้าจอ
+0x60000b0,API_EVt.API_EVt,set_Label28,0x525ac,เสริม: property accessor ของหน้าจอ
+0x60000b1,API_EVt.API_EVt,get_Label27,0x525b8,เสริม: property accessor ของหน้าจอ
+0x60000b2,API_EVt.API_EVt,set_Label27,0x525d0,เสริม: property accessor ของหน้าจอ
+0x60000b3,API_EVt.API_EVt,get_TextBox26,0x525dc,เสริม: property accessor ของหน้าจอ
+0x60000b4,API_EVt.API_EVt,set_TextBox26,0x525f4,เสริม: property accessor ของหน้าจอ
+0x60000b5,API_EVt.API_EVt,get_TextBox25,0x52600,เสริม: property accessor ของหน้าจอ
+0x60000b6,API_EVt.API_EVt,set_TextBox25,0x52618,เสริม: property accessor ของหน้าจอ
+0x60000b7,API_EVt.API_EVt,get_TB_ThrottleVoltage,0x52624,เสริม: property accessor ของหน้าจอ
+0x60000b8,API_EVt.API_EVt,set_TB_ThrottleVoltage,0x5263c,เสริม: property accessor ของหน้าจอ
+0x60000b9,API_EVt.API_EVt,get_TextBox23,0x52648,เสริม: property accessor ของหน้าจอ
+0x60000ba,API_EVt.API_EVt,set_TextBox23,0x52660,เสริม: property accessor ของหน้าจอ
+0x60000bb,API_EVt.API_EVt,get_Label26,0x5266c,เสริม: property accessor ของหน้าจอ
+0x60000bc,API_EVt.API_EVt,set_Label26,0x52684,เสริม: property accessor ของหน้าจอ
+0x60000bd,API_EVt.API_EVt,get_TextBox22,0x52690,เสริม: property accessor ของหน้าจอ
+0x60000be,API_EVt.API_EVt,set_TextBox22,0x526a8,เสริม: property accessor ของหน้าจอ
+0x60000bf,API_EVt.API_EVt,get_Button1,0x526b4,เสริม: property accessor ของหน้าจอ
+0x60000c0,API_EVt.API_EVt,set_Button1,0x526cc,เสริม: property accessor ของหน้าจอ
+0x60000c1,API_EVt.API_EVt,get_Label37,0x526d8,เสริม: property accessor ของหน้าจอ
+0x60000c2,API_EVt.API_EVt,set_Label37,0x526f0,เสริม: property accessor ของหน้าจอ
+0x60000c3,API_EVt.API_EVt,get_Label36,0x526fc,เสริม: property accessor ของหน้าจอ
+0x60000c4,API_EVt.API_EVt,set_Label36,0x52714,เสริม: property accessor ของหน้าจอ
+0x60000c5,API_EVt.API_EVt,get_Label35,0x52720,เสริม: property accessor ของหน้าจอ
+0x60000c6,API_EVt.API_EVt,set_Label35,0x52738,เสริม: property accessor ของหน้าจอ
+0x60000c7,API_EVt.API_EVt,get_Lb_DCBusCurrent,0x52744,เสริม: property accessor ของหน้าจอ
+0x60000c8,API_EVt.API_EVt,set_Lb_DCBusCurrent,0x5275c,เสริม: property accessor ของหน้าจอ
+0x60000c9,API_EVt.API_EVt,get_Lb_DCBusVolt,0x52768,เสริม: property accessor ของหน้าจอ
+0x60000ca,API_EVt.API_EVt,set_Lb_DCBusVolt,0x52780,เสริม: property accessor ของหน้าจอ
+0x60000cb,API_EVt.API_EVt,get_Lb_MotorSpeed,0x5278c,เสริม: property accessor ของหน้าจอ
+0x60000cc,API_EVt.API_EVt,set_Lb_MotorSpeed,0x527a4,เสริม: property accessor ของหน้าจอ
+0x60000cd,API_EVt.API_EVt,get_Label31,0x527b0,เสริม: property accessor ของหน้าจอ
+0x60000ce,API_EVt.API_EVt,set_Label31,0x527c8,เสริม: property accessor ของหน้าจอ
+0x60000cf,API_EVt.API_EVt,get_GroupBox1,0x527d4,เสริม: property accessor ของหน้าจอ
+0x60000d0,API_EVt.API_EVt,set_GroupBox1,0x527ec,เสริม: property accessor ของหน้าจอ
+0x60000d1,API_EVt.API_EVt,get_Label45,0x527f8,เสริม: property accessor ของหน้าจอ
+0x60000d2,API_EVt.API_EVt,set_Label45,0x52810,เสริม: property accessor ของหน้าจอ
+0x60000d3,API_EVt.API_EVt,get_Label44,0x5281c,เสริม: property accessor ของหน้าจอ
+0x60000d4,API_EVt.API_EVt,set_Label44,0x52834,เสริม: property accessor ของหน้าจอ
+0x60000d5,API_EVt.API_EVt,get_Label43,0x52840,เสริม: property accessor ของหน้าจอ
+0x60000d6,API_EVt.API_EVt,set_Label43,0x52858,เสริม: property accessor ของหน้าจอ
+0x60000d7,API_EVt.API_EVt,get_Label42,0x52864,เสริม: property accessor ของหน้าจอ
+0x60000d8,API_EVt.API_EVt,set_Label42,0x5287c,เสริม: property accessor ของหน้าจอ
+0x60000d9,API_EVt.API_EVt,get_Label41,0x52888,เสริม: property accessor ของหน้าจอ
+0x60000da,API_EVt.API_EVt,set_Label41,0x528a0,เสริม: property accessor ของหน้าจอ
+0x60000db,API_EVt.API_EVt,get_Label40,0x528ac,เสริม: property accessor ของหน้าจอ
+0x60000dc,API_EVt.API_EVt,set_Label40,0x528c4,เสริม: property accessor ของหน้าจอ
+0x60000dd,API_EVt.API_EVt,get_Label39,0x528d0,เสริม: property accessor ของหน้าจอ
+0x60000de,API_EVt.API_EVt,set_Label39,0x528e8,เสริม: property accessor ของหน้าจอ
+0x60000df,API_EVt.API_EVt,get_Label38,0x528f4,เสริม: property accessor ของหน้าจอ
+0x60000e0,API_EVt.API_EVt,set_Label38,0x5290c,เสริม: property accessor ของหน้าจอ
+0x60000e1,API_EVt.API_EVt,get_Button9,0x52918,เสริม: property accessor ของหน้าจอ
+0x60000e2,API_EVt.API_EVt,set_Button9,0x52930,เสริม: property accessor ของหน้าจอ
+0x60000e3,API_EVt.API_EVt,get_Button8,0x5293c,เสริม: property accessor ของหน้าจอ
+0x60000e4,API_EVt.API_EVt,set_Button8,0x52954,เสริม: property accessor ของหน้าจอ
+0x60000e5,API_EVt.API_EVt,get_Bt_OverCurrent,0x52960,เสริม: property accessor ของหน้าจอ
+0x60000e6,API_EVt.API_EVt,set_Bt_OverCurrent,0x52978,เสริม: property accessor ของหน้าจอ
+0x60000e7,API_EVt.API_EVt,get_Button6,0x52984,เสริม: property accessor ของหน้าจอ
+0x60000e8,API_EVt.API_EVt,set_Button6,0x5299c,เสริม: property accessor ของหน้าจอ
+0x60000e9,API_EVt.API_EVt,get_Bt_UnderVoltage,0x529a8,เสริม: property accessor ของหน้าจอ
+0x60000ea,API_EVt.API_EVt,set_Bt_UnderVoltage,0x529c0,เสริม: property accessor ของหน้าจอ
+0x60000eb,API_EVt.API_EVt,get_Button4,0x529cc,เสริม: property accessor ของหน้าจอ
+0x60000ec,API_EVt.API_EVt,set_Button4,0x529e4,เสริม: property accessor ของหน้าจอ
+0x60000ed,API_EVt.API_EVt,get_Button3,0x529f0,เสริม: property accessor ของหน้าจอ
+0x60000ee,API_EVt.API_EVt,set_Button3,0x52a08,เสริม: property accessor ของหน้าจอ
+0x60000ef,API_EVt.API_EVt,get_Button2,0x52a14,เสริม: property accessor ของหน้าจอ
+0x60000f0,API_EVt.API_EVt,set_Button2,0x52a2c,เสริม: property accessor ของหน้าจอ
+0x60000f1,API_EVt.API_EVt,get_Label46,0x52a38,เสริม: property accessor ของหน้าจอ
+0x60000f2,API_EVt.API_EVt,set_Label46,0x52a50,เสริม: property accessor ของหน้าจอ
+0x60000f3,API_EVt.API_EVt,get_Button10,0x52a5c,เสริม: property accessor ของหน้าจอ
+0x60000f4,API_EVt.API_EVt,set_Button10,0x52a74,เสริม: property accessor ของหน้าจอ
+0x60000f5,API_EVt.API_EVt,get_GroupBox3,0x52a80,เสริม: property accessor ของหน้าจอ
+0x60000f6,API_EVt.API_EVt,set_GroupBox3,0x52a98,เสริม: property accessor ของหน้าจอ
+0x60000f7,API_EVt.API_EVt,get_Lb_PCThrottle,0x52aa4,เสริม: property accessor ของหน้าจอ
+0x60000f8,API_EVt.API_EVt,set_Lb_PCThrottle,0x52abc,เสริม: property accessor ของหน้าจอ
+0x60000f9,API_EVt.API_EVt,get_Label48,0x52ac8,เสริม: property accessor ของหน้าจอ
+0x60000fa,API_EVt.API_EVt,set_Label48,0x52ae0,เสริม: property accessor ของหน้าจอ
+0x60000fb,API_EVt.API_EVt,get_Lb_ThrottleVoltage,0x52aec,เสริม: property accessor ของหน้าจอ
+0x60000fc,API_EVt.API_EVt,set_Lb_ThrottleVoltage,0x52b04,เสริม: property accessor ของหน้าจอ
+0x60000fd,API_EVt.API_EVt,get_PB_ThrottleVoltage,0x52b10,เสริม: property accessor ของหน้าจอ
+0x60000fe,API_EVt.API_EVt,set_PB_ThrottleVoltage,0x52b28,เสริม: property accessor ของหน้าจอ
+0x60000ff,API_EVt.API_EVt,get_Label50,0x52b34,เสริม: property accessor ของหน้าจอ
+0x6000100,API_EVt.API_EVt,set_Label50,0x52b4c,เสริม: property accessor ของหน้าจอ
+0x6000101,API_EVt.API_EVt,get_Button14,0x52b58,เสริม: property accessor ของหน้าจอ
+0x6000102,API_EVt.API_EVt,set_Button14,0x52b70,เสริม: property accessor ของหน้าจอ
+0x6000103,API_EVt.API_EVt,get_Button13,0x52b7c,เสริม: property accessor ของหน้าจอ
+0x6000104,API_EVt.API_EVt,set_Button13,0x52b94,เสริม: property accessor ของหน้าจอ
+0x6000105,API_EVt.API_EVt,get_Button12,0x52ba0,เสริม: property accessor ของหน้าจอ
+0x6000106,API_EVt.API_EVt,set_Button12,0x52bb8,เสริม: property accessor ของหน้าจอ
+0x6000107,API_EVt.API_EVt,get_Button11,0x52bc4,เสริม: property accessor ของหน้าจอ
+0x6000108,API_EVt.API_EVt,set_Button11,0x52bdc,เสริม: property accessor ของหน้าจอ
+0x6000109,API_EVt.API_EVt,get_ThottleSetup,0x52be8,เสริม: property accessor ของหน้าจอ
+0x600010a,API_EVt.API_EVt,set_ThottleSetup,0x52c00,เสริม: property accessor ของหน้าจอ
+0x600010b,API_EVt.API_EVt,get_TextBox35,0x52c0c,เสริม: property accessor ของหน้าจอ
+0x600010c,API_EVt.API_EVt,set_TextBox35,0x52c24,เสริม: property accessor ของหน้าจอ
+0x600010d,API_EVt.API_EVt,get_TextBox34,0x52c30,เสริม: property accessor ของหน้าจอ
+0x600010e,API_EVt.API_EVt,set_TextBox34,0x52c48,เสริม: property accessor ของหน้าจอ
+0x600010f,API_EVt.API_EVt,get_Label59,0x52c54,เสริม: property accessor ของหน้าจอ
+0x6000110,API_EVt.API_EVt,set_Label59,0x52c6c,เสริม: property accessor ของหน้าจอ
+0x6000111,API_EVt.API_EVt,get_Label58,0x52c78,เสริม: property accessor ของหน้าจอ
+0x6000112,API_EVt.API_EVt,set_Label58,0x52c90,เสริม: property accessor ของหน้าจอ
+0x6000113,API_EVt.API_EVt,get_Label57,0x52c9c,เสริม: property accessor ของหน้าจอ
+0x6000114,API_EVt.API_EVt,set_Label57,0x52cb4,เสริม: property accessor ของหน้าจอ
+0x6000115,API_EVt.API_EVt,get_TextBox33,0x52cc0,เสริม: property accessor ของหน้าจอ
+0x6000116,API_EVt.API_EVt,set_TextBox33,0x52cd8,เสริม: property accessor ของหน้าจอ
+0x6000117,API_EVt.API_EVt,get_Label56,0x52ce4,เสริม: property accessor ของหน้าจอ
+0x6000118,API_EVt.API_EVt,set_Label56,0x52cfc,เสริม: property accessor ของหน้าจอ
+0x6000119,API_EVt.API_EVt,get_Label55,0x52d08,เสริม: property accessor ของหน้าจอ
+0x600011a,API_EVt.API_EVt,set_Label55,0x52d20,เสริม: property accessor ของหน้าจอ
+0x600011b,API_EVt.API_EVt,get_TB_PCMaxTorque,0x52d2c,เสริม: property accessor ของหน้าจอ
+0x600011c,API_EVt.API_EVt,set_TB_PCMaxTorque,0x52d44,เสริม: property accessor ของหน้าจอ
+0x600011d,API_EVt.API_EVt,get_TB_PCMinTorque,0x52d50,เสริม: property accessor ของหน้าจอ
+0x600011e,API_EVt.API_EVt,set_TB_PCMinTorque,0x52d68,เสริม: property accessor ของหน้าจอ
+0x600011f,API_EVt.API_EVt,get_Label54,0x52d74,เสริม: property accessor ของหน้าจอ
+0x6000120,API_EVt.API_EVt,set_Label54,0x52d8c,เสริม: property accessor ของหน้าจอ
+0x6000121,API_EVt.API_EVt,get_Label53,0x52d98,เสริม: property accessor ของหน้าจอ
+0x6000122,API_EVt.API_EVt,set_Label53,0x52db0,เสริม: property accessor ของหน้าจอ
+0x6000123,API_EVt.API_EVt,get_Label52,0x52dbc,เสริม: property accessor ของหน้าจอ
+0x6000124,API_EVt.API_EVt,set_Label52,0x52dd4,เสริม: property accessor ของหน้าจอ
+0x6000125,API_EVt.API_EVt,get_TB_StartTorqe,0x52de0,เสริม: property accessor ของหน้าจอ
+0x6000126,API_EVt.API_EVt,set_TB_StartTorqe,0x52df8,เสริม: property accessor ของหน้าจอ
+0x6000127,API_EVt.API_EVt,get_TB_ThrottleMaxVoltage,0x52e04,เสริม: property accessor ของหน้าจอ
+0x6000128,API_EVt.API_EVt,set_TB_ThrottleMaxVoltage,0x52e1c,เสริม: property accessor ของหน้าจอ
+0x6000129,API_EVt.API_EVt,get_TB_ThrottleStartVoltage,0x52e28,เสริม: property accessor ของหน้าจอ
+0x600012a,API_EVt.API_EVt,set_TB_ThrottleStartVoltage,0x52e40,เสริม: property accessor ของหน้าจอ
+0x600012b,API_EVt.API_EVt,get_Label51,0x52e4c,เสริม: property accessor ของหน้าจอ
+0x600012c,API_EVt.API_EVt,set_Label51,0x52e64,เสริม: property accessor ของหน้าจอ
+0x600012d,API_EVt.API_EVt,get_TB_ThrottleMinVoltage,0x52e70,เสริม: property accessor ของหน้าจอ
+0x600012e,API_EVt.API_EVt,set_TB_ThrottleMinVoltage,0x52e88,เสริม: property accessor ของหน้าจอ
+0x600012f,API_EVt.API_EVt,get_Label64,0x52e94,เสริม: property accessor ของหน้าจอ
+0x6000130,API_EVt.API_EVt,set_Label64,0x52eac,เสริม: property accessor ของหน้าจอ
+0x6000131,API_EVt.API_EVt,get_Label63,0x52eb8,เสริม: property accessor ของหน้าจอ
+0x6000132,API_EVt.API_EVt,set_Label63,0x52ed0,เสริม: property accessor ของหน้าจอ
+0x6000133,API_EVt.API_EVt,get_Label62,0x52edc,เสริม: property accessor ของหน้าจอ
+0x6000134,API_EVt.API_EVt,set_Label62,0x52ef4,เสริม: property accessor ของหน้าจอ
+0x6000135,API_EVt.API_EVt,get_TextBox40,0x52f00,เสริม: property accessor ของหน้าจอ
+0x6000136,API_EVt.API_EVt,set_TextBox40,0x52f18,เสริม: property accessor ของหน้าจอ
+0x6000137,API_EVt.API_EVt,get_TextBox39,0x52f24,เสริม: property accessor ของหน้าจอ
+0x6000138,API_EVt.API_EVt,set_TextBox39,0x52f3c,เสริม: property accessor ของหน้าจอ
+0x6000139,API_EVt.API_EVt,get_TextBox38,0x52f48,เสริม: property accessor ของหน้าจอ
+0x600013a,API_EVt.API_EVt,set_TextBox38,0x52f60,เสริม: property accessor ของหน้าจอ
+0x600013b,API_EVt.API_EVt,get_Label61,0x52f6c,เสริม: property accessor ของหน้าจอ
+0x600013c,API_EVt.API_EVt,set_Label61,0x52f84,เสริม: property accessor ของหน้าจอ
+0x600013d,API_EVt.API_EVt,get_TextBox37,0x52f90,เสริม: property accessor ของหน้าจอ
+0x600013e,API_EVt.API_EVt,set_TextBox37,0x52fa8,เสริม: property accessor ของหน้าจอ
+0x600013f,API_EVt.API_EVt,get_Label60,0x52fb4,เสริม: property accessor ของหน้าจอ
+0x6000140,API_EVt.API_EVt,set_Label60,0x52fcc,เสริม: property accessor ของหน้าจอ
+0x6000141,API_EVt.API_EVt,get_TextBox36,0x52fd8,เสริม: property accessor ของหน้าจอ
+0x6000142,API_EVt.API_EVt,set_TextBox36,0x52ff0,เสริม: property accessor ของหน้าจอ
+0x6000143,API_EVt.API_EVt,get_Label65,0x52ffc,เสริม: property accessor ของหน้าจอ
+0x6000144,API_EVt.API_EVt,set_Label65,0x53014,เสริม: property accessor ของหน้าจอ
+0x6000145,API_EVt.API_EVt,get_Button16,0x53020,เสริม: property accessor ของหน้าจอ
+0x6000146,API_EVt.API_EVt,set_Button16,0x53038,เสริม: property accessor ของหน้าจอ
+0x6000147,API_EVt.API_EVt,get_Button15,0x53044,เสริม: property accessor ของหน้าจอ
+0x6000148,API_EVt.API_EVt,set_Button15,0x5305c,เสริม: property accessor ของหน้าจอ
+0x6000149,API_EVt.API_EVt,get_Label67,0x53068,เสริม: property accessor ของหน้าจอ
+0x600014a,API_EVt.API_EVt,set_Label67,0x53080,เสริม: property accessor ของหน้าจอ
+0x600014b,API_EVt.API_EVt,get_Lb_PhaseCurrent,0x5308c,เสริม: property accessor ของหน้าจอ
+0x600014c,API_EVt.API_EVt,set_Lb_PhaseCurrent,0x530a4,เสริม: property accessor ของหน้าจอ
+0x600014d,API_EVt.API_EVt,get_Button17,0x530b0,เสริม: property accessor ของหน้าจอ
+0x600014e,API_EVt.API_EVt,set_Button17,0x530c8,เสริม: property accessor ของหน้าจอ
+0x600014f,API_EVt.API_EVt,get_Button18,0x530d4,เสริม: property accessor ของหน้าจอ
+0x6000150,API_EVt.API_EVt,set_Button18,0x530ec,เสริม: property accessor ของหน้าจอ
+0x6000151,API_EVt.API_EVt,get_Button19,0x5314c,เสริม: property accessor ของหน้าจอ
+0x6000152,API_EVt.API_EVt,set_Button19,0x53164,เสริม: property accessor ของหน้าจอ
+0x6000153,API_EVt.API_EVt,get_Panel2,0x531c4,เสริม: property accessor ของหน้าจอ
+0x6000154,API_EVt.API_EVt,set_Panel2,0x531dc,เสริม: property accessor ของหน้าจอ
+0x6000155,API_EVt.API_EVt,get_PictureBox1,0x531e8,เสริม: property accessor ของหน้าจอ
+0x6000156,API_EVt.API_EVt,set_PictureBox1,0x53200,เสริม: property accessor ของหน้าจอ
+0x6000157,API_EVt.API_EVt,get_MotorControl,0x5320c,เสริม: property accessor ของหน้าจอ
+0x6000158,API_EVt.API_EVt,set_MotorControl,0x53224,เสริม: property accessor ของหน้าจอ
+0x6000159,API_EVt.API_EVt,get_SerialPort1,0x53230,เสริม: property accessor ของหน้าจอ
+0x600015a,API_EVt.API_EVt,set_SerialPort1,0x53248,เสริม: property accessor ของหน้าจอ
+0x600015b,API_EVt.API_EVt,get_Timer1,0x532a8,เสริม: property accessor ของหน้าจอ
+0x600015c,API_EVt.API_EVt,set_Timer1,0x532c0,เสริม: property accessor ของหน้าจอ
+0x600015d,API_EVt.API_EVt,get_Timer2,0x53320,เสริม: property accessor ของหน้าจอ
+0x600015e,API_EVt.API_EVt,set_Timer2,0x53338,เสริม: property accessor ของหน้าจอ
+0x600015f,API_EVt.API_EVt,get_Label74,0x53398,เสริม: property accessor ของหน้าจอ
+0x6000160,API_EVt.API_EVt,set_Label74,0x533b0,เสริม: property accessor ของหน้าจอ
+0x6000161,API_EVt.API_EVt,get_TextBox45,0x533bc,เสริม: property accessor ของหน้าจอ
+0x6000162,API_EVt.API_EVt,set_TextBox45,0x533d4,เสริม: property accessor ของหน้าจอ
+0x6000163,API_EVt.API_EVt,get_Label73,0x533e0,เสริม: property accessor ของหน้าจอ
+0x6000164,API_EVt.API_EVt,set_Label73,0x533f8,เสริม: property accessor ของหน้าจอ
+0x6000165,API_EVt.API_EVt,get_TextBox44,0x53404,เสริม: property accessor ของหน้าจอ
+0x6000166,API_EVt.API_EVt,set_TextBox44,0x5341c,เสริม: property accessor ของหน้าจอ
+0x6000167,API_EVt.API_EVt,get_Label72,0x53428,เสริม: property accessor ของหน้าจอ
+0x6000168,API_EVt.API_EVt,set_Label72,0x53440,เสริม: property accessor ของหน้าจอ
+0x6000169,API_EVt.API_EVt,get_Label71,0x5344c,เสริม: property accessor ของหน้าจอ
+0x600016a,API_EVt.API_EVt,set_Label71,0x53464,เสริม: property accessor ของหน้าจอ
+0x600016b,API_EVt.API_EVt,get_Label70,0x53470,เสริม: property accessor ของหน้าจอ
+0x600016c,API_EVt.API_EVt,set_Label70,0x53488,เสริม: property accessor ของหน้าจอ
+0x600016d,API_EVt.API_EVt,get_Label69,0x53494,เสริม: property accessor ของหน้าจอ
+0x600016e,API_EVt.API_EVt,set_Label69,0x534ac,เสริม: property accessor ของหน้าจอ
+0x600016f,API_EVt.API_EVt,get_Label68,0x534b8,เสริม: property accessor ของหน้าจอ
+0x6000170,API_EVt.API_EVt,set_Label68,0x534d0,เสริม: property accessor ของหน้าจอ
+0x6000171,API_EVt.API_EVt,get_Label66,0x534dc,เสริม: property accessor ของหน้าจอ
+0x6000172,API_EVt.API_EVt,set_Label66,0x534f4,เสริม: property accessor ของหน้าจอ
+0x6000173,API_EVt.API_EVt,get_Label47,0x53500,เสริม: property accessor ของหน้าจอ
+0x6000174,API_EVt.API_EVt,set_Label47,0x53518,เสริม: property accessor ของหน้าจอ
+0x6000175,API_EVt.API_EVt,get_Label34,0x53524,เสริม: property accessor ของหน้าจอ
+0x6000176,API_EVt.API_EVt,set_Label34,0x5353c,เสริม: property accessor ของหน้าจอ
+0x6000177,API_EVt.API_EVt,get_Label33,0x53548,เสริม: property accessor ของหน้าจอ
+0x6000178,API_EVt.API_EVt,set_Label33,0x53560,เสริม: property accessor ของหน้าจอ
+0x6000179,API_EVt.API_EVt,get_Label32,0x5356c,เสริม: property accessor ของหน้าจอ
+0x600017a,API_EVt.API_EVt,set_Label32,0x53584,เสริม: property accessor ของหน้าจอ
+0x600017b,API_EVt.API_EVt,get_TextBox46,0x53590,เสริม: property accessor ของหน้าจอ
+0x600017c,API_EVt.API_EVt,set_TextBox46,0x535a8,เสริม: property accessor ของหน้าจอ
+0x600017d,API_EVt.API_EVt,get_Label75,0x535b4,เสริม: property accessor ของหน้าจอ
+0x600017e,API_EVt.API_EVt,set_Label75,0x535cc,เสริม: property accessor ของหน้าจอ
+0x600017f,API_EVt.API_EVt,get_Label86,0x535d8,เสริม: property accessor ของหน้าจอ
+0x6000180,API_EVt.API_EVt,set_Label86,0x535f0,เสริม: property accessor ของหน้าจอ
+0x6000181,API_EVt.API_EVt,get_Label85,0x535fc,เสริม: property accessor ของหน้าจอ
+0x6000182,API_EVt.API_EVt,set_Label85,0x53614,เสริม: property accessor ของหน้าจอ
+0x6000183,API_EVt.API_EVt,get_Label84,0x53620,เสริม: property accessor ของหน้าจอ
+0x6000184,API_EVt.API_EVt,set_Label84,0x53638,เสริม: property accessor ของหน้าจอ
+0x6000185,API_EVt.API_EVt,get_Label83,0x53644,เสริม: property accessor ของหน้าจอ
+0x6000186,API_EVt.API_EVt,set_Label83,0x5365c,เสริม: property accessor ของหน้าจอ
+0x6000187,API_EVt.API_EVt,get_Label82,0x53668,เสริม: property accessor ของหน้าจอ
+0x6000188,API_EVt.API_EVt,set_Label82,0x53680,เสริม: property accessor ของหน้าจอ
+0x6000189,API_EVt.API_EVt,get_Label81,0x5368c,เสริม: property accessor ของหน้าจอ
+0x600018a,API_EVt.API_EVt,set_Label81,0x536a4,เสริม: property accessor ของหน้าจอ
+0x600018b,API_EVt.API_EVt,get_Label80,0x536b0,เสริม: property accessor ของหน้าจอ
+0x600018c,API_EVt.API_EVt,set_Label80,0x536c8,เสริม: property accessor ของหน้าจอ
+0x600018d,API_EVt.API_EVt,get_Label79,0x536d4,เสริม: property accessor ของหน้าจอ
+0x600018e,API_EVt.API_EVt,set_Label79,0x536ec,เสริม: property accessor ของหน้าจอ
+0x600018f,API_EVt.API_EVt,get_Label78,0x536f8,เสริม: property accessor ของหน้าจอ
+0x6000190,API_EVt.API_EVt,set_Label78,0x53710,เสริม: property accessor ของหน้าจอ
+0x6000191,API_EVt.API_EVt,get_Label77,0x5371c,เสริม: property accessor ของหน้าจอ
+0x6000192,API_EVt.API_EVt,set_Label77,0x53734,เสริม: property accessor ของหน้าจอ
+0x6000193,API_EVt.API_EVt,get_Label76,0x53740,เสริม: property accessor ของหน้าจอ
+0x6000194,API_EVt.API_EVt,set_Label76,0x53758,เสริม: property accessor ของหน้าจอ
+0x6000195,API_EVt.API_EVt,get_Label88,0x53764,เสริม: property accessor ของหน้าจอ
+0x6000196,API_EVt.API_EVt,set_Label88,0x5377c,เสริม: property accessor ของหน้าจอ
+0x6000197,API_EVt.API_EVt,get_ProgressBar2,0x53788,เสริม: property accessor ของหน้าจอ
+0x6000198,API_EVt.API_EVt,set_ProgressBar2,0x537a0,เสริม: property accessor ของหน้าจอ
+0x6000199,API_EVt.API_EVt,get_Label87,0x537ac,เสริม: property accessor ของหน้าจอ
+0x600019a,API_EVt.API_EVt,set_Label87,0x537c4,เสริม: property accessor ของหน้าจอ
+0x600019b,API_EVt.API_EVt,get_ProgressBar1,0x537d0,เสริม: property accessor ของหน้าจอ
+0x600019c,API_EVt.API_EVt,set_ProgressBar1,0x537e8,เสริม: property accessor ของหน้าจอ
+0x600019d,API_EVt.API_EVt,get_Button5,0x537f4,เสริม: property accessor ของหน้าจอ
+0x600019e,API_EVt.API_EVt,set_Button5,0x5380c,เสริม: property accessor ของหน้าจอ
+0x600019f,API_EVt.API_EVt,get_Label90,0x53818,เสริม: property accessor ของหน้าจอ
+0x60001a0,API_EVt.API_EVt,set_Label90,0x53830,เสริม: property accessor ของหน้าจอ
+0x60001a1,API_EVt.API_EVt,get_Label89,0x5383c,เสริม: property accessor ของหน้าจอ
+0x60001a2,API_EVt.API_EVt,set_Label89,0x53854,เสริม: property accessor ของหน้าจอ
+0x60001a3,API_EVt.API_EVt,get_TextBox14,0x53860,เสริม: property accessor ของหน้าจอ
+0x60001a4,API_EVt.API_EVt,set_TextBox14,0x53878,เสริม: property accessor ของหน้าจอ
+0x60001a5,API_EVt.API_EVt,get_Label93,0x53884,เสริม: property accessor ของหน้าจอ
+0x60001a6,API_EVt.API_EVt,set_Label93,0x5389c,เสริม: property accessor ของหน้าจอ
+0x60001a7,API_EVt.API_EVt,get_TextBox17,0x538a8,เสริม: property accessor ของหน้าจอ
+0x60001a8,API_EVt.API_EVt,set_TextBox17,0x538c0,เสริม: property accessor ของหน้าจอ
+0x60001a9,API_EVt.API_EVt,get_Label94,0x538cc,เสริม: property accessor ของหน้าจอ
+0x60001aa,API_EVt.API_EVt,set_Label94,0x538e4,เสริม: property accessor ของหน้าจอ
+0x60001ab,API_EVt.API_EVt,get_TextBox19,0x538f0,เสริม: property accessor ของหน้าจอ
+0x60001ac,API_EVt.API_EVt,set_TextBox19,0x53908,เสริม: property accessor ของหน้าจอ
+0x60001ad,API_EVt.API_EVt,get_Label91,0x53914,เสริม: property accessor ของหน้าจอ
+0x60001ae,API_EVt.API_EVt,set_Label91,0x5392c,เสริม: property accessor ของหน้าจอ
+0x60001af,API_EVt.API_EVt,get_TextBox15,0x53938,เสริม: property accessor ของหน้าจอ
+0x60001b0,API_EVt.API_EVt,set_TextBox15,0x53950,เสริม: property accessor ของหน้าจอ
+0x60001b1,API_EVt.API_EVt,get_Label92,0x5395c,เสริม: property accessor ของหน้าจอ
+0x60001b2,API_EVt.API_EVt,set_Label92,0x53974,เสริม: property accessor ของหน้าจอ
+0x60001b3,API_EVt.API_EVt,get_TextBox16,0x53980,เสริม: property accessor ของหน้าจอ
+0x60001b4,API_EVt.API_EVt,set_TextBox16,0x53998,เสริม: property accessor ของหน้าจอ
+0x60001b5,API_EVt.API_EVt,get_Label101,0x539a4,เสริม: property accessor ของหน้าจอ
+0x60001b6,API_EVt.API_EVt,set_Label101,0x539bc,เสริม: property accessor ของหน้าจอ
+0x60001b7,API_EVt.API_EVt,get_TextBox42,0x539c8,เสริม: property accessor ของหน้าจอ
+0x60001b8,API_EVt.API_EVt,set_TextBox42,0x539e0,เสริม: property accessor ของหน้าจอ
+0x60001b9,API_EVt.API_EVt,get_Label102,0x539ec,เสริม: property accessor ของหน้าจอ
+0x60001ba,API_EVt.API_EVt,set_Label102,0x53a04,เสริม: property accessor ของหน้าจอ
+0x60001bb,API_EVt.API_EVt,get_TextBox43,0x53a10,เสริม: property accessor ของหน้าจอ
+0x60001bc,API_EVt.API_EVt,set_TextBox43,0x53a28,เสริม: property accessor ของหน้าจอ
+0x60001bd,API_EVt.API_EVt,get_Label103,0x53a34,เสริม: property accessor ของหน้าจอ
+0x60001be,API_EVt.API_EVt,set_Label103,0x53a4c,เสริม: property accessor ของหน้าจอ
+0x60001bf,API_EVt.API_EVt,get_TextBox47,0x53a58,เสริม: property accessor ของหน้าจอ
+0x60001c0,API_EVt.API_EVt,set_TextBox47,0x53a70,เสริม: property accessor ของหน้าจอ
+0x60001c1,API_EVt.API_EVt,get_Label104,0x53a7c,เสริม: property accessor ของหน้าจอ
+0x60001c2,API_EVt.API_EVt,set_Label104,0x53a94,เสริม: property accessor ของหน้าจอ
+0x60001c3,API_EVt.API_EVt,get_TextBox48,0x53aa0,เสริม: property accessor ของหน้าจอ
+0x60001c4,API_EVt.API_EVt,set_TextBox48,0x53ab8,เสริม: property accessor ของหน้าจอ
+0x60001c5,API_EVt.API_EVt,get_Label100,0x53ac4,เสริม: property accessor ของหน้าจอ
+0x60001c6,API_EVt.API_EVt,set_Label100,0x53adc,เสริม: property accessor ของหน้าจอ
+0x60001c7,API_EVt.API_EVt,get_Label99,0x53ae8,เสริม: property accessor ของหน้าจอ
+0x60001c8,API_EVt.API_EVt,set_Label99,0x53b00,เสริม: property accessor ของหน้าจอ
+0x60001c9,API_EVt.API_EVt,get_TextBox41,0x53b0c,เสริม: property accessor ของหน้าจอ
+0x60001ca,API_EVt.API_EVt,set_TextBox41,0x53b24,เสริม: property accessor ของหน้าจอ
+0x60001cb,API_EVt.API_EVt,get_Label98,0x53b30,เสริม: property accessor ของหน้าจอ
+0x60001cc,API_EVt.API_EVt,set_Label98,0x53b48,เสริม: property accessor ของหน้าจอ
+0x60001cd,API_EVt.API_EVt,get_TextBox27,0x53b54,เสริม: property accessor ของหน้าจอ
+0x60001ce,API_EVt.API_EVt,set_TextBox27,0x53b6c,เสริม: property accessor ของหน้าจอ
+0x60001cf,API_EVt.API_EVt,get_Label97,0x53b78,เสริม: property accessor ของหน้าจอ
+0x60001d0,API_EVt.API_EVt,set_Label97,0x53b90,เสริม: property accessor ของหน้าจอ
+0x60001d1,API_EVt.API_EVt,get_TextBox24,0x53b9c,เสริม: property accessor ของหน้าจอ
+0x60001d2,API_EVt.API_EVt,set_TextBox24,0x53bb4,เสริม: property accessor ของหน้าจอ
+0x60001d3,API_EVt.API_EVt,get_Label96,0x53bc0,เสริม: property accessor ของหน้าจอ
+0x60001d4,API_EVt.API_EVt,set_Label96,0x53bd8,เสริม: property accessor ของหน้าจอ
+0x60001d5,API_EVt.API_EVt,get_TextBox20,0x53be4,เสริม: property accessor ของหน้าจอ
+0x60001d6,API_EVt.API_EVt,set_TextBox20,0x53bfc,เสริม: property accessor ของหน้าจอ
+0x60001d7,API_EVt.API_EVt,get_Label95,0x53c08,เสริม: property accessor ของหน้าจอ
+0x60001d8,API_EVt.API_EVt,set_Label95,0x53c20,เสริม: property accessor ของหน้าจอ
+0x60001d9,API_EVt.API_EVt,get_Label105,0x53c2c,เสริม: property accessor ของหน้าจอ
+0x60001da,API_EVt.API_EVt,set_Label105,0x53c44,เสริม: property accessor ของหน้าจอ
+0x60001db,API_EVt.API_EVt,get_TextBox49,0x53c50,เสริม: property accessor ของหน้าจอ
+0x60001dc,API_EVt.API_EVt,set_TextBox49,0x53c68,เสริม: property accessor ของหน้าจอ
+0x60001dd,API_EVt.API_EVt,get_Label106,0x53c74,เสริม: property accessor ของหน้าจอ
+0x60001de,API_EVt.API_EVt,set_Label106,0x53c8c,เสริม: property accessor ของหน้าจอ
+0x60001df,API_EVt.API_EVt,get_Label107,0x53c98,เสริม: property accessor ของหน้าจอ
+0x60001e0,API_EVt.API_EVt,set_Label107,0x53cb0,เสริม: property accessor ของหน้าจอ
+0x60001e1,API_EVt.API_EVt,get_Label108,0x53cbc,เสริม: property accessor ของหน้าจอ
+0x60001e2,API_EVt.API_EVt,set_Label108,0x53cd4,เสริม: property accessor ของหน้าจอ
+0x60001e3,API_EVt.API_EVt,get_Label109,0x53ce0,เสริม: property accessor ของหน้าจอ
+0x60001e4,API_EVt.API_EVt,set_Label109,0x53cf8,เสริม: property accessor ของหน้าจอ
+0x60001e5,API_EVt.API_EVt,get_Pn_WriteParam,0x53d04,เสริม: property accessor ของหน้าจอ
+0x60001e6,API_EVt.API_EVt,set_Pn_WriteParam,0x53d1c,เสริม: property accessor ของหน้าจอ
+0x60001e7,API_EVt.API_EVt,get_Button20,0x53d28,เสริม: property accessor ของหน้าจอ
+0x60001e8,API_EVt.API_EVt,set_Button20,0x53d40,เสริม: property accessor ของหน้าจอ
+0x60001e9,API_EVt.API_EVt,get_Button7,0x53da0,เสริม: property accessor ของหน้าจอ
+0x60001ea,API_EVt.API_EVt,set_Button7,0x53db8,เสริม: property accessor ของหน้าจอ
+0x60001eb,API_EVt.API_EVt,get_Label110,0x53e18,เสริม: property accessor ของหน้าจอ
+0x60001ec,API_EVt.API_EVt,set_Label110,0x53e30,เสริม: property accessor ของหน้าจอ
+0x60001ed,API_EVt.API_EVt,Timer1_Tick,0x53e3c,สำคัญ: ทำงานจริง
+0x60001ee,API_EVt.API_EVt,SerialPort1_DataReceived,0x5419c,สำคัญ: ทำงานจริง
+0x60001ef,API_EVt.API_EVt,Connect_Click,0x5422c,สำคัญ: ทำงานจริง
+0x60001f0,API_EVt.API_EVt,Timer2_Tick,0x542dc,สำคัญ: ทำงานจริง
+0x60001f1,API_EVt.API_EVt,Button19_Click,0x54358,เสริม: ควบคุมแผงยืนยัน
+0x60001f2,API_EVt.API_EVt,Button7_Click,0x5436c,สำคัญ: ทำงานจริง
+0x60001f3,API_EVt.API_EVt,Button20_Click,0x54468,เสริม: ควบคุมแผงยืนยัน
+0x60001f4,API_EVt.API_EVt,Button18_Click,0x5447c,เสริม: เมธอดว่าง
+0x60001f5,API_EVt.My.Resources.Resources,get_ResourceManager,0x46814,เสริม: .NET/VB generated
+0x60001f6,API_EVt.My.Resources.Resources,get_Culture,0x4685c,เสริม: .NET/VB generated
+0x60001f7,API_EVt.My.Resources.Resources,set_Culture,0x46874,เสริม: .NET/VB generated
+0x60001f8,API_EVt.My.MySettings,.cctor,0x46880,เสริม: .NET/VB generated
+0x60001f9,API_EVt.My.MySettings,.ctor,0x468a8,เสริม: .NET/VB generated
+0x60001fa,API_EVt.My.MySettings,AutoSaveSettings,0x468b4,เสริม: .NET/VB generated
+0x60001fb,API_EVt.My.MySettings,get_Default,0x468e0,เสริม: .NET/VB generated
+0x60001fc,API_EVt.My.MySettings,get_A,0x4696c,เสริม: .NET/VB generated
+0x60001fd,API_EVt.My.MySettings,set_A,0x46990,เสริม: .NET/VB generated
+0x60001fe,API_EVt.My.MySettingsProperty,get_Settings,0x469a4,เสริม: .NET/VB generated

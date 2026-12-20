@@ -3,6 +3,14 @@
 Online EV/CAN teaching application for instructors, with a separate React Admin CMS and NestJS API.
 Uses npm workspaces and one root package-lock.json. Node.js 22.12+ required (validated with 22.20).
 
+## EV knowledge references
+
+Customer EV training material and a page-by-page topic index are kept in
+[public/assets/references/ev](apps/education-web/public/assets/references/ev/README.md).
+Use this reference when developing EV models and lesson content; it supplements the requirements and implementation documents.
+Recovered telemetry/calibration formulas, protocol distinctions and evidence limits are documented in
+[EV calculation references](docs/EV_CALCULATION_REFERENCES.md), with the original study snapshot under `docs/references/reverse-engineering/`.
+
 ## Run from the repository root
 
 ```powershell

@@ -1,0 +1,299 @@
+{
+  "recorded_on": "2026-12-11",
+  "kind": "Customer-provided static-analysis study snapshot",
+  "source_directory": "C:\\Users\\User\\Documents\\Codex\\2026-12-11\\j\\outputs\\reverse_engineering_study",
+  "file_count": 58,
+  "total_bytes": 46138901,
+  "files": [
+    {
+      "path": "analysis_scripts/catalog.py",
+      "bytes": 3359,
+      "sha256": "abcb50a7808edabbde1fa97d054a4b6c288a139a3c7fa348ebe5bfac48e5831c"
+    },
+    {
+      "path": "analysis_scripts/ExportAnalysis.java",
+      "bytes": 1983,
+      "sha256": "5a50ae21dada6d86bf6fecd385566d1dddd9db079cbfd56a556256d218148855"
+    },
+    {
+      "path": "analysis_scripts/finalize.py",
+      "bytes": 10401,
+      "sha256": "605fdd7d69b164b526b7f45860b7a373bd4ee78039d699f97c5c72ba039f111b"
+    },
+    {
+      "path": "analysis_scripts/inspect_bins.py",
+      "bytes": 1837,
+      "sha256": "987e92929e9fc44e68745470f48c80134c81445549e3a1fc21c6808beb6f4f24"
+    },
+    {
+      "path": "analysis_scripts/message_maps.py",
+      "bytes": 1435,
+      "sha256": "f2563834a23f027b01fa604df0822416ecb917be01fc909a9e5bd7e0d29f3d0d"
+    },
+    {
+      "path": "analysis_scripts/native_index.py",
+      "bytes": 1357,
+      "sha256": "a8a5dd752b01f790156f4964269d718479b8ff75621c336b9d244b750880931a"
+    },
+    {
+      "path": "analysis_scripts/README.txt",
+      "bytes": 1199,
+      "sha256": "b77a46265270ae9bc6800a3525c8164e3ebe2ca2ee692fc5f94b1866b0cdb6e5"
+    },
+    {
+      "path": "analysis_scripts/RefineBMS.java",
+      "bytes": 2236,
+      "sha256": "65e3a0d91e437edb1f9139ae027db49abc032aac7ac9780316b7860f7fe6b901"
+    },
+    {
+      "path": "analysis_scripts/report_bms.py",
+      "bytes": 38721,
+      "sha256": "efbda57c3f40c165073d1fac564dc6b903cb4924a41babdce0e9275d0a070d03"
+    },
+    {
+      "path": "analysis_scripts/report_ev.py",
+      "bytes": 18101,
+      "sha256": "f683271e6d7d7f4cd168168ca733754345e002e12f756b905feb257d36cd3750"
+    },
+    {
+      "path": "analysis_scripts/xdn_descriptions.py",
+      "bytes": 12683,
+      "sha256": "8e38a466452841a8931439b829a1c28619aead8ace5745174d40a6a5e1f79d34"
+    },
+    {
+      "path": "API_EV_v2/all_methods.csv",
+      "bytes": 55633,
+      "sha256": "56d88491662430b0d170f867f878785487ec43ffb7844040fe70a6dec9339790"
+    },
+    {
+      "path": "API_EV_v2/binary_evidence/API_EV_v2.exe.json",
+      "bytes": 651,
+      "sha256": "93bec056a56f19b423856ce5a04c062aba25eb09fd4e9ddc469c6c1d35e69088"
+    },
+    {
+      "path": "API_EV_v2/binary_evidence/API_EV_v2.exe.strings.json",
+      "bytes": 281968,
+      "sha256": "42f0880e33f596a35b59c076cc2162229a7edbe9db263eb55517515bd3aa7239"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EV_v2.csproj",
+      "bytes": 787,
+      "sha256": "4e40e71b991ae8dcf1d1f97e5fd46187032ef932b26b200c33ec6f4866fdaff4"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt/API_EVt.cs",
+      "bytes": 233073,
+      "sha256": "8d499d302461b7c74be8dae3377838ed338a24de5bd3b0e242a24c485371adcf"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt.API_EVt.resx",
+      "bytes": 383355,
+      "sha256": "378c79eacf417a78ddca57be674d4fcb0f295f32cab0bc5b8a46b5a2d3939dc1"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt.My/InternalXmlHelper.cs",
+      "bytes": 6565,
+      "sha256": "057fc9db0f9572187a1b9104e2a7ee945b1e65ba98ebec12fe9a332c7b7879fe"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt.My/MyApplication.cs",
+      "bytes": 2119,
+      "sha256": "845466a290dc77c4310a1a0b2b902140e4b97dc479bc452d8e9d7cd0ea5f0fc0"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt.My/MyComputer.cs",
+      "bytes": 385,
+      "sha256": "d07e6b9accbc5de246994bb7cd95b644fc1d87b8c23328f3415dc8f8107cfe55"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt.My/MyProject.cs",
+      "bytes": 6430,
+      "sha256": "298957db201ec3ef054836d502428781d8b5f8ed9b48326d25ac5c6478ec25e4"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt.My/MySettings.cs",
+      "bytes": 1814,
+      "sha256": "f340d7deda978e0ef31011a03437162f65f2e1ae3b44b0f7a3c6af1eaea5f742"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt.My/MySettingsProperty.cs",
+      "bytes": 428,
+      "sha256": "2710775659f807a668112026b79b0f57748ee081ac92eba73641d695415256ed"
+    },
+    {
+      "path": "API_EV_v2/decompiled/API_EVt.My.Resources/Resources.cs",
+      "bytes": 1143,
+      "sha256": "e6981eef4d6bf2cb59f7b86045d732126bbccb1b3ac7ee176624e8231a407dff"
+    },
+    {
+      "path": "API_EV_v2/decompiled/app.ico",
+      "bytes": 1078,
+      "sha256": "877a97946a57ab8f8795bbf019d9e5e3a22e1bed2e0ffd8fb3e5df3edc696881"
+    },
+    {
+      "path": "API_EV_v2/decompiled/Properties/AssemblyInfo.cs",
+      "bytes": 577,
+      "sha256": "55255553428d1a18eb80f66a1f99655af47c1197acb0614254326a7cac4bd3d0"
+    },
+    {
+      "path": "API_EV_v2/report.html",
+      "bytes": 113257,
+      "sha256": "e07c5e013eacfb224b161127baeb565d39e6dc70890afd1a7071cece95079f62"
+    },
+    {
+      "path": "APIBMSTool/analysis_counts.json",
+      "bytes": 195,
+      "sha256": "c35cd4f278a317457e99f8cbafb5d1efe8a53e4c0b864b8a0c006914f1dd5b9d"
+    },
+    {
+      "path": "APIBMSTool/APIBMSTool_all_functions.csv",
+      "bytes": 4653460,
+      "sha256": "56b7dac0355f51d9bebbe916119381e1fbf09a24a2186a37fbf6b7b70b9e5664"
+    },
+    {
+      "path": "APIBMSTool/APIBMSTool_functions.html",
+      "bytes": 4540094,
+      "sha256": "5a20c203afb9d1fb03b96bf1a6df7eaa37775d0c0b1b79babc6ed9db133a8a77"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/APIBMSTool.exe.json",
+      "bytes": 42696,
+      "sha256": "daa1ef8df8a20aef1830dcc854f3b3cbf49af294b4d730e35bce41c9abbca0d4"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/APIBMSTool.exe.strings.json",
+      "bytes": 1041051,
+      "sha256": "822e5a43900238bfb81ea12d92bf9975cc0d941950b4eced3428b36a198de776"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/ControlCAN.dll.json",
+      "bytes": 10762,
+      "sha256": "9f8578ee2d64e70746e94f65ec04a7cc4a5ce3b32e11014317dbd53708512f81"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/ControlCAN.dll.strings.json",
+      "bytes": 29809,
+      "sha256": "20ac23f6879ff80b5e7b211f1b1712ac88b5ddd2333144402cae6b7159ff2b03"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/Qt5Core.dll.json",
+      "bytes": 773075,
+      "sha256": "59fa1702c99e2c43b4d2f2bc45c4b388d8e9b229c3db88b5a9c55609ea776b78"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/Qt5Core.dll.strings.json",
+      "bytes": 4305278,
+      "sha256": "7e7c449bf406393f838e76ac46d40cf6484370901fa5c0946dd93f1a889552a7"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/Qt5SerialPort.dll.json",
+      "bytes": 24641,
+      "sha256": "9ce15fa2c53fdf556ab7ca34e3b540c5b30ddeee6808231ff2d3f6a6643ec2fc"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/Qt5SerialPort.dll.strings.json",
+      "bytes": 58867,
+      "sha256": "ecf6603e82ac907a527616e9b380b52b3006bdaff75d0365fe0b07000d2210b7"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/XDNProtocolDll.dll.json",
+      "bytes": 38805,
+      "sha256": "b6cbe42f77ca95872ec5198c2922fc64e887300eb5762c38673c37357a9b6396"
+    },
+    {
+      "path": "APIBMSTool/binary_evidence/XDNProtocolDll.dll.strings.json",
+      "bytes": 348620,
+      "sha256": "dd749b38913e2f384d158ec6d02336392eec9cb37e68f7a8a5707c69c85f32a6"
+    },
+    {
+      "path": "APIBMSTool/critical_functions.asm",
+      "bytes": 2195432,
+      "sha256": "3e5a8b709b2afce56761dc9df44da287aaae54fc8000637abe056837732d7464"
+    },
+    {
+      "path": "APIBMSTool/dialogs.json",
+      "bytes": 268722,
+      "sha256": "d22bde5385a9b9eafaff32775a528342b163d83f34aae6cf6affe6b14032f6e6"
+    },
+    {
+      "path": "APIBMSTool/message_map_candidates.csv",
+      "bytes": 22936,
+      "sha256": "51ae93985788b26f3b21fa83329cdec183d67973118c379d0abc9115e9f30b45"
+    },
+    {
+      "path": "APIBMSTool/native/APIBMSTool/decompiled.c",
+      "bytes": 11813320,
+      "sha256": "707ccfb61438b019ff80f6b43b34dd8e46a30c016327bc039338b1bf886fd11a"
+    },
+    {
+      "path": "APIBMSTool/native/APIBMSTool/domain_refined.c",
+      "bytes": 1475707,
+      "sha256": "be419159e02894241f417f8ecefb63a4124bb00fe1d033dc1ae4c4d2bb3ea6ec"
+    },
+    {
+      "path": "APIBMSTool/native/APIBMSTool/functions.tsv",
+      "bytes": 1206552,
+      "sha256": "cbf6bc51e403a55be77d9bbdbce977aee786bef517d62a3dd8608f256f360e6a"
+    },
+    {
+      "path": "APIBMSTool/native/APIBMSTool/references.tsv",
+      "bytes": 4558522,
+      "sha256": "df774376ec38ebd554aee85e3f8e08c11c06fe24d294dbd287fc0ff9287fcd17"
+    },
+    {
+      "path": "APIBMSTool/native/XDNProtocolDll/decompiled.c",
+      "bytes": 2873942,
+      "sha256": "9892a89ffd67758c10640be6921236f898dfcde3167858b119b4f460096010e5"
+    },
+    {
+      "path": "APIBMSTool/native/XDNProtocolDll/functions.tsv",
+      "bytes": 341508,
+      "sha256": "1cecd9a1b59d55cca1be7399b587ccee77bfc958bc1c8e16df57276fbc05d142"
+    },
+    {
+      "path": "APIBMSTool/native/XDNProtocolDll/references.tsv",
+      "bytes": 1467249,
+      "sha256": "ac7f87687195f33f4cc5c4338f6bf415262cd5f56d402827d596f54b7492a262"
+    },
+    {
+      "path": "APIBMSTool/report.html",
+      "bytes": 339927,
+      "sha256": "4cae6a39cf9386d544a2161d317a357089d464fcc28932f093fa7a1b023776f4"
+    },
+    {
+      "path": "APIBMSTool/resources.csv",
+      "bytes": 3303,
+      "sha256": "efcbca7e602e441b5848964324bf93a30fdcea260daa08ba404e4f83de1479a7"
+    },
+    {
+      "path": "APIBMSTool/XDN_exports.csv",
+      "bytes": 37535,
+      "sha256": "bbef579f8afaf8b3e7da122ad5a6a4ac1888ab55020770c994e12af169243a77"
+    },
+    {
+      "path": "APIBMSTool/XDNProtocolDll_all_functions.csv",
+      "bytes": 1272588,
+      "sha256": "47fbb6d252eaffad1c20317dcd5750ae6d7ddc29b4f4e58b55503e69b8ec09e3"
+    },
+    {
+      "path": "APIBMSTool/XDNProtocolDll_functions.html",
+      "bytes": 1199611,
+      "sha256": "b1cec49c4783c27048e885c65cd784ac3e1127c8fc2c49bc84ca146d9873b4df"
+    },
+    {
+      "path": "START_HERE.html",
+      "bytes": 5888,
+      "sha256": "7f5ea924b6fa32211966075909ef04c03c598664ddc1694a3d43e9c941fb172a"
+    },
+    {
+      "path": "study_models.py",
+      "bytes": 5060,
+      "sha256": "7d4ed60ff07649fd6f4bd9d8f8ea6c82cea6550eaab9901a07efb78f199da7e4"
+    },
+    {
+      "path": "verification.txt",
+      "bytes": 1171,
+      "sha256": "cc0042f0b53810c6f57bd1dc653e15f00e8344dc96911a9580259f02e10510b3"
+    }
+  ]
+}

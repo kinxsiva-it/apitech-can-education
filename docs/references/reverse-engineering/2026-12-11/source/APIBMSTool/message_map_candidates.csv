@@ -1,0 +1,176 @@
+﻿entry_va,message,notification,control_id,signature_enum,handler,UI_text,confidence
+0x5fc128,0x10,0,0,19,00402340,,candidate static MFC message map; labels may repeat across dialogs
+0x5fc190,0x10,0,0,19,00402340,,candidate static MFC message map; labels may repeat across dialogs
+0x5fc360,0x10,0,0,19,00402340,,candidate static MFC message map; labels may repeat across dialogs
+0x60b800,0x111,0,1560,58,00408450,dialog 161: Start,candidate static MFC message map; labels may repeat across dialogs
+0x60b818,0x111,0,1563,58,00410cc0,dialog 161: Set All,candidate static MFC message map; labels may repeat across dialogs
+0x60b830,0x111,0,1564,58,00410ea0,dialog 161: Clear All,candidate static MFC message map; labels may repeat across dialogs
+0x60b848,0x111,0,1565,58,00410fd0,dialog 161: Set Selected,candidate static MFC message map; labels may repeat across dialogs
+0x60b860,0x111,0,1566,58,004111b0,dialog 161: Select All,candidate static MFC message map; labels may repeat across dialogs
+0x60b878,0x111,0,1567,58,004111e0,dialog 161: Deselect All,candidate static MFC message map; labels may repeat across dialogs
+0x60b890,0x111,0,1569,58,00411210,dialog 161: Set All,candidate static MFC message map; labels may repeat across dialogs
+0x60b8a8,0x111,0,1570,58,004113f0,dialog 161: Clear All,candidate static MFC message map; labels may repeat across dialogs
+0x60b8c0,0x111,0,1571,58,00411520,dialog 161: Set Selected,candidate static MFC message map; labels may repeat across dialogs
+0x60b8d8,0x111,0,1572,58,00411700,dialog 161: Select All,candidate static MFC message map; labels may repeat across dialogs
+0x60b8f0,0x111,0,1573,58,00411730,dialog 161: Deselect All,candidate static MFC message map; labels may repeat across dialogs
+0x60b908,0x111,0,1562,58,00410ca0,dialog 161: Clear Log,candidate static MFC message map; labels may repeat across dialogs
+0x60bc70,0x111,0,1609,58,00415c10,,candidate static MFC message map; labels may repeat across dialogs
+0x60bc88,0x111,0,1610,58,00415c50,,candidate static MFC message map; labels may repeat across dialogs
+0x60bec8,0x111,0,1578,58,00415db0,dialog 162: OK,candidate static MFC message map; labels may repeat across dialogs
+0x60bee0,0x111,0,1579,58,00415f60,dialog 162: CANCEL,candidate static MFC message map; labels may repeat across dialogs
+0x60c758,0x111,0,1091,58,004189d0,dialog 130: Select All | dialog 131: Select All | dialog 135: Select All | dialog 136: Select All | dialog 150: Select All | dialog 152: Select All,candidate static MFC message map; labels may repeat across dialogs
+0x60c770,0x111,0,1092,58,00418a10,dialog 130: Deselect All | dialog 131: Deselect All | dialog 135: Deselect All | dialog 136: Deselect All | dialog 150: Deselect All | dialog 152: Deselect All,candidate static MFC message map; labels may repeat across dialogs
+0x60c788,0x111,0,1382,58,00418a50,dialog 151: Delete Data,candidate static MFC message map; labels may repeat across dialogs
+0x60c7a0,0x111,0,1385,58,00418a80,,candidate static MFC message map; labels may repeat across dialogs
+0x60c7b8,0x111,0,1387,58,00418ab0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c7d0,0x111,0,1389,58,00418ae0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c7e8,0x111,0,1391,58,00418b10,,candidate static MFC message map; labels may repeat across dialogs
+0x60c800,0x111,0,1393,58,00418b40,,candidate static MFC message map; labels may repeat across dialogs
+0x60c818,0x111,0,1395,58,00418b70,,candidate static MFC message map; labels may repeat across dialogs
+0x60c830,0x111,0,1397,58,00418ba0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c848,0x111,0,1399,58,00418bd0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c860,0x111,0,1401,58,00418c00,,candidate static MFC message map; labels may repeat across dialogs
+0x60c878,0x111,0,1403,58,00418c30,,candidate static MFC message map; labels may repeat across dialogs
+0x60c890,0x111,0,1407,58,00418c60,dialog 133: Flash Firmware,candidate static MFC message map; labels may repeat across dialogs
+0x60c8a8,0x111,0,1409,58,00418c90,,candidate static MFC message map; labels may repeat across dialogs
+0x60c8c0,0x111,0,1411,58,00418cc0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c8d8,0x111,0,1413,58,00418cf0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c8f0,0x111,0,1415,58,00418d20,,candidate static MFC message map; labels may repeat across dialogs
+0x60c908,0x111,0,1417,58,00418d50,,candidate static MFC message map; labels may repeat across dialogs
+0x60c920,0x111,0,1419,58,00418d80,,candidate static MFC message map; labels may repeat across dialogs
+0x60c938,0x111,0,1421,58,00418db0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c950,0x111,0,1423,58,00418de0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c968,0x111,0,1425,58,00418e10,,candidate static MFC message map; labels may repeat across dialogs
+0x60c980,0x111,0,1427,58,00418e40,,candidate static MFC message map; labels may repeat across dialogs
+0x60c998,0x111,0,1429,58,00418e70,,candidate static MFC message map; labels may repeat across dialogs
+0x60c9b0,0x111,0,1431,58,00418ea0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c9c8,0x111,0,1433,58,00418ed0,,candidate static MFC message map; labels may repeat across dialogs
+0x60c9e0,0x111,0,1435,58,00418f00,,candidate static MFC message map; labels may repeat across dialogs
+0x60c9f8,0x111,0,1437,58,00418f30,,candidate static MFC message map; labels may repeat across dialogs
+0x60ca10,0x111,0,1439,58,00418f60,,candidate static MFC message map; labels may repeat across dialogs
+0x60ca28,0x111,0,1441,58,00418f90,,candidate static MFC message map; labels may repeat across dialogs
+0x60ca40,0x111,0,1443,58,00418fc0,,candidate static MFC message map; labels may repeat across dialogs
+0x60ca58,0x111,0,1445,58,00418ff0,,candidate static MFC message map; labels may repeat across dialogs
+0x60ca70,0x111,0,1447,58,00419020,,candidate static MFC message map; labels may repeat across dialogs
+0x60ca88,0x111,0,1449,58,00419050,,candidate static MFC message map; labels may repeat across dialogs
+0x60caa0,0x111,0,1451,58,00419080,,candidate static MFC message map; labels may repeat across dialogs
+0x60cab8,0x111,0,1453,58,004190b0,,candidate static MFC message map; labels may repeat across dialogs
+0x60cad0,0x111,0,1455,58,004190e0,,candidate static MFC message map; labels may repeat across dialogs
+0x60cae8,0x111,0,1457,58,00419110,,candidate static MFC message map; labels may repeat across dialogs
+0x60cb00,0x111,0,1459,58,00419140,,candidate static MFC message map; labels may repeat across dialogs
+0x60cb18,0x111,0,1461,58,00419170,,candidate static MFC message map; labels may repeat across dialogs
+0x60cb30,0x111,0,1463,58,004191a0,,candidate static MFC message map; labels may repeat across dialogs
+0x60cb48,0x111,0,1465,58,004191d0,,candidate static MFC message map; labels may repeat across dialogs
+0x60cb60,0x111,0,1467,58,00419200,,candidate static MFC message map; labels may repeat across dialogs
+0x60cb78,0x111,0,1469,58,00419230,,candidate static MFC message map; labels may repeat across dialogs
+0x60cb90,0x111,0,1087,58,00419260,dialog 130: Read Parm | dialog 131: Read Parm | dialog 135: Read Parm | dialog 136: Read Parm,candidate static MFC message map; labels may repeat across dialogs
+0x60cba8,0x111,0,1088,58,004198e0,dialog 130: Write Parm | dialog 131: Write Parm | dialog 135: Write Parm | dialog 136: Write Parm,candidate static MFC message map; labels may repeat across dialogs
+0x60d398,0x111,0,1406,58,0041a840,dialog 133: Import Firmware,candidate static MFC message map; labels may repeat across dialogs
+0x60d3b0,0x111,0,1407,58,0041aa20,dialog 133: Flash Firmware,candidate static MFC message map; labels may repeat across dialogs
+0x60d638,0x111,0,1378,58,0041bf20,dialog 132: Delete | dialog 150: OK | dialog 151: Delete | dialog 152: OK | dialog 154: OK | dialog 155: OK | dialog 160: OK,candidate static MFC message map; labels may repeat across dialogs
+0x60e540,0x111,0,1376,58,0041c6b0,dialog 132: Disp Data Item Sel | dialog 151: Disp Data Item Select,candidate static MFC message map; labels may repeat across dialogs
+0x60e558,0x111,0,1378,58,00402340,dialog 132: Delete | dialog 150: OK | dialog 151: Delete | dialog 152: OK | dialog 154: OK | dialog 155: OK | dialog 160: OK,candidate static MFC message map; labels may repeat across dialogs
+0x60e570,0x111,0,1379,58,0041c7b0,dialog 132: Clear | dialog 151: Clear,candidate static MFC message map; labels may repeat across dialogs
+0x60e588,0x111,0,1377,58,0041c7e0,dialog 132: Read | dialog 151: Read,candidate static MFC message map; labels may repeat across dialogs
+0x60e5a0,0x111,0,1380,58,0041e470,dialog 132: Export | dialog 151: Export,candidate static MFC message map; labels may repeat across dialogs
+0x611268,0x111,0,1093,58,00421d50,,candidate static MFC message map; labels may repeat across dialogs
+0x611280,0x111,0,1094,58,00421d80,,candidate static MFC message map; labels may repeat across dialogs
+0x611298,0x111,0,1095,58,00421db0,,candidate static MFC message map; labels may repeat across dialogs
+0x6112b0,0x111,0,1096,58,00421de0,,candidate static MFC message map; labels may repeat across dialogs
+0x6112c8,0x111,0,1097,58,00421e10,,candidate static MFC message map; labels may repeat across dialogs
+0x6112e0,0x111,0,1098,58,00421e40,,candidate static MFC message map; labels may repeat across dialogs
+0x6112f8,0x111,0,1114,58,00421e70,dialog 131: 11-OTM Parm,candidate static MFC message map; labels may repeat across dialogs
+0x611310,0x111,0,1115,58,00421ea0,dialog 131: 12-DIFF Parm,candidate static MFC message map; labels may repeat across dialogs
+0x611328,0x111,0,1117,58,00421ed0,,candidate static MFC message map; labels may repeat across dialogs
+0x611340,0x111,0,1118,58,00421f00,,candidate static MFC message map; labels may repeat across dialogs
+0x611358,0x111,0,1119,58,00421f30,,candidate static MFC message map; labels may repeat across dialogs
+0x611370,0x111,0,1120,58,00421f60,,candidate static MFC message map; labels may repeat across dialogs
+0x611388,0x111,0,1131,58,00421f90,,candidate static MFC message map; labels may repeat across dialogs
+0x6113a0,0x111,0,1132,58,00421fc0,,candidate static MFC message map; labels may repeat across dialogs
+0x6113b8,0x111,0,1104,58,00421ff0,dialog 131: 01-OVC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6113d0,0x111,0,1105,58,00422020,dialog 131: 02-UVD Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6113e8,0x111,0,1107,58,00422050,dialog 131: 04-OCC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x611400,0x111,0,1108,58,00422080,dialog 131: 05-OCD Parm,candidate static MFC message map; labels may repeat across dialogs
+0x611418,0x111,0,1109,58,004220b0,dialog 131: 06-SC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x611430,0x111,0,1110,58,004220e0,dialog 131: 07-OTC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x611448,0x111,0,1128,58,00422110,,candidate static MFC message map; labels may repeat across dialogs
+0x611460,0x111,0,1123,58,00422140,,candidate static MFC message map; labels may repeat across dialogs
+0x611478,0x111,0,1091,58,00422170,dialog 130: Select All | dialog 131: Select All | dialog 135: Select All | dialog 136: Select All | dialog 150: Select All | dialog 152: Select All,candidate static MFC message map; labels may repeat across dialogs
+0x611490,0x111,0,1092,58,00422420,dialog 130: Deselect All | dialog 131: Deselect All | dialog 135: Deselect All | dialog 136: Deselect All | dialog 150: Deselect All | dialog 152: Deselect All,candidate static MFC message map; labels may repeat across dialogs
+0x6114a8,0x111,0,1087,58,00422710,dialog 130: Read Parm | dialog 131: Read Parm | dialog 135: Read Parm | dialog 136: Read Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6114c0,0x111,0,1088,58,004230d0,dialog 130: Write Parm | dialog 131: Write Parm | dialog 135: Write Parm | dialog 136: Write Parm,candidate static MFC message map; labels may repeat across dialogs
+0x611c40,0xf,0,0,19,00426e10,,candidate static MFC message map; labels may repeat across dialogs
+0x611c88,0x4e,64985,1000,62,00426f00,,candidate static MFC message map; labels may repeat across dialogs
+0x611ca0,0x111,0,1004,58,00427590,dialog 102: Connect device,candidate static MFC message map; labels may repeat across dialogs
+0x611cb8,0x111,0,1595,58,00427550,dialog 102: FTM,candidate static MFC message map; labels may repeat across dialogs
+0x611cd0,0x113,0,0,21,00429890,,candidate static MFC message map; labels may repeat across dialogs
+0x611ce8,0x111,0,32772,58,00429940,,candidate static MFC message map; labels may repeat across dialogs
+0x611d30,0x5,0,0,26,0042a090,,candidate static MFC message map; labels may repeat across dialogs
+0x612248,0x111,0,1376,58,0042ae70,dialog 132: Disp Data Item Sel | dialog 151: Disp Data Item Select,candidate static MFC message map; labels may repeat across dialogs
+0x612260,0x111,0,1377,58,00402340,dialog 132: Read | dialog 151: Read,candidate static MFC message map; labels may repeat across dialogs
+0x612278,0x111,0,1382,58,00402340,dialog 151: Delete Data,candidate static MFC message map; labels may repeat across dialogs
+0x612290,0x111,0,1378,58,00402340,dialog 132: Delete | dialog 150: OK | dialog 151: Delete | dialog 152: OK | dialog 154: OK | dialog 155: OK | dialog 160: OK,candidate static MFC message map; labels may repeat across dialogs
+0x6122a8,0x111,0,1379,58,0042af70,dialog 132: Clear | dialog 151: Clear,candidate static MFC message map; labels may repeat across dialogs
+0x6122c0,0x111,0,1380,58,0042afa0,dialog 132: Export | dialog 151: Export,candidate static MFC message map; labels may repeat across dialogs
+0x6126a4,0x111,0,1605,58,00433d86,dialog 166: OK,candidate static MFC message map; labels may repeat across dialogs
+0x612988,0x111,0,1408,58,00433e40,dialog 133: Clear log | dialog 138: Clear,candidate static MFC message map; labels may repeat across dialogs
+0x6129a0,0x111,0,1005,58,00433e60,dialog 102: Save Log | dialog 138: Save,candidate static MFC message map; labels may repeat across dialogs
+0x612bdc,0x111,0,1597,58,00433d86,dialog 165: OK,candidate static MFC message map; labels may repeat across dialogs
+0x6131dc,0x111,0,1378,58,004347b0,dialog 132: Delete | dialog 150: OK | dialog 151: Delete | dialog 152: OK | dialog 154: OK | dialog 155: OK | dialog 160: OK,candidate static MFC message map; labels may repeat across dialogs
+0x613740,0x111,0,1588,58,00433d86,dialog 164: OK,candidate static MFC message map; labels may repeat across dialogs
+0x613758,0x111,0,1589,58,00415f60,dialog 164: CANCEL,candidate static MFC message map; labels may repeat across dialogs
+0x613948,0x111,0,1593,58,00433d86,dialog 163: OK,candidate static MFC message map; labels may repeat across dialogs
+0x613960,0x111,0,1594,58,00415f60,dialog 163: CANCEL,candidate static MFC message map; labels may repeat across dialogs
+0x613b58,0x111,0,1091,58,00435670,dialog 130: Select All | dialog 131: Select All | dialog 135: Select All | dialog 136: Select All | dialog 150: Select All | dialog 152: Select All,candidate static MFC message map; labels may repeat across dialogs
+0x613b70,0x111,0,1092,58,004356b0,dialog 130: Deselect All | dialog 131: Deselect All | dialog 135: Deselect All | dialog 136: Deselect All | dialog 150: Deselect All | dialog 152: Deselect All,candidate static MFC message map; labels may repeat across dialogs
+0x613b88,0x111,0,1378,58,004356f0,dialog 132: Delete | dialog 150: OK | dialog 151: Delete | dialog 152: OK | dialog 154: OK | dialog 155: OK | dialog 160: OK,candidate static MFC message map; labels may repeat across dialogs
+0x613d70,0x111,0,1378,58,004356f0,dialog 132: Delete | dialog 150: OK | dialog 151: Delete | dialog 152: OK | dialog 154: OK | dialog 155: OK | dialog 160: OK,candidate static MFC message map; labels may repeat across dialogs
+0x613d88,0x111,0,1091,58,00435670,dialog 130: Select All | dialog 131: Select All | dialog 135: Select All | dialog 136: Select All | dialog 150: Select All | dialog 152: Select All,candidate static MFC message map; labels may repeat across dialogs
+0x613da0,0x111,0,1092,58,004356b0,dialog 130: Deselect All | dialog 131: Deselect All | dialog 135: Deselect All | dialog 136: Deselect All | dialog 150: Deselect All | dialog 152: Deselect All,candidate static MFC message map; labels may repeat across dialogs
+0x614528,0x111,0,1105,58,0043f200,dialog 131: 02-UVD Parm,candidate static MFC message map; labels may repeat across dialogs
+0x614540,0x111,0,1104,58,0043f110,dialog 131: 01-OVC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x614558,0x111,0,1106,58,0043f2f0,dialog 131: 03-BAL Parm,candidate static MFC message map; labels may repeat across dialogs
+0x614570,0x111,0,1107,58,0043f3c0,dialog 131: 04-OCC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x614588,0x111,0,1108,58,0043f490,dialog 131: 05-OCD Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6145a0,0x111,0,1109,58,0043f560,dialog 131: 06-SC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6145b8,0x111,0,1110,58,0043f630,dialog 131: 07-OTC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6145d0,0x111,0,1111,58,0043f700,dialog 131: 08-UTC Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6145e8,0x111,0,1112,58,0043f7d0,dialog 131: 09-OTD Parm,candidate static MFC message map; labels may repeat across dialogs
+0x614600,0x111,0,1113,58,0043f8a0,dialog 131: 10-UTD  Parm,candidate static MFC message map; labels may repeat across dialogs
+0x614618,0x111,0,1114,58,0043f970,dialog 131: 11-OTM Parm,candidate static MFC message map; labels may repeat across dialogs
+0x614630,0x111,0,1091,58,0043fb10,dialog 130: Select All | dialog 131: Select All | dialog 135: Select All | dialog 136: Select All | dialog 150: Select All | dialog 152: Select All,candidate static MFC message map; labels may repeat across dialogs
+0x614648,0x111,0,1092,58,0043fda0,dialog 130: Deselect All | dialog 131: Deselect All | dialog 135: Deselect All | dialog 136: Deselect All | dialog 150: Deselect All | dialog 152: Deselect All,candidate static MFC message map; labels may repeat across dialogs
+0x614660,0x111,0,1242,58,00440030,,candidate static MFC message map; labels may repeat across dialogs
+0x614678,0x111,0,1252,58,00440080,,candidate static MFC message map; labels may repeat across dialogs
+0x614690,0x111,0,1261,58,004400d0,,candidate static MFC message map; labels may repeat across dialogs
+0x6146a8,0x111,0,1270,58,00440120,,candidate static MFC message map; labels may repeat across dialogs
+0x6146c0,0x111,0,1246,58,00440170,,candidate static MFC message map; labels may repeat across dialogs
+0x6146d8,0x111,0,1255,58,004401c0,,candidate static MFC message map; labels may repeat across dialogs
+0x6146f0,0x111,0,1264,58,00440210,,candidate static MFC message map; labels may repeat across dialogs
+0x614708,0x111,0,1273,58,00440260,,candidate static MFC message map; labels may repeat across dialogs
+0x614720,0x111,0,1248,58,004402b0,,candidate static MFC message map; labels may repeat across dialogs
+0x614738,0x111,0,1258,58,00440300,,candidate static MFC message map; labels may repeat across dialogs
+0x614750,0x111,0,1267,58,00440350,,candidate static MFC message map; labels may repeat across dialogs
+0x614768,0x111,0,1276,58,004403a0,,candidate static MFC message map; labels may repeat across dialogs
+0x614780,0x111,0,1087,58,00440580,dialog 130: Read Parm | dialog 131: Read Parm | dialog 135: Read Parm | dialog 136: Read Parm,candidate static MFC message map; labels may repeat across dialogs
+0x614798,0x111,0,1088,58,00441e80,dialog 130: Write Parm | dialog 131: Write Parm | dialog 135: Write Parm | dialog 136: Write Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6147b0,0x111,0,1115,58,0043fa40,dialog 131: 12-DIFF Parm,candidate static MFC message map; labels may repeat across dialogs
+0x6151c0,0x111,0,1091,58,00445a50,dialog 130: Select All | dialog 131: Select All | dialog 135: Select All | dialog 136: Select All | dialog 150: Select All | dialog 152: Select All,candidate static MFC message map; labels may repeat across dialogs
+0x6151d8,0x111,0,1092,58,00445b30,dialog 130: Deselect All | dialog 131: Deselect All | dialog 135: Deselect All | dialog 136: Deselect All | dialog 150: Deselect All | dialog 152: Deselect All,candidate static MFC message map; labels may repeat across dialogs
+0x6151f0,0x111,0,1087,58,00445c10,dialog 130: Read Parm | dialog 131: Read Parm | dialog 135: Read Parm | dialog 136: Read Parm,candidate static MFC message map; labels may repeat across dialogs
+0x615208,0x111,0,1088,58,00446520,dialog 130: Write Parm | dialog 131: Write Parm | dialog 135: Write Parm | dialog 136: Write Parm,candidate static MFC message map; labels may repeat across dialogs
+0x615220,0x111,0,1413,58,00447a40,,candidate static MFC message map; labels may repeat across dialogs
+0x615238,0x111,0,1415,58,00447a70,,candidate static MFC message map; labels may repeat across dialogs
+0x615250,0x111,0,1418,58,00447aa0,,candidate static MFC message map; labels may repeat across dialogs
+0x615268,0x111,0,1420,58,00447ad0,,candidate static MFC message map; labels may repeat across dialogs
+0x615280,0x111,0,1422,58,00447b00,,candidate static MFC message map; labels may repeat across dialogs
+0x615298,0x111,0,1424,58,00447b30,,candidate static MFC message map; labels may repeat across dialogs
+0x6152b0,0x111,0,1426,58,00447b60,,candidate static MFC message map; labels may repeat across dialogs
+0x6152c8,0x111,0,1428,58,00447b90,,candidate static MFC message map; labels may repeat across dialogs
+0x6152e0,0x111,0,1430,58,00447bc0,,candidate static MFC message map; labels may repeat across dialogs
+0x6152f8,0x111,0,1432,58,00447bf0,,candidate static MFC message map; labels may repeat across dialogs
+0x615310,0x111,0,1558,58,00447c20,,candidate static MFC message map; labels may repeat across dialogs
+0x615328,0x111,0,1434,58,00447c50,,candidate static MFC message map; labels may repeat across dialogs
+0x615340,0x111,0,1526,58,00447c80,dialog 135: Close System,candidate static MFC message map; labels may repeat across dialogs
+0x615358,0x111,0,1527,58,00447db0,dialog 135: Fac Rst,candidate static MFC message map; labels may repeat across dialogs
+0x615370,0x111,0,1528,58,00447ee0,dialog 135: Restart,candidate static MFC message map; labels may repeat across dialogs

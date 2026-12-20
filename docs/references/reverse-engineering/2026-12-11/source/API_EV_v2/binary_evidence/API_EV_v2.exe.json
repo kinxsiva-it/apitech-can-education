@@ -1,0 +1,40 @@
+{
+  "file": "C:\\Users\\User\\Desktop\\API_EV_v2\\API_EV_v2.exe",
+  "size": 395776,
+  "sha256": "3f08586df4418d5443e2a288bda62d9d5c3a2a7cfd237dfc993df4eca381223d",
+  "machine": "0x14c",
+  "base": "0x400000",
+  "entry": "0x4615be",
+  "clr": 8200,
+  "sections": [
+    [
+      ".text",
+      "0x2000",
+      390596
+    ],
+    [
+      ".sdata",
+      "0x62000",
+      131
+    ],
+    [
+      ".rsrc",
+      "0x64000",
+      2600
+    ],
+    [
+      ".reloc",
+      "0x66000",
+      12
+    ]
+  ],
+  "imports": {
+    "mscoree.dll": [
+      [
+        "0x402000",
+        "_CorExeMain"
+      ]
+    ]
+  },
+  "exports": []
+}

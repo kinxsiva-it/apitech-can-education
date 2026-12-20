@@ -1,0 +1,14 @@
+PASS unchanged SHA256: APIBMSTool.exe 6336db6be2fe46d271a9df2b4c0ff68f100f927189a5dbaed0ea14ffb9e11eac
+PASS unchanged SHA256: API_EV_v2.exe 3f08586df4418d5443e2a288bda62d9d5c3a2a7cfd237dfc993df4eca381223d
+PASS unchanged SHA256: ControlCAN.dll ce2df89e4879fa9dd665207ca94e2a1e7167383c2185aece0a8413fe06506af5
+PASS unchanged SHA256: Qt5Core.dll b967ade09a9338320e0db4e5da11a2ac396950f0eed689b28bd31686b7baf018
+PASS unchanged SHA256: Qt5SerialPort.dll 46e356bf6cfb218507c0d3f1f106417d104b8af70c7e2c0a0887e4eaf0a6fee1
+PASS unchanged SHA256: XDNProtocolDll.dll 2de982576e01427205ae78d377e8e9cc8ef139c23592de91b2ca5a8e896b2b8c
+PASS EXE CRC table: 256/256 entries match reflected polynomial 0xA001
+PASS DLL CRC table: 256/256 entries match reflected polynomial 0xA001
+PASS: offline EV decode/scaling, improved throttle, write bytes, BMS CRC and calibration examples
+PASS HTML UTF-8 and relative links: 32 references
+PASS EV inventory: 510 unique MethodDef tokens
+PASS native inventory: APIBMSTool 13751 rows
+PASS native inventory: XDNProtocolDll 3852 rows
+LIMITATION: no execution of original EXE/DLL, no hardware validation, no recompilation of recovered source.
