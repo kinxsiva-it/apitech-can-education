@@ -1,5 +1,7 @@
 # แผนพัฒนา 4 เฟส — APITech CAN Studio Education Edition
 
+ข้อตกลงเพิ่มเติม 4 ธันวาคม 2026: เป้าหมายรองรับ 300 ผู้ใช้งานพร้อมกัน พัฒนาเว็บไซต์ให้พร้อมก่อนแล้วตรวจบนเซิร์ฟเวอร์ในงานเตรียมเปิดใช้งาน ใช้ [PERFORMANCE_ACCEPTANCE_300_USERS.md](PERFORMANCE_ACCEPTANCE_300_USERS.md) เป็นเกณฑ์วัด ยังไม่ผ่าน Load Test และไม่ใช่การรับรองกำลังรองรับในปัจจุบัน
+
 วันที่จัดทำ: 16 พฤศจิกายน 2026
 
 Milestone ตรวจ API สัปดาห์ 16–22 พฤศจิกายน 2026: [WEEKLY_MILESTONE_2026-11-16.md](WEEKLY_MILESTONE_2026-11-16.md)
