@@ -1,4 +1,6 @@
-import { useState } from 'react'
+import { PackSession } from '../ev-system-explorer-v2/bms/PackSession'
+import { WorkspaceCanMonitor } from '../ev-system-explorer-v2/bms/BmsMonitor'
+import { lazy, Suspense, useState } from 'react'
 import { BrandLogo } from '@apitech/brand'
 import type { ReactNode } from 'react'
 import { CanEducation } from '../education/CanEducation'
@@ -11,13 +13,15 @@ import { EvComponentLab } from '../components-lab/EvComponentLab'
 import { PublishedContent } from '../education/PublishedContent'
 import './workspace-brand.css'
 
+const MotionMechanic = lazy(() => import('../motion-mechanic/MotionMechanic').then(module => ({ default: module.MotionMechanic })))
+
 export function EducationWorkspace({ accountActions }: { accountActions?: ReactNode }) {
   const [active, setActive] = useState<string>('education')
   const [topic, setTopic] = useState<string | undefined>(educationTopics[0])
   const current = workspaceSections.find((section) => section.id === active) ?? workspaceSections[0]
 
   return (
-    <div className="lab-shell">
+    <PackSession><div className="lab-shell">
       <header className="lab-header">
         <a className="brand" href="./" aria-label="APITech CAN Studio home">
           <BrandLogo />
@@ -37,13 +41,15 @@ export function EducationWorkspace({ accountActions }: { accountActions?: ReactN
         ))}
       </nav>
 
-      <main className="lab-main">
-        <div className="page-heading">
-          <div><div className="eyebrow">APITECH LEARNING WORKSPACE</div><h1>{current.title}<span> / {current.thai}</span></h1></div>
-          <span className="outline-tag">INTERFACE CONCEPT</span>
-        </div>
+      <main className={active === 'explorer' ? 'lab-main lab-main--explorer' : 'lab-main'}>
+        {active !== 'explorer' && (
+          <div className="page-heading">
+            <div><div className="eyebrow">APITECH LEARNING WORKSPACE</div><h1>{current.title}<span> / {current.thai}</span></h1></div>
+            <span className="outline-tag">{active === 'mechanic' ? 'INTERACTIVE ENGINE LAB' : active === 'monitor' ? 'VIRTUAL CAN BUS' : 'INTERFACE CONCEPT'}</span>
+          </div>
+        )}
 
-        {active === 'components' ? <><EvComponentLab />{accountActions && <PublishedContent collection="components" />}</> : active === 'explorer' ? <EvSystemExplorer /> : active === 'simulation' ? <EvSimulation onNavigate={(section) => setActive(section)} /> : active !== 'education' ? (
+        {active === 'mechanic' ? <Suspense fallback={<section className="panel" role="status">กำลังเปิดห้องเรียนกลไกเครื่องยนต์…</section>}><MotionMechanic /></Suspense> : active === 'components' ? <><EvComponentLab />{accountActions && <PublishedContent collection="components" />}</> : active === 'explorer' ? <EvSystemExplorer /> : active === 'simulation' ? <EvSimulation onNavigate={(section) => setActive(section)} /> : active === 'monitor' ? <WorkspaceCanMonitor /> : active !== 'education' ? (
           <section className="panel menu-placeholder" aria-labelledby="menu-placeholder-title">
             <div className="panel-heading"><LabIcon name={current.icon} /><h2 id="menu-placeholder-title">{current.label}</h2></div>
             <div className="workspace-canvas">
@@ -56,7 +62,7 @@ export function EducationWorkspace({ accountActions }: { accountActions?: ReactN
           </section>
         ) : accountActions ? <PublishedContent collection="education" /> : <CanEducation topic={topic} onTopicChange={setTopic} />}
       </main>
-      <footer className="lab-footer"><span><i /> APITECH CAN STUDIO</span><span>EDUCATION & SIMULATION PLATFORM</span><span>UI CONCEPT · NO SIMULATION DATA</span></footer>
-    </div>
+      <footer className="lab-footer"><span><i /> APITECH CAN STUDIO</span><span>EDUCATION & SIMULATION PLATFORM</span><span>{active === 'mechanic' ? 'ENGINE TEACHING MODEL · 720° CYCLE' : active === 'monitor' ? 'VIRTUAL CAN · BMS 0x280' : active === 'explorer' ? 'EV SYSTEM EXPLORER' : 'UI CONCEPT · NO SIMULATION DATA'}</span></footer>
+    </div></PackSession>
   )
 }

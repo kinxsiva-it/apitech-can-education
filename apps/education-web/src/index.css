@@ -38,3 +38,7 @@
 .menu-placeholder{padding:20px;min-height:500px;display:flex;flex-direction:column}
 .menu-placeholder>.workspace-canvas{width:100%;margin:20px 0 0;min-height:400px}
 @media(max-width:720px){.menu-placeholder{padding:15px;min-height:410px}.menu-placeholder>.workspace-canvas{min-height:330px}}
+
+.lab-main--explorer { padding-top: 14px; }
+.page-heading--explorer { margin-bottom: 12px; }
+.page-heading--explorer h1 { margin-bottom: 0; }
